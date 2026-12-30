@@ -1,0 +1,2020 @@
+[
+ {
+  "slug": "how-much-does-a-website-cost",
+  "ukSlug": "skilky-maie-koshtuvaty-sait",
+  "published": true,
+  "doc": {
+   "headline": [
+    {
+     "t": "How much does"
+    },
+    {
+     "t": "a website cost?",
+     "dim": true
+    }
+   ],
+   "title": "How much does a website cost? Landing page, company site and online store",
+   "excerpt": "What a landing page, a company website and an online store cost, what the price includes and what pushes it up.",
+   "lead": "At Vektra a landing page starts at €300, a company website at €900 and an online store at €1,800. Here is what those prices include, what makes a project more expensive, and how to avoid paying for things you don’t need yet.",
+   "category": "business",
+   "date": "2026-12-30",
+   "cover": {
+    "illustration": "knot"
+   },
+   "note": {
+    "label": "In short",
+    "text": "A “from” price is the starting point for a typical project.\n\nWe give you the exact cost and timeline after a short brief, before any work begins."
+   },
+   "cta": {
+    "headline": [
+     {
+      "t": "Want a price"
+     },
+     {
+      "t": "for your site?",
+      "dim": true
+     }
+    ],
+    "text": "Tell us what your business does and what the website has to do. We’ll come back with a price and a timeline.",
+    "button": "Get an estimate"
+   },
+   "blocks": [
+    {
+     "type": "section",
+     "title": "The short answer"
+    },
+    {
+     "type": "text",
+     "text": "The price depends on the job the website has to do. These are our starting points:"
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Landing page:** from €300, from 1 week. One page for one service or product, with an enquiry form.",
+      "**Company website:** from €900, from 2 weeks. Services, case studies, an about page and contacts.",
+      "**Online store:** from €1,800, from 4 weeks. Catalogue, basket, payments, delivery and an admin panel.",
+      "**Redesign:** priced individually, because it depends on how much of the current site can stay."
+     ]
+    },
+    {
+     "type": "highlight",
+     "text": "You aren’t paying for a number of pages. You’re paying for the work the site takes off your team."
+    },
+    {
+     "type": "section",
+     "title": "What the price includes"
+    },
+    {
+     "type": "text",
+     "text": "Even our smallest project covers the basics. Without them a website can look fine and still bring no enquiries."
+    },
+    {
+     "type": "list",
+     "items": [
+      "structure and copy that explain what you do and who it’s for;",
+      "a design made for your brand, with the mobile version planned separately;",
+      "development in Next.js, so pages load quickly and search engines can read them;",
+      "an admin panel for changing text, prices and photos without a developer;",
+      "an enquiry form that delivers messages to the place your team already works in;",
+      "basic SEO: page titles and descriptions, a sitemap and structured data;",
+      "testing on different devices, then launch."
+     ]
+    },
+    {
+     "type": "insight",
+     "text": "When you compare quotes, compare this list first. Two offers with the same total can differ in who writes the copy, whether there is an admin panel and what happens after launch."
+    },
+    {
+     "type": "section",
+     "title": "Landing page: from €300"
+    },
+    {
+     "type": "text",
+     "text": "A landing page makes one offer and asks for one action. It works well when you run ads, test a new idea or sell a single service.\n\nThe price goes up if you need a calculator, a quiz, several languages or complex animation."
+    },
+    {
+     "type": "section",
+     "title": "Company website: from €900"
+    },
+    {
+     "type": "text",
+     "text": "You need a company website when you offer several services and each one has its own audience. Structure matters most here: people should find their service in a couple of clicks, see examples of your work and know how to reach you.\n\nThe cost depends on the number of service pages, the blog, the case studies, the languages and who writes the copy.\n\nOne example is the [Softh CTO](/en/projects/softh-cto) dental clinic website, with treatments, dentists, prices and online booking. After launch the clinic began to receive enquiries from the site and phone calls more often. We describe this kind of project on the [dental website design](/en/services/dental-website-design) page."
+    },
+    {
+     "type": "section",
+     "title": "Online store: from €1,800"
+    },
+    {
+     "type": "text",
+     "text": "A store is the most complex of the three. Behind the shop window there is logic for product variants, stock, payments, delivery and order statuses.\n\nFor [Clave Shop](/en/projects/clave-shop), a spare parts store for a client in Canada, we connected Stripe Checkout and delivery rates calculated for each parcel and address. There is more detail in [How much does an online store cost?](/en/blog/how-much-does-an-online-store-cost) and on the [ecommerce website development](/en/services/ecommerce-website-development) page."
+    },
+    {
+     "type": "section",
+     "title": "What makes a website more expensive"
+    },
+    {
+     "type": "list",
+     "items": [
+      "calculators, quizzes and customer accounts;",
+      "several languages or currencies;",
+      "integrations with a CRM, accounting or warehouse system;",
+      "many unique pages and texts;",
+      "photo and video production;",
+      "complex animation."
+     ]
+    },
+    {
+     "type": "text",
+     "text": "You don’t have to build all of it at once. It is often better to launch the core, look at the first enquiries and then add what turns out to be needed."
+    },
+    {
+     "type": "quote",
+     "lines": [
+      {
+       "t": "A cheap website"
+      },
+      {
+       "t": "that brings no enquiries",
+       "dim": true
+      },
+      {
+       "t": "is the most expensive kind."
+      }
+     ]
+    },
+    {
+     "type": "section",
+     "title": "Costs after launch"
+    },
+    {
+     "type": "text",
+     "text": "Development is a one-off payment, but a website also has running costs. Plan for them from the start:"
+    },
+    {
+     "type": "list",
+     "items": [
+      "the domain, usually renewed once a year;",
+      "hosting;",
+      "payment processing fees, if you sell online;",
+      "support and new features when you need them."
+     ]
+    },
+    {
+     "type": "section",
+     "title": "How to compare quotes from different countries"
+    },
+    {
+     "type": "text",
+     "text": "We work remotely from Ukraine with clients across Europe and beyond. If you’re comparing an agency abroad with a local one, check four things as well as the total:"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Which currency is the quote in, and who pays the transfer fees?",
+      "How is VAT handled in your case? Your accountant can confirm this.",
+      "Which hours of the day overlap for calls?",
+      "Who owns the domain, the hosting account and the code once the project is paid for?"
+     ]
+    },
+    {
+     "type": "section",
+     "title": "How to get an exact price"
+    },
+    {
+     "type": "text",
+     "text": "A few answers are enough for us to name a figure instead of a range:"
+    },
+    {
+     "type": "list",
+     "items": [
+      "What does your business do, and who are your customers?",
+      "How many pages or products do you need?",
+      "Do you have a logo, photos and copy?",
+      "Which integrations do you need: payments, delivery, a CRM?",
+      "When does the site have to be live?"
+     ],
+     "ordered": true
+    },
+    {
+     "type": "text",
+     "text": "We then give you the price and the timeline before work starts. You can read about the way we work on the [web development](/en/services/web-development) page."
+    },
+    {
+     "type": "section",
+     "title": "Common questions"
+    },
+    {
+     "type": "subheading",
+     "text": "How long does it take to build a website?"
+    },
+    {
+     "type": "text",
+     "text": "A landing page takes from 1 week, a company website from 2 weeks and an online store from 4 weeks."
+    },
+    {
+     "type": "subheading",
+     "text": "Can I update the website myself?"
+    },
+    {
+     "type": "text",
+     "text": "Yes. We hand the site over with an admin panel where you can change text, prices, photos and products without a developer."
+    },
+    {
+     "type": "subheading",
+     "text": "Do you work with clients outside Ukraine?"
+    },
+    {
+     "type": "text",
+     "text": "Yes. We work remotely, and Clave Shop, for example, was made for a client in Canada."
+    }
+   ],
+   "seo": {
+    "title": "How Much Does a Website Cost in 2027?",
+    "description": "Website prices explained: landing pages from €300, company sites from €900, online stores from €1,800. See what is included and what makes the cost go up."
+   }
+  }
+ },
+ {
+  "slug": "how-much-does-an-online-store-cost",
+  "ukSlug": "skilky-koshtuie-internet-magazyn",
+  "published": true,
+  "doc": {
+   "headline": [
+    {
+     "t": "What an online store"
+    },
+    {
+     "t": "really costs",
+     "dim": true
+    }
+   ],
+   "title": "How much does an online store cost to build?",
+   "excerpt": "What goes into the budget of an online store, what makes it grow and how to get an exact estimate before you start.",
+   "lead": "An online store from Vektra starts at €1,800 and takes from 4 weeks. The final figure depends on your catalogue, your integrations and how orders move through the business. This article breaks the budget down so you can estimate your own.",
+   "category": "business",
+   "date": "2026-12-30",
+   "cover": {
+    "illustration": "knot"
+   },
+   "note": {
+    "label": "In short",
+    "text": "Online store development starts at €1,800.\n\nVariants, delivery rules and integrations affect the price far more than the number of pages."
+   },
+   "cta": {
+    "headline": [
+     {
+      "t": "Shall we price"
+     },
+     {
+      "t": "your store?",
+      "dim": true
+     }
+    ],
+    "text": "Describe your products, payments, delivery and the systems the store has to work with. We’ll reply with an estimated cost and timeline.",
+    "button": "Get an estimate"
+   },
+   "blocks": [
+    {
+     "type": "section",
+     "title": "The short answer"
+    },
+    {
+     "type": "text",
+     "text": "Development starts **at €1,800**. That covers a store with a small catalogue, a clear checkout and basic integrations.\n\nFrom there the price follows the logic: how many variants each product has, how delivery is calculated, which systems the store exchanges data with and what your team wants to change without a developer."
+    },
+    {
+     "type": "highlight",
+     "text": "The more work a store does by itself, the more it costs to build and the less it costs to run."
+    },
+    {
+     "type": "section",
+     "title": "Two ways to build it"
+    },
+    {
+     "type": "text",
+     "text": "We don’t assemble stores from ready-made themes, but the starting point can differ."
+    },
+    {
+     "type": "subheading",
+     "text": "A fully custom store"
+    },
+    {
+     "type": "text",
+     "text": "We design the catalogue, basket, checkout and admin panel around your products and customers. This suits a store starting from scratch, or one whose current platform already limits sales."
+    },
+    {
+     "type": "subheading",
+     "text": "A store built around your CRM"
+    },
+    {
+     "type": "text",
+     "text": "If products, prices, stock and orders already live in a CRM or accounting system, the store is built around it. The site takes data from there and sends orders back, so your team keeps working in a familiar tool and enters everything once."
+    },
+    {
+     "type": "insight",
+     "text": "If you already have a CRM, start the estimate there. What data does it hold, how often does it change, and does it have an API? The answers decide most of the integration work."
+    },
+    {
+     "type": "section",
+     "title": "What makes up the budget"
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Structure and UX:** catalogue logic, categories, filters and the path from search to purchase.",
+      "**Design:** home page, catalogue, product page, basket, checkout and the mobile version.",
+      "**Products:** attributes, variants, photos, availability and importing your current range.",
+      "**Checkout:** short forms, online payment and confirmation.",
+      "**Delivery:** choosing a service and calculating the cost.",
+      "**Admin panel:** managing products, prices, content and orders.",
+      "**Integrations:** CRM, accounting, payments, delivery services and email.",
+      "**Testing and launch:** checks on different devices, domain, analytics and basic SEO."
+     ]
+    },
+    {
+     "type": "section",
+     "title": "What makes a store more expensive"
+    },
+    {
+     "type": "text",
+     "text": "Two stores with the same design can have very different prices. The reason is nearly always logic the buyer never sees."
+    },
+    {
+     "type": "list",
+     "items": [
+      "many product variants, each with its own price and stock;",
+      "choosing a product by specification or compatibility;",
+      "delivery priced by weight, size or address;",
+      "two-way sync with a CRM, accounting or warehouse system;",
+      "customer accounts, order history and loyalty schemes;",
+      "several languages, currencies or markets;",
+      "wholesale prices and personal discounts."
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Much of this can wait. We can allow for it in the architecture and build it once the store is selling and you can see what helps most."
+    },
+    {
+     "type": "section",
+     "title": "Selling to Europe and the UK"
+    },
+    {
+     "type": "text",
+     "text": "Some requirements come from the market, so it’s worth raising them before the estimate:"
+    },
+    {
+     "type": "list",
+     "items": [
+      "**VAT.** Prices for consumers are normally shown with VAT included, and the rate can depend on where the buyer is. Agree the rules with your accountant before the checkout is built.",
+      "**Returns.** Consumers in the EU and the UK generally have 14 days to change their mind about an online order. The store needs clear terms and a process for returns.",
+      "**Personal data and cookies.** You need a privacy policy, and consent for cookies that aren’t strictly necessary.",
+      "**Accessibility.** The European Accessibility Act has covered online shops selling to EU consumers since June 2025, with an exemption for microenterprises that provide services. Check whether it applies to you."
+     ]
+    },
+    {
+     "type": "text",
+     "text": "This is a list of topics to discuss, not legal advice. A local lawyer or accountant should confirm the details for your business."
+    },
+    {
+     "type": "quote",
+     "lines": [
+      {
+       "t": "You aren’t paying for pages."
+      },
+      {
+       "t": "You’re paying for the work",
+       "dim": true
+      },
+      {
+       "t": "the store does for your team."
+      }
+     ]
+    },
+    {
+     "type": "section",
+     "title": "Examples from our work"
+    },
+    {
+     "type": "text",
+     "text": "[Clave Shop](/en/projects/clave-shop) sells spare parts. Payment goes through Stripe Checkout, the order status updates automatically, and Easyship calculates delivery for the actual parcel and address. A flat rate would either put buyers off or eat into the margin.\n\nIn [PumpLab](/en/projects/pumplab), a sports nutrition store, the catalogue was the difficult part: every flavour and pack size has its own price and availability. We moved the whole range over from Instagram and built an admin panel for the team.\n\nWe describe both kinds of store separately: [spare parts](/en/services/spare-parts-store-development) and [supplements](/en/services/supplement-store-development)."
+    },
+    {
+     "type": "illustration",
+     "name": "wave"
+    },
+    {
+     "type": "section",
+     "title": "Costs after launch"
+    },
+    {
+     "type": "list",
+     "items": [
+      "domain and hosting;",
+      "a payment processing fee on each order;",
+      "plans for connected services such as a CRM, email or delivery;",
+      "support and new features."
+     ]
+    },
+    {
+     "type": "text",
+     "text": "A custom store has no monthly platform subscription, and you don’t buy a paid add-on for every new option. You pay for development when you need it."
+    },
+    {
+     "type": "section",
+     "title": "How to get an exact estimate"
+    },
+    {
+     "type": "text",
+     "text": "Send us answers to these questions:"
+    },
+    {
+     "type": "list",
+     "items": [
+      "What do you sell, and roughly how many products are there?",
+      "Do products have variants such as size, colour or pack?",
+      "Which countries do you sell to, and how do you deliver?",
+      "Which payment methods do you need?",
+      "Is there a CRM or accounting system to connect?",
+      "What should your team be able to change without a developer?"
+     ],
+     "ordered": true
+    },
+    {
+     "type": "text",
+     "text": "We’ll suggest what to launch first and what can follow. You can read more about the format on the [ecommerce website development](/en/services/ecommerce-website-development) page."
+    },
+    {
+     "type": "section",
+     "title": "Common questions"
+    },
+    {
+     "type": "subheading",
+     "text": "Can we start with a minimal version?"
+    },
+    {
+     "type": "text",
+     "text": "Yes, and it’s often the sensible choice. Launch with the key features, check that people buy, then extend the store in stages."
+    },
+    {
+     "type": "subheading",
+     "text": "Who runs the store after launch?"
+    },
+    {
+     "type": "text",
+     "text": "Your team. Products, prices, content and orders are all managed in the admin panel."
+    },
+    {
+     "type": "subheading",
+     "text": "Which online payments can you connect?"
+    },
+    {
+     "type": "text",
+     "text": "We have worked with Stripe in Clave Shop. If you need another provider, tell us which one and we’ll check what its integration involves before we give you a price."
+    }
+   ],
+   "seo": {
+    "title": "How Much Does an Online Store Cost to Build?",
+    "description": "A custom online store starts at €1,800 and takes from 4 weeks. See what makes up the budget, what raises the price and which costs remain after launch."
+   }
+  }
+ },
+ {
+  "slug": "landing-page-or-website",
+  "ukSlug": "lendynh-chy-bahatostorinkovyi-sait",
+  "published": true,
+  "doc": {
+   "headline": [
+    {
+     "t": "Landing page"
+    },
+    {
+     "t": "or full website?",
+     "dim": true
+    }
+   ],
+   "title": "Landing page or full website: which one does your business need?",
+   "excerpt": "When one page is enough, when you need a full website, and three questions that settle it.",
+   "lead": "A landing page suits a single service or product and works well with ads. You need a full website when you offer several services, each has its own audience, and you want people to find you on Google through different searches.",
+   "category": "business",
+   "date": "2026-12-30",
+   "cover": {
+    "illustration": "knot"
+   },
+   "note": {
+    "label": "In short",
+    "text": "A landing page has one offer and one action.\n\nA website has several services, case studies and a separate page for each important search."
+   },
+   "cta": {
+    "headline": [
+     {
+      "t": "Not sure"
+     },
+     {
+      "t": "which to choose?",
+      "dim": true
+     }
+    ],
+    "text": "Tell us about your business and services. We’ll suggest a format and give you a price before work starts.",
+    "button": "Ask for advice"
+   },
+   "blocks": [
+    {
+     "type": "section",
+     "title": "The short answer"
+    },
+    {
+     "type": "text",
+     "text": "The right format depends on how many different things you sell and how customers look for you."
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Landing page:** one page for one service, product or promotion. From €300, from 1 week.",
+      "**Full company website:** separate pages for services, case studies, the team and contacts. From €900, from 2 weeks."
+     ]
+    },
+    {
+     "type": "highlight",
+     "text": "A landing page sells one thing. A website helps people find theirs."
+    },
+    {
+     "type": "section",
+     "title": "When a landing page is enough"
+    },
+    {
+     "type": "list",
+     "items": [
+      "you have one service or one product;",
+      "you’re launching ads and need a page to send people to;",
+      "you want to test an idea before investing more;",
+      "you have an event, an offer or a course with a clear date."
+     ]
+    },
+    {
+     "type": "text",
+     "text": "A landing page keeps attention in one place: one offer, one button. That’s why it works well with ads, where you bring people to the page yourself."
+    },
+    {
+     "type": "section",
+     "title": "When you need a full website"
+    },
+    {
+     "type": "list",
+     "items": [
+      "you have several services, each with its own customers and questions;",
+      "you want customers from Google as well as from ads;",
+      "people compare options and read case studies and reviews before deciding;",
+      "you need a blog, a team page or a careers page."
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Google ranks individual pages. If a landing page lists five services in one block, none of them has much chance of appearing for its own search. A separate page for each service gives it that chance."
+    },
+    {
+     "type": "insight",
+     "text": "The [Softh CTO](/en/projects/softh-cto) clinic website shows how this works: treatments by area, dentists, prices and online booking, each easy to find."
+    },
+    {
+     "type": "section",
+     "title": "Side by side"
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Price:** landing page from €300, website from €900.",
+      "**Timeline:** landing page from 1 week, website from 2 weeks.",
+      "**Where customers come from:** mostly ads for a landing page; ads and search for a website.",
+      "**Growth:** a landing page usually serves one goal; a website grows with the business as you add services, case studies and articles."
+     ]
+    },
+    {
+     "type": "text",
+     "text": "We hand over both with an admin panel and a working enquiry form."
+    },
+    {
+     "type": "section",
+     "title": "Can you start with a landing page?"
+    },
+    {
+     "type": "text",
+     "text": "Yes. You can launch a page for your main service, see what enquiries arrive and expand later. If you already know there will be several services, plan the website structure from the start, because rebuilding later costs more."
+    },
+    {
+     "type": "quote",
+     "lines": [
+      {
+       "t": "The number of tasks"
+      },
+      {
+       "t": "raises the price of a site,",
+       "dim": true
+      },
+      {
+       "t": "not the number of pages."
+      }
+     ]
+    },
+    {
+     "type": "section",
+     "title": "Three questions to help you choose"
+    },
+    {
+     "type": "list",
+     "items": [
+      "How many different services or products do you sell? One points to a landing page, several to a website.",
+      "Where should customers come from? If only from ads, a landing page may be enough. For Google you need separate pages.",
+      "What do people want to see before they buy? If it’s case studies, the team and detailed answers, you need a website."
+     ],
+     "ordered": true
+    },
+    {
+     "type": "text",
+     "text": "You’ll find prices in [How much does a website cost?](/en/blog/how-much-does-a-website-cost), and the way we work on the [web development](/en/services/web-development) page."
+    },
+    {
+     "type": "section",
+     "title": "Common questions"
+    },
+    {
+     "type": "subheading",
+     "text": "Can a landing page rank on Google?"
+    },
+    {
+     "type": "text",
+     "text": "It can, but usually for one or two searches. To appear for different searches you need a page for each topic."
+    },
+    {
+     "type": "subheading",
+     "text": "Can a landing page become a full website later?"
+    },
+    {
+     "type": "text",
+     "text": "Yes. We build with Next.js, so new pages can be added to the existing base without starting again."
+    },
+    {
+     "type": "subheading",
+     "text": "Which is better for several countries or languages?"
+    },
+    {
+     "type": "text",
+     "text": "A website. Each language needs its own set of pages, so that search engines can show the right version to the right people."
+    }
+   ],
+   "seo": {
+    "title": "Landing Page or Website: Which Do You Need?",
+    "description": "Landing page or full website? Compare price, timeline and where customers come from, then use three simple questions to choose the right format."
+   }
+  }
+ },
+ {
+  "slug": "website-development-process",
+  "ukSlug": "etapy-stvorennia-saitu",
+  "published": true,
+  "doc": {
+   "headline": [
+    {
+     "t": "From brief"
+    },
+    {
+     "t": "to launch:",
+     "dim": true
+    },
+    {
+     "t": "7 stages"
+    }
+   ],
+   "title": "Website development process: 7 stages from brief to launch",
+   "excerpt": "What happens at each stage of building a website, what you need to prepare and where time usually gets lost.",
+   "lead": "We build a website in seven stages. A landing page takes from 1 week, a company website from 2 weeks and an online store from 4 weeks. Here is what happens at each step and where projects tend to get stuck.",
+   "category": "development",
+   "date": "2026-12-30",
+   "cover": {
+    "illustration": "knot"
+   },
+   "note": {
+    "label": "In short",
+    "text": "Missing copy and photos delay projects more often than development does.\n\nStart collecting them while the design is under way."
+   },
+   "cta": {
+    "headline": [
+     {
+      "t": "Shall we start"
+     },
+     {
+      "t": "with the brief?",
+      "dim": true
+     }
+    ],
+    "text": "Tell us about your business and what you need. We’ll suggest a structure, a price and a timeline.",
+    "button": "Discuss your project"
+   },
+   "blocks": [
+    {
+     "type": "section",
+     "title": "The process at a glance"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Brief",
+      "Structure and prototype",
+      "Design",
+      "Development",
+      "Content",
+      "Testing",
+      "Launch"
+     ],
+     "ordered": true
+    },
+    {
+     "type": "section",
+     "title": "1. Brief: what you sell and to whom"
+    },
+    {
+     "type": "text",
+     "text": "First we find out what the business does, who its customers are and what the website should achieve: collect enquiries, sell, or explain a complex service. After the brief you get a price and a timeline."
+    },
+    {
+     "type": "subheading",
+     "text": "What to prepare"
+    },
+    {
+     "type": "list",
+     "items": [
+      "a few websites you like and a few you don’t;",
+      "your logo and brand colours, if you have them;",
+      "a list of services or products;",
+      "the name of the person who will answer enquiries from the site."
+     ]
+    },
+    {
+     "type": "text",
+     "text": "We explain what to write in [How to write a website brief](/en/blog/how-to-write-a-website-brief)."
+    },
+    {
+     "type": "section",
+     "title": "2. Structure and prototype"
+    },
+    {
+     "type": "text",
+     "text": "Before drawing anything we map the site and make a prototype: which pages it needs, what goes on each one and where every button leads. Changes are cheapest at this point. Moving a block in a prototype takes a minute, while reworking a finished design can take a day.\n\nWe also decide which searches each page should answer. “Online store development” and “dental website design” are different searches, so they need different pages."
+    },
+    {
+     "type": "highlight",
+     "text": "Structure decides whether people find what they need. Design decides whether they want to stay."
+    },
+    {
+     "type": "section",
+     "title": "3. Design"
+    },
+    {
+     "type": "text",
+     "text": "We draw the key pages in your style, starting with the home page and one service page. Once you approve those, we do the rest. The mobile version is planned separately, because many visitors will only ever see the site on a phone.\n\nIf you don’t have a brand yet, we begin with the [logo and identity](/en/services/branding)."
+    },
+    {
+     "type": "section",
+     "title": "4. Development"
+    },
+    {
+     "type": "text",
+     "text": "We build the site in Next.js, then connect the admin panel, forms, payments, delivery and your CRM where the project needs them."
+    },
+    {
+     "type": "insight",
+     "text": "Ask to see the site at a test address before launch. Small things then get fixed calmly, not on release day."
+    },
+    {
+     "type": "section",
+     "title": "5. Content"
+    },
+    {
+     "type": "text",
+     "text": "Text, photos, prices and products. This stage slips most often, because much of the content comes from the client. We can write the copy ourselves and move products over from a spreadsheet, an old website or social media.\n\nIn [PumpLab](/en/projects/pumplab) we moved the whole range into the store from Instagram."
+    },
+    {
+     "type": "section",
+     "title": "6. Testing"
+    },
+    {
+     "type": "text",
+     "text": "We check the site on phones, tablets and computers in different browsers and walk through the main tasks: find a service, send an enquiry, place and pay for an order. We also check speed and make sure that enquiries really arrive."
+    },
+    {
+     "type": "section",
+     "title": "7. Launch and what comes next"
+    },
+    {
+     "type": "text",
+     "text": "We connect the domain and analytics, add the site to Google Search Console and submit the sitemap. You get access to the admin panel and can change text, prices and photos yourself.\n\nEnquiries from search don’t start on day one. Google needs time to index new pages and work out which searches they fit."
+    },
+    {
+     "type": "quote",
+     "lines": [
+      {
+       "t": "Launch isn’t"
+      },
+      {
+       "t": "the end of the project.",
+       "dim": true
+      },
+      {
+       "t": "It’s the site’s first working day."
+      }
+     ]
+    },
+    {
+     "type": "section",
+     "title": "Working remotely"
+    },
+    {
+     "type": "text",
+     "text": "We run every project online, so the stages work the same wherever you are:"
+    },
+    {
+     "type": "list",
+     "items": [
+      "you see the prototype, the design and the test site by link;",
+      "you approve each stage before the next one begins;",
+      "decisions are written down, so nobody has to remember what was said on a call."
+     ]
+    },
+    {
+     "type": "text",
+     "text": "One person on your side should gather the feedback. Three sets of comments that contradict each other can cost more time than any technical problem."
+    },
+    {
+     "type": "section",
+     "title": "How much it costs"
+    },
+    {
+     "type": "text",
+     "text": "A landing page starts at €300, a company website at €900 and an online store at €1,800. A redesign is priced individually. There is a full breakdown in [How much does a website cost?](/en/blog/how-much-does-a-website-cost)"
+    },
+    {
+     "type": "section",
+     "title": "Common questions"
+    },
+    {
+     "type": "subheading",
+     "text": "What do you need from us?"
+    },
+    {
+     "type": "text",
+     "text": "Answers to the brief, a logo and photos if you have them, and one person who approves the stages. We can write the copy."
+    },
+    {
+     "type": "subheading",
+     "text": "Can we change the design after approving it?"
+    },
+    {
+     "type": "text",
+     "text": "Yes, but changes are cheaper at the prototype stage. That’s why we agree the structure first."
+    },
+    {
+     "type": "subheading",
+     "text": "Who runs the website after launch?"
+    },
+    {
+     "type": "text",
+     "text": "You do, through the admin panel. If you need new features or help later, we agree that separately."
+    }
+   ],
+   "seo": {
+    "title": "Website Development Process: 7 Stages",
+    "description": "How a website gets built: brief, structure, design, development, content, testing and launch. See what to prepare and where projects usually lose time."
+   }
+  }
+ },
+ {
+  "slug": "how-to-choose-a-web-design-agency",
+  "ukSlug": "yak-vybraty-ahentsiiu-dlia-rozrobky-saitu",
+  "published": true,
+  "doc": {
+   "headline": [
+    {
+     "t": "8 questions"
+    },
+    {
+     "t": "before you choose",
+     "dim": true
+    },
+    {
+     "t": "an agency"
+    }
+   ],
+   "title": "How to choose a web design agency: 8 questions to ask first",
+   "excerpt": "What to ask a web design agency before you sign, how a good one answers and which signs should worry you.",
+   "lead": "Look past the portfolio. A good agency understands your problem, names the price and timeline before work starts, and gives you a website you can run yourself. Here are eight questions for any agency, with our own answers.",
+   "category": "business",
+   "date": "2026-12-30",
+   "cover": {
+    "illustration": "knot"
+   },
+   "note": {
+    "label": "How to use this",
+    "text": "You can put each question to any agency.\n\nAfter each one we give our own answer, so you have something to compare with."
+   },
+   "cta": {
+    "headline": [
+     {
+      "t": "Put these"
+     },
+     {
+      "t": "questions to us",
+      "dim": true
+     }
+    ],
+    "text": "Tell us about your project. We’ll answer each question and give you a price before we start.",
+    "button": "Ask us"
+   },
+   "blocks": [
+    {
+     "type": "section",
+     "title": "Start with the problem"
+    },
+    {
+     "type": "text",
+     "text": "Before you write to anyone, decide three things: what the website should do, who it’s for and when you need it. With that description you’ll quickly see who has thought about your case and who has sent a template."
+    },
+    {
+     "type": "highlight",
+     "text": "A good agency asks questions first and names a price second."
+    },
+    {
+     "type": "section",
+     "title": "8 questions to ask"
+    },
+    {
+     "type": "subheading",
+     "text": "1. Have you done similar projects?"
+    },
+    {
+     "type": "text",
+     "text": "They don’t need to be in your industry, but the problem should be similar: a store with a large catalogue, a service site with booking, a landing page for ads. Ask to see live websites as well as pictures.\n\nOurs include [Clave Shop](/en/projects/clave-shop), a spare parts store for a client in Canada, and the [Softh CTO](/en/projects/softh-cto) dental clinic website."
+    },
+    {
+     "type": "subheading",
+     "text": "2. How much will it cost, and can the price change?"
+    },
+    {
+     "type": "text",
+     "text": "A normal answer is a rough figure before the brief and an exact one after it, still before work starts. Be careful if nobody will name a price, or if it will be “clarified along the way” with no clear reason.\n\nOur starting points are €300 for a landing page, €900 for a company website and €1,800 for an online store."
+    },
+    {
+     "type": "subheading",
+     "text": "3. What are the stages, and how long will they take?"
+    },
+    {
+     "type": "text",
+     "text": "Ask for a list: structure, design, development, testing, launch. You should know what you’ll receive and when. We describe ours in [Website development process](/en/blog/website-development-process)."
+    },
+    {
+     "type": "subheading",
+     "text": "4. Will I be able to update the site myself?"
+    },
+    {
+     "type": "text",
+     "text": "If every new price or photo has to be ordered from a developer, the site will soon be out of date. Ask whether there is an admin panel and what exactly you can edit in it. Ours covers text, prices, photos and products."
+    },
+    {
+     "type": "subheading",
+     "text": "5. Who will own the website and the domain?"
+    },
+    {
+     "type": "text",
+     "text": "The domain should be registered to you, and you should hold the hosting and admin logins. Otherwise you can lose the site when you change supplier."
+    },
+    {
+     "type": "subheading",
+     "text": "6. What will the site be built with?"
+    },
+    {
+     "type": "text",
+     "text": "The answer should be specific and explained. We use Next.js for most sites: pages load quickly and search engines read them well."
+    },
+    {
+     "type": "subheading",
+     "text": "7. What about SEO?"
+    },
+    {
+     "type": "text",
+     "text": "Page titles and descriptions, a sitemap and structured data should be part of development. Ongoing SEO is separate work. Be wary of anyone who promises first place on Google."
+    },
+    {
+     "type": "subheading",
+     "text": "8. What happens after launch?"
+    },
+    {
+     "type": "text",
+     "text": "Ask who fixes bugs and how new features are priced. It’s best to agree on this before you start."
+    },
+    {
+     "type": "section",
+     "title": "If the agency is in another country"
+    },
+    {
+     "type": "text",
+     "text": "Plenty of good projects are done remotely. We’re based in Ukraine and work this way ourselves. It helps to check a few more things:"
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Language.** Who will you talk to every week, and are you comfortable talking to them?",
+      "**Time zone.** How many working hours do you share?",
+      "**Contract and payment.** What currency, what stages, and what do you receive for each payment?",
+      "**Personal data.** Who will have access to customer data, and where will it be stored?"
+     ]
+    },
+    {
+     "type": "insight",
+     "text": "Ask for a small first step, such as a paid prototype or a single page. A week of working together tells you more than a long presentation."
+    },
+    {
+     "type": "section",
+     "title": "Red flags"
+    },
+    {
+     "type": "list",
+     "items": [
+      "a price with no questions about your business;",
+      "no live examples;",
+      "an offer to register the domain or hosting in the agency’s name;",
+      "no admin panel, or a promise that it will come later;",
+      "full payment up front with no contract and no stages."
+     ]
+    },
+    {
+     "type": "quote",
+     "lines": [
+      {
+       "t": "A website is a tool."
+      },
+      {
+       "t": "You’ll be using it",
+       "dim": true
+      },
+      {
+       "t": "for years."
+      }
+     ]
+    },
+    {
+     "type": "section",
+     "title": "Common questions"
+    },
+    {
+     "type": "subheading",
+     "text": "Freelancer or agency?"
+    },
+    {
+     "type": "text",
+     "text": "A freelancer can cost less for a simple landing page. An agency makes sense when you need design, development, copy and integrations together, and the project shouldn’t stop if one person falls ill."
+    },
+    {
+     "type": "subheading",
+     "text": "Do you work with clients in Europe and the UK?"
+    },
+    {
+     "type": "text",
+     "text": "Yes. We work remotely and agree call times that suit both sides."
+    },
+    {
+     "type": "subheading",
+     "text": "Where do we start?"
+    },
+    {
+     "type": "text",
+     "text": "Write to us about what your business does and what the website should achieve. We’ll ask a few questions, then name a price and a timeline. You can also look at our [services](/en/services) first."
+    }
+   ],
+   "seo": {
+    "title": "How to Choose a Web Design Agency: 8 Questions",
+    "description": "Eight questions to ask a web design agency before you sign: price, timeline, ownership, SEO and support. Includes our own answers and the red flags."
+   }
+  }
+ },
+ {
+  "slug": "signs-you-need-a-website-redesign",
+  "ukSlug": "yak-zrozumity-shcho-saytu-potriben-redyzayn",
+  "published": true,
+  "doc": {
+   "headline": [
+    {
+     "t": "7 signs"
+    },
+    {
+     "t": "your website needs",
+     "dim": true
+    },
+    {
+     "t": "a redesign"
+    }
+   ],
+   "title": "7 signs your website needs a redesign",
+   "excerpt": "How to tell that a website no longer supports the business, and when a smaller fix is enough.",
+   "lead": "Being tired of your website isn’t a reason to redesign it. The time comes when the site stops doing its job for the business and for the people who use it. Here are seven signs, and a way to check each one.",
+   "category": "design",
+   "date": "2026-12-30",
+   "cover": {
+    "illustration": "lattice"
+   },
+   "note": {
+    "label": "How to read this",
+    "text": "One sign doesn’t always mean a full redesign. Sometimes it’s enough to rework a single step.\n\nSeveral at once are a good reason to look at the whole site."
+   },
+   "cta": {
+    "headline": [
+     {
+      "t": "Does this"
+     },
+     {
+      "t": "sound familiar?",
+      "dim": true
+     }
+    ],
+    "text": "We can review your current site and show you where design or structure is holding it back.",
+    "button": "Discuss a redesign"
+   },
+   "blocks": [
+    {
+     "type": "section",
+     "title": "1. The site no longer matches the business"
+    },
+    {
+     "type": "text",
+     "text": "Companies change faster than their websites. New services, customers and markets appear, while the home page still describes the business as it was a few years ago.\n\nThere’s a simple test. Show the site to someone who doesn’t know your company and ask what you do and for whom. If the answer doesn’t match what you sell today, new colours won’t fix it."
+    },
+    {
+     "type": "highlight",
+     "text": "It’s time for a redesign when the website describes a company that no longer exists."
+    },
+    {
+     "type": "section",
+     "title": "2. People can’t find what they need"
+    },
+    {
+     "type": "text",
+     "text": "Menus grow along with the business, and each new section goes wherever there was room. In the end the structure reflects how the company is organised, not how customers think."
+    },
+    {
+     "type": "subheading",
+     "text": "What to check"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Which questions does your team hear most often, although the answers are already on the site?",
+      "How many steps does it take to get from the home page to your main service?",
+      "Would someone outside the company understand the section names?"
+     ]
+    },
+    {
+     "type": "text",
+     "text": "If support explains the same thing every day, the site is passing its work on to your team."
+    },
+    {
+     "type": "section",
+     "title": "3. Traffic is steady, but conversions fall"
+    },
+    {
+     "type": "text",
+     "text": "People arrive and leave without buying or writing to you. Ads and search are working, so the loss happens on the site itself."
+    },
+    {
+     "type": "insight",
+     "text": "Look at the exact step where people leave, not only at the overall conversion rate. The problem is often local, and that decides how much needs to change."
+    },
+    {
+     "type": "text",
+     "text": "Find the cause before you change the whole design. It may be an unclear offer, a form with too many fields, slow loading or too little information to make a decision."
+    },
+    {
+     "type": "illustration",
+     "name": "wave"
+    },
+    {
+     "type": "section",
+     "title": "4. The mobile version is a problem"
+    },
+    {
+     "type": "text",
+     "text": "Mobile layouts are often made last, by squeezing the desktop page into a narrow screen. Everything technically works, but the buttons are tiny, tables can’t be read and forms are awkward to fill in.\n\nUse your own phone the way a new customer would: find a service, check the price, send an enquiry. If it annoys you, it annoys your buyers too."
+    },
+    {
+     "type": "quote",
+     "lines": [
+      {
+       "t": "A good redesign"
+      },
+      {
+       "t": "starts with the problem,",
+       "dim": true
+      },
+      {
+       "t": "not with the interface."
+      }
+     ]
+    },
+    {
+     "type": "section",
+     "title": "5. Every new page is a separate project"
+    },
+    {
+     "type": "text",
+     "text": "Similar blocks look different, and each new page has to be designed from scratch. Over time you collect versions of buttons, font sizes and spacing that nobody controls.\n\nSimple edits then take far too long, and the team is afraid to touch old pages because a change in one place breaks another. **At that point design is a question of cost: every further change is more expensive than it should be.**"
+    },
+    {
+     "type": "section",
+     "title": "6. The technology holds you back"
+    },
+    {
+     "type": "text",
+     "text": "Sometimes the platform decides what the design can be. A feature can’t be added without rebuilding, the CRM is connected through workarounds, and changing a line of text takes a developer."
+    },
+    {
+     "type": "highlight",
+     "text": "If you plan the business around the limits of the website, the website is running the business."
+    },
+    {
+     "type": "text",
+     "text": "In this case, look at design and technology together. A new interface on the old base only postpones the same problem. We wrote about this in [When an off-the-shelf CMS is no longer enough](/en/blog/custom-website-vs-cms)."
+    },
+    {
+     "type": "section",
+     "title": "7. The brand has changed and the site hasn’t"
+    },
+    {
+     "type": "text",
+     "text": "You have new positioning, a different audience and an updated identity, but the website still speaks in the old voice. A customer sees one company in your presentation and another online, and trust drops before the first conversation."
+    },
+    {
+     "type": "section",
+     "title": "How to redesign without losing search traffic"
+    },
+    {
+     "type": "text",
+     "text": "A new site can lose positions if nobody plans the move. Before launch:"
+    },
+    {
+     "type": "list",
+     "items": [
+      "List the pages that bring visitors from search today.",
+      "Keep their addresses, or set up a permanent redirect from each old address to the closest new one.",
+      "Keep the content people come for, even if it looks different.",
+      "After launch, submit the new sitemap and watch Search Console for errors."
+     ],
+     "ordered": true
+    },
+    {
+     "type": "section",
+     "title": "Where to start"
+    },
+    {
+     "type": "text",
+     "text": "If you recognised several signs, begin with a review of what can stay and what should change. A redesign is priced individually, because the cost depends on the current site. You can read more on the [UX/UI design](/en/services/ux-ui) and [web development](/en/services/web-development) pages."
+    }
+   ],
+   "seo": {
+    "title": "7 Signs Your Website Needs a Redesign",
+    "description": "Falling conversions, a clumsy mobile version, a site that describes last year’s business: seven signs you need a redesign, with a quick check for each."
+   },
+   "featured": true
+  }
+ },
+ {
+  "slug": "how-to-write-a-website-brief",
+  "ukSlug": "yakyi-bryf-dopomahaie-dyzaineru",
+  "published": true,
+  "doc": {
+   "headline": [
+    {
+     "t": "A brief"
+    },
+    {
+     "t": "your designer",
+     "dim": true
+    },
+    {
+     "t": "can use"
+    }
+   ],
+   "title": "How to write a website brief your designer can use",
+   "excerpt": "What to describe before the project starts, what to leave for research, and a five-question version for busy people.",
+   "lead": "A good website brief describes the problem and leaves the design to the designer. We need to know who your customers are, what they should do on the site and how you differ from competitors. Colours and button positions come later.",
+   "category": "design",
+   "date": "2026-12-30",
+   "cover": {
+    "illustration": "lattice"
+   },
+   "note": {
+    "label": "How to use this",
+    "text": "Answer the questions below before the project starts.\n\nIf you don’t know an answer, write that down. It’s useful to know too."
+   },
+   "cta": {
+    "headline": [
+     {
+      "t": "Shall we fill in"
+     },
+     {
+      "t": "the brief together?",
+      "dim": true
+     }
+    ],
+    "text": "Tell us about your business in a few sentences. We’ll ask the rest.",
+    "button": "Start the brief"
+   },
+   "blocks": [
+    {
+     "type": "section",
+     "title": "Why you need a brief"
+    },
+    {
+     "type": "text",
+     "text": "Without a brief the designer guesses, and you explain the same thing again and again in the comments. With one, even the first version is close to what you need.\n\nIt also makes quotes comparable. If three agencies receive the same description, you can see who priced what."
+    },
+    {
+     "type": "highlight",
+     "text": "The brief describes the problem. The designer looks for the solution."
+    },
+    {
+     "type": "section",
+     "title": "What to include"
+    },
+    {
+     "type": "subheading",
+     "text": "The business and the product"
+    },
+    {
+     "type": "list",
+     "items": [
+      "What you do, in one or two sentences.",
+      "What exactly you sell through the site.",
+      "How you differ from competitors, in concrete terms. “Quality and service” doesn’t count."
+     ]
+    },
+    {
+     "type": "subheading",
+     "text": "Your customers"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Who buys: their role, their situation and what makes them start looking.",
+      "Which countries they’re in and which languages they read.",
+      "The questions they ask most often.",
+      "What stops them from buying."
+     ]
+    },
+    {
+     "type": "subheading",
+     "text": "The goal of the site"
+    },
+    {
+     "type": "list",
+     "items": [
+      "The action people should take: send an enquiry, buy, book or call.",
+      "How you’ll know the site is working."
+     ]
+    },
+    {
+     "type": "subheading",
+     "text": "What you already have"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Logo, colours, fonts, photos and copy.",
+      "The current site and what’s wrong with it.",
+      "Limits: deadline, budget and integrations you can’t do without."
+     ]
+    },
+    {
+     "type": "insight",
+     "text": "The most useful line in a brief is the list of questions customers ask your sales team. It shapes both the structure of the site and the FAQ."
+    },
+    {
+     "type": "section",
+     "title": "What to leave for research"
+    },
+    {
+     "type": "text",
+     "text": "You don’t need to decide how many blocks there will be or where the button goes. The designer will work that out after looking at your customers and competitors. If you have a picture in mind, describe it as a wish, not a requirement.\n\nIt helps to send three to five websites you like and to say **what exactly** you like about them: the mood, the simplicity, the photos, the way prices are shown. A list of links with no comments tells us very little."
+    },
+    {
+     "type": "quote",
+     "lines": [
+      {
+       "t": "“Make it modern”"
+      },
+      {
+       "t": "isn’t a brief.",
+       "dim": true
+      },
+      {
+       "t": "“Customers can’t find the prices” is."
+      }
+     ]
+    },
+    {
+     "type": "section",
+     "title": "The five-question brief"
+    },
+    {
+     "type": "text",
+     "text": "If you’re short of time, these answers are enough:"
+    },
+    {
+     "type": "list",
+     "items": [
+      "What does your business do, and who are your customers?",
+      "What should people do on the website?",
+      "Why do customers choose you over competitors?",
+      "What do you already have: logo, copy, photos?",
+      "When do you need the site?"
+     ],
+     "ordered": true
+    },
+    {
+     "type": "text",
+     "text": "That lets us give you a price and a timeline. We ask the rest at the first meeting. The next steps are in [Website development process](/en/blog/website-development-process) and on the [UX/UI design](/en/services/ux-ui) page."
+    },
+    {
+     "type": "section",
+     "title": "Common questions"
+    },
+    {
+     "type": "subheading",
+     "text": "Can we start without a brief?"
+    },
+    {
+     "type": "text",
+     "text": "Yes. We can begin with a short call, ask the questions ourselves and write the brief for you."
+    },
+    {
+     "type": "subheading",
+     "text": "How long does it take?"
+    },
+    {
+     "type": "text",
+     "text": "The short version takes 10–15 minutes. We put together a detailed one with you at the first meeting."
+    },
+    {
+     "type": "subheading",
+     "text": "Should I name my budget?"
+    },
+    {
+     "type": "text",
+     "text": "Yes, at least a range. It shows us what to do first and what to leave for later, instead of suggesting something you can’t use."
+    }
+   ],
+   "seo": {
+    "title": "How to Write a Website Brief (5 Questions)",
+    "description": "What to include in a website brief: your business, customers, goals and materials. Plus a five-question version you can fill in within 15 minutes."
+   }
+  }
+ },
+ {
+  "slug": "custom-website-vs-cms",
+  "ukSlug": "koly-hotovoi-cms-ne-vystachaie",
+  "published": true,
+  "doc": {
+   "headline": [
+    {
+     "t": "When a CMS"
+    },
+    {
+     "t": "is no longer",
+     "dim": true
+    },
+    {
+     "t": "enough"
+    }
+   ],
+   "title": "When an off-the-shelf CMS is no longer enough",
+   "excerpt": "Six signs that a template or website builder has become a limit, and how to work out whether a custom site pays off.",
+   "lead": "A ready-made CMS or website builder is a good way to start. Custom development makes more sense when plugins and subscriptions cost more than a new site would, pages are slow, and the feature you need is either impossible or breaks something else.",
+   "category": "development",
+   "date": "2026-12-30",
+   "cover": {
+    "illustration": "knot"
+   },
+   "note": {
+    "label": "In short",
+    "text": "A ready-made CMS trades freedom for speed.\n\nWhen the compromises outweigh the benefits, it’s time to price a custom site."
+   },
+   "cta": {
+    "headline": [
+     {
+      "t": "Reached"
+     },
+     {
+      "t": "the limits?",
+      "dim": true
+     }
+    ],
+    "text": "Tell us what you can’t do on your current site. We’ll say whether it’s worth moving and what it would cost.",
+    "button": "Discuss your site"
+   },
+   "blocks": [
+    {
+     "type": "section",
+     "title": "There’s nothing wrong with a CMS"
+    },
+    {
+     "type": "text",
+     "text": "WordPress, website builders and ready-made store platforms let you launch quickly and cheaply. For a first site, or to test an idea, that’s often the right choice.\n\nProblems begin when the business grows and the site can’t follow."
+    },
+    {
+     "type": "highlight",
+     "text": "A CMS is made for typical tasks. Over time your business becomes less typical."
+    },
+    {
+     "type": "section",
+     "title": "6 signs the template has become a limit"
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Plugins conflict.** After an update one module breaks another, and someone has to repair the site.",
+      "**Pages are slow.** The theme loads code for features you don’t use, and you notice it most on a phone.",
+      "**Subscriptions grow.** Monthly fees for the platform and paid modules catch up with the cost of development.",
+      "**The feature you need isn’t possible.** An unusual calculator, choosing a product by specification, your own discount rules.",
+      "**Data is scattered.** Enquiries are in email, orders in one system, customers in another, and people copy everything by hand.",
+      "**Design hits a wall.** Any page that doesn’t fit the template looks like a patch."
+     ]
+    },
+    {
+     "type": "section",
+     "title": "What a custom site gives you"
+    },
+    {
+     "type": "list",
+     "items": [
+      "it does what the business needs, without extra code;",
+      "pages load quickly: we build with Next.js;",
+      "the admin panel follows your process;",
+      "payments, CRM and delivery connect directly, without plugins in between;",
+      "there’s no monthly subscription for the platform itself."
+     ]
+    },
+    {
+     "type": "text",
+     "text": "[Clave Shop](/en/projects/clave-shop) is a good example. It’s a spare parts catalogue where buyers choose by exact specification and every combination of options has its own price. Payment goes through Stripe Checkout, and delivery is calculated for the actual parcel. On a template this would have taken several plugins."
+    },
+    {
+     "type": "section",
+     "title": "When it’s too early to move"
+    },
+    {
+     "type": "list",
+     "items": [
+      "the business has just started and you don’t yet know what sells;",
+      "the current site copes, and the real problem is the ads, the copy or the prices;",
+      "you have no time to move the content right now."
+     ]
+    },
+    {
+     "type": "quote",
+     "lines": [
+      {
+       "t": "Move when the limits"
+      },
+      {
+       "t": "cost you more",
+       "dim": true
+      },
+      {
+       "t": "than development."
+      }
+     ]
+    },
+    {
+     "type": "section",
+     "title": "How to work it out"
+    },
+    {
+     "type": "text",
+     "text": "Add up one year: the platform subscription, paid plugins, developer time spent on fixes and orders lost because of a slow site. Then compare it with the price of a new one. Ours start at €900 for a company website and €1,800 for an online store."
+    },
+    {
+     "type": "insight",
+     "text": "Look at two or three years, not just the first one. Subscriptions repeat every year, while development is paid for once and followed only by hosting, support and the changes you choose to make."
+    },
+    {
+     "type": "text",
+     "text": "If you run a store, see [How much does an online store cost?](/en/blog/how-much-does-an-online-store-cost) and the [ecommerce website development](/en/services/ecommerce-website-development) page."
+    },
+    {
+     "type": "section",
+     "title": "Common questions"
+    },
+    {
+     "type": "subheading",
+     "text": "Can you move our products and pages from the old site?"
+    },
+    {
+     "type": "text",
+     "text": "Yes. We move the content and set up redirects from the old addresses, to protect your positions on Google."
+    },
+    {
+     "type": "subheading",
+     "text": "Will I be able to edit the new site myself?"
+    },
+    {
+     "type": "text",
+     "text": "Yes. Text, prices, photos and products are changed in the admin panel without a developer."
+    },
+    {
+     "type": "subheading",
+     "text": "How long does the move take?"
+    },
+    {
+     "type": "text",
+     "text": "About as long as building a new site: from 2 weeks for a company website and from 4 weeks for a store."
+    }
+   ],
+   "seo": {
+    "title": "Custom Website vs CMS: When to Switch",
+    "description": "Conflicting plugins, slow pages, growing subscriptions: six signs that your CMS holds you back, and a simple way to work out whether a custom site pays off."
+   }
+  }
+ },
+ {
+  "slug": "logo-or-brand-identity",
+  "ukSlug": "logotyp-chy-brend-systema",
+  "published": true,
+  "doc": {
+   "headline": [
+    {
+     "t": "Logo or"
+    },
+    {
+     "t": "brand identity?",
+     "dim": true
+    }
+   ],
+   "title": "Logo or brand identity: what does your business need?",
+   "excerpt": "When a logo is enough, when you need a full identity, and how to start without a hundred-page brand book.",
+   "lead": "A logo is enough while the business is small and one person makes all the layouts. You need a brand identity when there’s a lot of material, different people produce it, and the company looks different every time.",
+   "category": "branding",
+   "date": "2026-12-30",
+   "cover": {
+    "illustration": "flower"
+   },
+   "note": {
+    "label": "In short",
+    "text": "A logo is a mark.\n\nA brand identity is the set of rules by which the mark, colours, fonts and graphics work together on the site, on social media and in print."
+   },
+   "cta": {
+    "headline": [
+     {
+      "t": "Need a brand"
+     },
+     {
+      "t": "people recognise?",
+      "dim": true
+     }
+    ],
+    "text": "Tell us where customers see you and what you already have. We’ll suggest where to start.",
+    "button": "Discuss your brand"
+   },
+   "blocks": [
+    {
+     "type": "section",
+     "title": "What’s the difference?"
+    },
+    {
+     "type": "text",
+     "text": "A **logo** is a mark and a name. It answers the question “who is this?”\n\nA **brand identity** is a set of rules for colours, fonts, graphics, photo style and layouts. It answers the question “how do we look everywhere?”"
+    },
+    {
+     "type": "highlight",
+     "text": "People can recognise a logo. They recognise a strong identity even when the logo isn’t there."
+    },
+    {
+     "type": "section",
+     "title": "When a logo is enough"
+    },
+    {
+     "type": "list",
+     "items": [
+      "the business has just started and is still finding its audience;",
+      "there’s little to design: a sign, a business card, a profile picture;",
+      "one person makes every layout and keeps the style in their head."
+     ]
+    },
+    {
+     "type": "text",
+     "text": "In this case a good mark and a basic palette are a better use of the budget than a thick rule book nobody opens."
+    },
+    {
+     "type": "section",
+     "title": "When you need a brand identity"
+    },
+    {
+     "type": "list",
+     "items": [
+      "you have a website, social media, ads, packaging or print, and all of it should look like one company;",
+      "different people or suppliers make the layouts;",
+      "you’re entering a new market or relaunching the brand;",
+      "competitors look alike and you need to stand out."
+     ]
+    },
+    {
+     "type": "text",
+     "text": "There’s one reliable sign. If every new banner turns into a long discussion about which colours and fonts are right, you already need the rules."
+    },
+    {
+     "type": "insight",
+     "text": "For [Clave Shop](/en/projects/clave-shop) we created a new identity together with the online store, so the brand was designed from the start to work both on the site and in the catalogue."
+    },
+    {
+     "type": "section",
+     "title": "What an identity includes"
+    },
+    {
+     "type": "list",
+     "items": [
+      "the logo and its versions: horizontal, compact and the mark alone;",
+      "colours with codes for screen and print;",
+      "fonts and rules for where each is used;",
+      "graphic elements: patterns, icons and shapes;",
+      "photo and illustration style;",
+      "templates for stories, posts, presentations and business cards."
+     ]
+    },
+    {
+     "type": "text",
+     "text": "The scope depends on where the brand lives. A company that works only online needs templates for its site and social media, not branded pens."
+    },
+    {
+     "type": "quote",
+     "lines": [
+      {
+       "t": "A brand is repetition:"
+      },
+      {
+       "t": "the same thing,",
+       "dim": true
+      },
+      {
+       "t": "everywhere."
+      }
+     ]
+    },
+    {
+     "type": "section",
+     "title": "Before you enter a new market"
+    },
+    {
+     "type": "text",
+     "text": "If you plan to work in several countries, check a few things while the brand is still being designed:"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Does the name read and sound right in the languages you’ll use?",
+      "Does the font support every alphabet and special character you need?",
+      "Are the domain and social media names free?",
+      "Is the name already registered as a trade mark in your category? A lawyer can check this properly."
+     ]
+    },
+    {
+     "type": "section",
+     "title": "How to start"
+    },
+    {
+     "type": "list",
+     "items": [
+      "List every place where customers see your brand.",
+      "Mark what you produce most often.",
+      "Start the identity with those items and add the rest later."
+     ],
+     "ordered": true
+    },
+    {
+     "type": "text",
+     "text": "You can read about our approach on the [branding](/en/services/branding) page. If you need a website as well, see [web development](/en/services/web-development)."
+    },
+    {
+     "type": "section",
+     "title": "Common questions"
+    },
+    {
+     "type": "subheading",
+     "text": "Can we make the logo now and the identity later?"
+    },
+    {
+     "type": "text",
+     "text": "Yes. Make sure the logo has simple versions and clear colours from the start, and the rest can be built around it."
+    },
+    {
+     "type": "subheading",
+     "text": "How long does it take?"
+    },
+    {
+     "type": "text",
+     "text": "It depends on the number of items. A mark with a basic palette is quicker; a full identity with templates takes longer. We give you a timeline after the brief."
+    },
+    {
+     "type": "subheading",
+     "text": "Do we need a brand book?"
+    },
+    {
+     "type": "text",
+     "text": "You need a document people actually use. A few pages are often enough."
+    }
+   ],
+   "seo": {
+    "title": "Logo or Brand Identity: What Do You Need?",
+    "description": "What’s the difference between a logo and a brand identity? See when a logo is enough, what an identity includes and how to start with what you use most."
+   }
+  }
+ },
+ {
+  "slug": "what-to-automate-first",
+  "ukSlug": "shcho-avtomatyzuvaty-pershym",
+  "published": true,
+  "doc": {
+   "headline": [
+    {
+     "t": "What to automate"
+    },
+    {
+     "t": "first?",
+     "dim": true
+    }
+   ],
+   "title": "What to automate first: enquiries, orders or reports?",
+   "excerpt": "How to choose the first process to automate, and why enquiries usually come before orders and reports.",
+   "lead": "Automate the task that repeats most often and where mistakes cost the most. For most small businesses that means enquiries: they arrive every day, and a lost one is a lost customer. Orders come next, and reports once the first two work.",
+   "category": "development",
+   "date": "2026-12-30",
+   "cover": {
+    "illustration": "infinity"
+   },
+   "note": {
+    "label": "In short",
+    "text": "Enquiries, then orders, then reports.\n\nAgree how the process should work before you hand it over to a system."
+   },
+   "cta": {
+    "headline": [
+     {
+      "t": "What takes up"
+     },
+     {
+      "t": "your time?",
+      "dim": true
+     }
+    ],
+    "text": "Describe a process you do by hand. We’ll suggest what to automate first and what it would cost.",
+    "button": "Discuss automation"
+   },
+   "blocks": [
+    {
+     "type": "section",
+     "title": "How to choose the first process"
+    },
+    {
+     "type": "text",
+     "text": "Write down everything your team does by hand each day. Score each item on two things: how often it repeats and what happens if someone gets it wrong. Start where both scores are high."
+    },
+    {
+     "type": "highlight",
+     "text": "Start with the task that repeats most often and costs most when it goes wrong."
+    },
+    {
+     "type": "section",
+     "title": "Enquiries: usually first"
+    },
+    {
+     "type": "text",
+     "text": "Enquiries come from the website, messengers, social media and phone calls. When they’re scattered, some get lost and others are answered too late.\n\nAfter automation:"
+    },
+    {
+     "type": "list",
+     "items": [
+      "all enquiries arrive in one place;",
+      "the right person gets a notification straight away;",
+      "everyone can see the status: new, in progress, closed;",
+      "nobody copies contacts from email into a spreadsheet."
+     ]
+    },
+    {
+     "type": "insight",
+     "text": "If you already use a CRM, start by connecting the website form to it. It’s a small job, and it removes the most common way to lose a customer."
+    },
+    {
+     "type": "section",
+     "title": "Orders: if you run a store"
+    },
+    {
+     "type": "text",
+     "text": "In an online store, the next thing to automate is the path of an order: payment, status, message to the customer, handover to delivery. If someone checks each payment and retypes each address, that’s time lost every day and a steady risk of mistakes."
+    },
+    {
+     "type": "list",
+     "items": [
+      "an online payment changes the order status by itself;",
+      "the customer gets a confirmation without anyone writing it;",
+      "delivery details aren’t retyped."
+     ]
+    },
+    {
+     "type": "text",
+     "text": "This is how [Clave Shop](/en/projects/clave-shop) works: payment goes through Stripe Checkout, the order status updates automatically, and Easyship calculates delivery."
+    },
+    {
+     "type": "section",
+     "title": "Reports: once the processes work"
+    },
+    {
+     "type": "text",
+     "text": "Reports need data. If enquiries and orders still live in chats, there’s nothing to build a report from. That’s why they come third: how many enquiries arrived, where they came from, how many became customers and how much was sold."
+    },
+    {
+     "type": "quote",
+     "lines": [
+      {
+       "t": "Automate chaos"
+      },
+      {
+       "t": "and you get automatic chaos.",
+       "dim": true
+      },
+      {
+       "t": "Agree the rules first."
+      }
+     ]
+    },
+    {
+     "type": "section",
+     "title": "Customer data"
+    },
+    {
+     "type": "text",
+     "text": "Automation moves names, phone numbers and addresses between systems. If your customers are in the EU or the UK, data protection law applies, so decide in advance:"
+    },
+    {
+     "type": "list",
+     "items": [
+      "which data you really need;",
+      "which services receive it and where they store it;",
+      "who on the team has access;",
+      "when old records are deleted."
+     ]
+    },
+    {
+     "type": "section",
+     "title": "Common mistakes"
+    },
+    {
+     "type": "list",
+     "items": [
+      "automating everything at once instead of one process;",
+      "introducing a system the team doesn’t understand and works around;",
+      "not agreeing who is responsible for an enquiry once it’s in the CRM."
+     ]
+    },
+    {
+     "type": "text",
+     "text": "You can read how we set up integrations on the [automation](/en/services/automation) page. If you need it together with a new site, see [web development](/en/services/web-development)."
+    },
+    {
+     "type": "section",
+     "title": "Common questions"
+    },
+    {
+     "type": "subheading",
+     "text": "Can you connect a CRM to our existing website?"
+    },
+    {
+     "type": "text",
+     "text": "Yes, if the site allows enquiries to be passed on. We’ll check how to do it on your platform."
+    },
+    {
+     "type": "subheading",
+     "text": "How long does it take to automate enquiries?"
+    },
+    {
+     "type": "text",
+     "text": "Connecting a website form to a CRM is a short task. We estimate more complex cases once you’ve described the process."
+    },
+    {
+     "type": "subheading",
+     "text": "Do we need a CRM at all?"
+    },
+    {
+     "type": "text",
+     "text": "Not always. If you get a few enquiries a week and one person answers them, a shared inbox may be enough. A CRM helps when there are several people or when enquiries start to slip through."
+    }
+   ],
+   "seo": {
+    "title": "What to Automate First in a Small Business",
+    "description": "Enquiries, orders or reports? A simple way to choose the first process to automate in a small business, with examples and mistakes to avoid."
+   }
+  }
+ }
+]

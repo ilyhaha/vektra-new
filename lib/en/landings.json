@@ -1,0 +1,928 @@
+[
+ {
+  "slug": "ecommerce-website-development",
+  "parent": "web-development",
+  "crumb": "Online store",
+  "linkLabel": "Ecommerce website development",
+  "h1": [
+   "Ecommerce website",
+   "development"
+  ],
+  "cap": "E-commerce",
+  "seoTitle": "Ecommerce Website Development Services",
+  "seoDescription": "Custom ecommerce websites from €1,800, live in as little as 4 weeks: catalogue with filters, basket, Stripe payments, delivery, customer accounts and an admin panel.",
+  "priceFrom": 1800,
+  "data": {
+   "sectionOrder": [
+    "included",
+    "why",
+    "when",
+    "process",
+    "work",
+    "pricing",
+    "faq",
+    "cta"
+   ],
+   "whyLeft": "Why",
+   "whyRight": "The point",
+   "whenLabel": "When you need it",
+   "processLeft": "Development",
+   "processRight": "Project stages",
+   "pricingLeft": "Price",
+   "pricingRight": "Ways to work together",
+   "heroAction": "Get a quote",
+   "includedLabel": "What’s included",
+   "pricing": [
+    {
+     "badge": "Quoted separately",
+     "title": [
+      "Redesign",
+      "or improvements"
+     ],
+     "text": "An update to your existing store: from single pages and features to a full rebuild.",
+     "features": [
+      "Audit of the current state",
+      "New design and structure",
+      "New features and integrations",
+      "Search rankings protected"
+     ],
+     "foot": "Depends on scope. We send an estimate after the audit."
+    },
+    {
+     "badge": "From €1,800",
+     "title": [
+      "Online store,",
+      "end to end"
+     ],
+     "text": "From catalogue structure to the first order on your own domain.",
+     "features": [
+      "Catalogue, filters and variants",
+      "Checkout and customer account",
+      "Stripe payments",
+      "Delivery and order statuses",
+      "Admin panel",
+      "CRM integration"
+     ],
+     "foot": "From 4 weeks.",
+     "featured": true
+    }
+   ],
+   "pricingCta": "Send a request",
+   "ctaQ": "Have a project?",
+   "ctaTag": "Contact us",
+   "ctaAction": "Discuss your project",
+   "hero": "We build online stores where shoppers find the product easily and place an order without friction,",
+   "heroRest": "and your team manages the catalogue, prices and orders without a developer.",
+   "form": "wave",
+   "includedLead": "From catalogue\nto payment and delivery.",
+   "included": [
+    {
+     "t": "Catalogue and filters",
+     "d": "Category structure, filters, search and product pages with variants and stock levels."
+    },
+    {
+     "t": "Basket and checkout",
+     "d": "A short checkout with no unnecessary fields, guest orders, promo codes and clear statuses."
+    },
+    {
+     "t": "Payment and delivery",
+     "d": "Card payments through Stripe, plus the couriers and delivery services you ship with."
+    },
+    {
+     "t": "Customer account",
+     "d": "Order history, saved addresses and repeat orders in a few clicks."
+    },
+    {
+     "t": "Admin panel",
+     "d": "Products, prices, stock, offers, content and orders in one place."
+    },
+    {
+     "t": "Integrations",
+     "d": "CRM, stock and accounting tools, email and Telegram alerts, so nobody retypes orders by hand."
+    }
+   ],
+   "whyTitle": [
+    "A store that is",
+    "easy to buy from",
+    "and easy to run."
+   ],
+   "why": [
+    {
+     "a": "A catalogue",
+     "b": "without the chaos",
+     "text": "Categories, filters and product variants (flavour, size, pack) are organised so shoppers find what they need in a few clicks."
+    },
+    {
+     "a": "A short",
+     "b": "checkout",
+     "text": "As few fields and steps to payment as possible. Every extra field is one more reason to abandon the basket."
+    },
+    {
+     "a": "Control",
+     "b": "without a developer",
+     "text": "Your team changes products, prices, stock, offers and orders on its own."
+    }
+   ],
+   "whenTitle": [
+    "When a store",
+    "needs a system",
+    "of its own."
+   ],
+   "when": [
+    {
+     "t": "Your first store",
+     "d": "You sell on Instagram or marketplaces and want a sales channel you own."
+    },
+    {
+     "t": "Moving off a website builder",
+     "d": "A template store is slow, limits the design or won’t connect to the services you need."
+    },
+    {
+     "t": "A complex range",
+     "d": "Lots of products, variants and filters that a standard theme can’t handle."
+    },
+    {
+     "t": "Manual processes",
+     "d": "Orders are copied into spreadsheets, stock is checked by hand and managers lose the day to routine."
+    }
+   ],
+   "whenText": "For PumpLab UA we moved the entire product range from Instagram into a store. For Clave Shop we built a parts store for the Canadian market, with Stripe payments and delivery rates calculated by Easyship.",
+   "processTitle": [
+    "From product range",
+    "to the first",
+    "order."
+   ],
+   "process": [
+    {
+     "letter": "A",
+     "n": "01",
+     "title": "Range analysis",
+     "text": "We go through products, variants, payment and delivery options, and how your team handles orders.",
+     "result": "a feature list and technical plan."
+    },
+    {
+     "letter": "B",
+     "n": "02",
+     "title": "Structure and UX",
+     "text": "We build the categories, filters and the path from product search to payment.",
+     "result": "prototypes of the key pages."
+    },
+    {
+     "letter": "C",
+     "n": "03",
+     "title": "Design and development",
+     "text": "We design the interface and build the catalogue, checkout, account area, admin panel and integrations.",
+     "result": "a working store on a test server."
+    },
+    {
+     "letter": "D",
+     "n": "04",
+     "title": "Testing and launch",
+     "text": "We test orders, payment and delivery on different devices and move the store to your domain.",
+     "result": "a store ready to take orders."
+    }
+   ],
+   "workTitle": [
+    "Stores",
+    "we have built"
+   ],
+   "workSlugs": [
+    "clave-shop",
+    "pumplab"
+   ],
+   "faqTitle": [
+    "Before you build",
+    "an online store"
+   ],
+   "faqText": "Answers to the questions people ask before launching a store. If yours isn’t here, write to us.",
+   "faq": [
+    {
+     "q": "How much does an ecommerce website cost?",
+     "a": "From €1,800. The final price depends on catalogue size, the number of product variants, payment and delivery methods, CRM or accounting integrations and whether you need customer accounts. After a brief we send an estimate broken down by stage and feature."
+    },
+    {
+     "q": "How long does it take to build an online store?",
+     "a": "From 4 weeks, depending on the catalogue and integrations. We fix the stages and dates in a plan before we start, and show prototypes of the key pages early on."
+    },
+    {
+     "q": "Why choose a custom store over Shopify or another builder?",
+     "a": "A builder is fine for a quick start with a small catalogue. A custom store makes sense when speed, your own catalogue logic, unusual discounts or integrations matter and the template is already holding sales back."
+    },
+    {
+     "q": "Will you connect payment and delivery?",
+     "a": "Yes. We connect Stripe for card payments and the delivery services you use. On Clave Shop, a Stripe payment updates the order status straight away and Easyship calculates the rate for the specific parcel and address. Order statuses can also go to your CRM and the customer."
+    },
+    {
+     "q": "Can we add products ourselves?",
+     "a": "Yes. In the admin panel your team adds products, variants, prices, photos and offers without a developer."
+    },
+    {
+     "q": "Can you move our products over from Instagram?",
+     "a": "Yes. For PumpLab UA we moved the whole product range they had been running on Instagram into the store. Products can also be imported from a spreadsheet or a supplier feed."
+    },
+    {
+     "q": "Can orders go straight to our CRM?",
+     "a": "Yes. We can connect the store to the CRM you use, so new orders and customers appear there automatically and managers don’t copy them across by hand."
+    },
+    {
+     "q": "Will the store be ready for SEO?",
+     "a": "Yes. Separate category and product pages, readable URLs, meta tags, product structured data, a sitemap and fast loading are all built in during development."
+    }
+   ],
+   "ctaText": "Tell us what you sell and how you take orders today. We’ll come back with questions and an estimate.",
+   "ctaLines": [
+    "Let’s launch",
+    "your",
+    "store."
+   ]
+  }
+ },
+ {
+  "slug": "supplement-store-development",
+  "parent": "ecommerce-website-development",
+  "crumb": "Sports nutrition",
+  "linkLabel": "Sports nutrition online store",
+  "h1": [
+   "Online store",
+   "for sports",
+   "nutrition"
+  ],
+  "cap": "Sports nutrition",
+  "seoTitle": "Supplement Store Website Development",
+  "seoDescription": "Online stores for supplement and sports nutrition brands from €1,800: flavour and size variants, filters by goal and brand, quick checkout, admin panel.",
+  "priceFrom": 1800,
+  "data": {
+   "sectionOrder": [
+    "included",
+    "why",
+    "when",
+    "process",
+    "work",
+    "pricing",
+    "faq",
+    "cta"
+   ],
+   "whyLeft": "Why",
+   "whyRight": "The point",
+   "whenLabel": "When you need it",
+   "processLeft": "Development",
+   "processRight": "Project stages",
+   "pricingLeft": "Price",
+   "pricingRight": "Ways to work together",
+   "heroAction": "Get a quote",
+   "includedLabel": "What’s included",
+   "pricing": [
+    {
+     "badge": "Quoted separately",
+     "title": [
+      "Redesign",
+      "or improvements"
+     ],
+     "text": "An update to your existing store: from single pages and features to a full rebuild.",
+     "features": [
+      "Audit of the current state",
+      "New design and structure",
+      "New features and integrations",
+      "Search rankings protected"
+     ],
+     "foot": "Depends on scope. We send an estimate after the audit."
+    },
+    {
+     "badge": "From €1,800",
+     "title": [
+      "Supplement",
+      "store"
+     ],
+     "text": "A catalogue with variants, a quick checkout and a range you manage without a developer.",
+     "features": [
+      "Flavour and size variants",
+      "Filters by goal and brand",
+      "Product transfer from Instagram",
+      "Stripe payments",
+      "Admin panel",
+      "CRM integration"
+     ],
+     "foot": "From 4 weeks.",
+     "featured": true
+    }
+   ],
+   "pricingCta": "Send a request",
+   "ctaQ": "Have a project?",
+   "ctaTag": "Contact us",
+   "ctaAction": "Discuss your project",
+   "hero": "We build sports nutrition stores where shoppers quickly find protein in the right flavour and size,",
+   "heroRest": "while your team manages the range, prices and orders. That is how we built PumpLab UA.",
+   "form": "wave",
+   "includedLead": "Everything a supplement\nstore needs.",
+   "included": [
+    {
+     "t": "Catalogue with variants",
+     "d": "One product page for every flavour and size, with a price and stock level for each variant."
+    },
+    {
+     "t": "Filters and product finder",
+     "d": "Categories by goal, brand, product type and price. Search finds a product even without its exact name."
+    },
+    {
+     "t": "Product page",
+     "d": "Ingredients, how to take it, reviews and related products on one page."
+    },
+    {
+     "t": "Quick checkout",
+     "d": "No unnecessary fields, online payment and delivery to a pick-up point or the door."
+    },
+    {
+     "t": "Customer account",
+     "d": "Order history and a favourite product reordered in a few clicks."
+    },
+    {
+     "t": "Your own admin panel",
+     "d": "Products, prices, offers, content and orders under your team’s control."
+    }
+   ],
+   "whyTitle": [
+    "Protein in the right",
+    "flavour, a few",
+    "clicks away."
+   ],
+   "why": [
+    {
+     "a": "Variants",
+     "b": "visible at once",
+     "text": "Shoppers see flavour, size and stock before adding to the basket, not after."
+    },
+    {
+     "a": "Search",
+     "b": "by goal",
+     "text": "Filters by goal (muscle gain, weight loss, recovery), brand, form and price."
+    },
+    {
+     "a": "Repeat",
+     "b": "orders",
+     "text": "People buy supplements regularly. An account with order history lets them reorder in a minute."
+    }
+   ],
+   "whenTitle": [
+    "When sales",
+    "outgrow",
+    "Instagram."
+   ],
+   "when": [
+    {
+     "t": "Orders in DMs",
+     "d": "You explain the range and stock to every single customer."
+    },
+    {
+     "t": "A large range",
+     "d": "Hundreds of items in different flavours and sizes that are hard to show in a template store."
+    },
+    {
+     "t": "Competing with chains",
+     "d": "You need a store people trust, with ingredients, reviews and clear delivery in plain sight."
+    },
+    {
+     "t": "Manual processing",
+     "d": "Managers copy orders across and check stock by hand."
+    }
+   ],
+   "whenText": "For PumpLab UA we moved the entire product range from Instagram into the store and combined a large catalogue with variants, a simple path to purchase and store management without a developer.",
+   "processTitle": [
+    "From catalogue",
+    "to the first",
+    "order."
+   ],
+   "process": [
+    {
+     "letter": "A",
+     "n": "01",
+     "title": "Range analysis",
+     "text": "We go through products, variants, payment and delivery options, and how your team handles orders.",
+     "result": "a feature list and technical plan."
+    },
+    {
+     "letter": "B",
+     "n": "02",
+     "title": "Structure and UX",
+     "text": "We build the categories, filters and the path from product search to payment.",
+     "result": "prototypes of the key pages."
+    },
+    {
+     "letter": "C",
+     "n": "03",
+     "title": "Design and development",
+     "text": "We design the interface and build the catalogue, checkout, account area, admin panel and integrations.",
+     "result": "a working store on a test server."
+    },
+    {
+     "letter": "D",
+     "n": "04",
+     "title": "Testing and launch",
+     "text": "We test orders, payment and delivery on different devices and move the store to your domain.",
+     "result": "a store ready to take orders."
+    }
+   ],
+   "workTitle": [
+    "A supplement store",
+    "we built"
+   ],
+   "workSlugs": [
+    "pumplab"
+   ],
+   "faqTitle": [
+    "Before you launch",
+    "a supplement store"
+   ],
+   "faqText": "Questions from owners of sports nutrition stores. If yours isn’t here, write to us.",
+   "faq": [
+    {
+     "q": "Do you have experience with sports nutrition stores?",
+     "a": "Yes. We designed and built PumpLab UA: a catalogue with product variants, checkout, customer accounts, a custom admin panel and automation of the key processes. We moved the whole range the store had been running on Instagram to the site."
+    },
+    {
+     "q": "How much does a store like this cost?",
+     "a": "From €1,800, with a timeline from 4 weeks. The final price depends on the number of products and variants, filters, payment and delivery methods and integrations. After a brief we send an estimate broken down by stage."
+    },
+    {
+     "q": "How should flavours and sizes be shown?",
+     "a": "As variants on one product page: the shopper picks flavour and weight, and the price, photo and stock update at once. The catalogue has no duplicates, and search engines don’t see dozens of identical pages."
+    },
+    {
+     "q": "Can you move products over from Instagram or a spreadsheet?",
+     "a": "Yes. For PumpLab UA we moved the entire range from Instagram into the store. Importing from a spreadsheet or supplier feed can also be built in, so nobody enters hundreds of items by hand."
+    },
+    {
+     "q": "Can orders go straight to our CRM?",
+     "a": "Yes. We can connect the store to the CRM you use, so new orders and customers appear there automatically and managers don’t copy them across by hand."
+    },
+    {
+     "q": "Will the store be ready for SEO?",
+     "a": "Yes. Separate category, brand and product pages, meta tags, product structured data, a sitemap and fast loading are built in during development."
+    }
+   ],
+   "ctaText": "Tell us about your range and how you take orders today. We’ll come back with questions and an estimate.",
+   "ctaLines": [
+    "Let’s launch",
+    "your",
+    "store."
+   ]
+  }
+ },
+ {
+  "slug": "spare-parts-store-development",
+  "parent": "ecommerce-website-development",
+  "crumb": "Spare parts",
+  "linkLabel": "Spare parts online store",
+  "h1": [
+   "Online store",
+   "for spare parts"
+  ],
+  "cap": "Spare parts",
+  "seoTitle": "Spare Parts Ecommerce Website Development",
+  "seoDescription": "Online stores for spare parts and technical products from €1,800: search by specification, variant pricing, delivery rates and an admin panel.",
+  "priceFrom": 1800,
+  "data": {
+   "sectionOrder": [
+    "included",
+    "why",
+    "when",
+    "process",
+    "work",
+    "pricing",
+    "faq",
+    "cta"
+   ],
+   "whyLeft": "Why",
+   "whyRight": "The point",
+   "whenLabel": "When you need it",
+   "processLeft": "Development",
+   "processRight": "Project stages",
+   "pricingLeft": "Price",
+   "pricingRight": "Ways to work together",
+   "heroAction": "Get a quote",
+   "includedLabel": "What’s included",
+   "pricing": [
+    {
+     "badge": "Quoted separately",
+     "title": [
+      "Redesign",
+      "or improvements"
+     ],
+     "text": "An update to your existing store: from single pages and features to a full rebuild.",
+     "features": [
+      "Audit of the current state",
+      "New design and structure",
+      "New features and integrations",
+      "Search rankings protected"
+     ],
+     "foot": "Depends on scope. We send an estimate after the audit."
+    },
+    {
+     "badge": "From €1,800",
+     "title": [
+      "Spare parts",
+      "store"
+     ],
+     "text": "A catalogue searchable by specification, calculated delivery and products you manage without a developer.",
+     "features": [
+      "Filters by specification",
+      "Variants with their own price",
+      "Delivery calculation",
+      "Stripe payments",
+      "Admin panel",
+      "CRM integration"
+     ],
+     "foot": "From 4 weeks.",
+     "featured": true
+    }
+   ],
+   "pricingCta": "Send a request",
+   "ctaQ": "Have a project?",
+   "ctaTag": "Contact us",
+   "ctaAction": "Discuss your project",
+   "hero": "We build parts stores where shoppers find a component by its exact specification,",
+   "heroRest": "see the price of the right variant and order without calling a manager. That is how we built Clave Shop.",
+   "form": "lattice",
+   "includedLead": "From specification search\nto delivery.",
+   "included": [
+    {
+     "t": "Search by specification",
+     "d": "Filters by size, length, material, brand or compatibility, so shoppers find exactly the right part."
+    },
+    {
+     "t": "Specification tables",
+     "d": "Product parameters are visible at once, so there are fewer mistakes and returns."
+    },
+    {
+     "t": "Variants with their own price",
+     "d": "Every combination has its own price, discount and unit of measure."
+    },
+    {
+     "t": "Delivery calculation",
+     "d": "A rate for the specific parcel and address instead of a flat guess."
+    },
+    {
+     "t": "Payment and statuses",
+     "d": "Stripe payments: a successful payment changes the order status immediately."
+    },
+    {
+     "t": "Account and admin panel",
+     "d": "Customers see their order history, and your team manages products, variants and orders."
+    }
+   ],
+   "whyTitle": [
+    "Parts are chosen",
+    "by specification,",
+    "not by photo."
+   ],
+   "why": [
+    {
+     "a": "Fewer",
+     "b": "returns",
+     "text": "When specifications are complete and clear, shoppers pick the wrong part less often."
+    },
+    {
+     "a": "Exact price",
+     "b": "up front",
+     "text": "The price of the right variant is visible before it goes in the basket. No “ask a manager”."
+    },
+    {
+     "a": "Orders",
+     "b": "without a call",
+     "text": "Selection, payment and delivery happen on the site, so managers don’t spend their time on basic questions."
+    }
+   ],
+   "whenTitle": [
+    "When a parts",
+    "catalogue needs",
+    "its own store."
+   ],
+   "when": [
+    {
+     "t": "Thousands of items",
+     "d": "A range that is awkward to show on social media or in a template store."
+    },
+    {
+     "t": "Complex variants",
+     "d": "One product comes in dozens of size and material combinations, each with its own price."
+    },
+    {
+     "t": "Too many consultations",
+     "d": "Every day managers help people find a part they could have found themselves."
+    },
+    {
+     "t": "Non-standard delivery",
+     "d": "The cost depends on weight, dimensions and address, so a flat rate doesn’t work."
+    }
+   ],
+   "whenText": "For Clave Shop we built a parts store for the Canadian market: a new identity, a catalogue organised around specifications, Stripe payments and delivery rates through Easyship.",
+   "processTitle": [
+    "From catalogue",
+    "to the first",
+    "order."
+   ],
+   "process": [
+    {
+     "letter": "A",
+     "n": "01",
+     "title": "Range analysis",
+     "text": "We go through products, variants, payment and delivery options, and how your team handles orders.",
+     "result": "a feature list and technical plan."
+    },
+    {
+     "letter": "B",
+     "n": "02",
+     "title": "Structure and UX",
+     "text": "We build the categories, filters and the path from product search to payment.",
+     "result": "prototypes of the key pages."
+    },
+    {
+     "letter": "C",
+     "n": "03",
+     "title": "Design and development",
+     "text": "We design the interface and build the catalogue, checkout, account area, admin panel and integrations.",
+     "result": "a working store on a test server."
+    },
+    {
+     "letter": "D",
+     "n": "04",
+     "title": "Testing and launch",
+     "text": "We test orders, payment and delivery on different devices and move the store to your domain.",
+     "result": "a store ready to take orders."
+    }
+   ],
+   "workTitle": [
+    "A parts store",
+    "we built"
+   ],
+   "workSlugs": [
+    "clave-shop"
+   ],
+   "faqTitle": [
+    "Before you launch",
+    "a parts store"
+   ],
+   "faqText": "Questions from owners of stores selling spare parts and technical products. If yours isn’t here, write to us.",
+   "faq": [
+    {
+     "q": "Do you have experience with spare parts stores?",
+     "a": "Yes. For Clave Shop, a Canadian parts store, we created the identity, catalogue structure, search by specification, customer accounts, admin panel and the Stripe and Easyship integrations."
+    },
+    {
+     "q": "How much does a spare parts store cost?",
+     "a": "From €1,800, with a timeline from 4 weeks. The price depends on the number of products and specifications, how complex the filters are, delivery and payment methods and integrations. After a brief we send an estimate broken down by stage."
+    },
+    {
+     "q": "Can shoppers search by compatibility?",
+     "a": "Yes. We build the filters around your range: size, material, brand, model or any other parameter your customers use to find a part."
+    },
+    {
+     "q": "Can products be uploaded from a spreadsheet?",
+     "a": "Yes. We can build in an import from a spreadsheet or supplier feed, so nobody enters thousands of items by hand."
+    },
+    {
+     "q": "Can orders go straight to our CRM?",
+     "a": "Yes. We can connect the store to the CRM you use, so new orders appear there automatically and managers don’t copy them across by hand."
+    },
+    {
+     "q": "Will the store be ready for SEO?",
+     "a": "Yes. Separate category and product pages, meta tags, product structured data, a sitemap and fast loading are built in during development."
+    }
+   ],
+   "ctaText": "Tell us about your range, the number of products and how you take orders today. We’ll come back with questions and an estimate.",
+   "ctaLines": [
+    "Let’s launch",
+    "your",
+    "store."
+   ]
+  }
+ },
+ {
+  "slug": "dental-website-design",
+  "parent": "web-development",
+  "crumb": "Dental clinics",
+  "linkLabel": "Dental website design",
+  "h1": [
+   "Dental website",
+   "design"
+  ],
+  "cap": "Dental clinic",
+  "seoTitle": "Dental Website Design for Clinics",
+  "seoDescription": "Dental website design from €300: treatment pages, dentist profiles, clear prices and online appointment requests. See the clinic website we built for Softh CTO.",
+  "priceFrom": 300,
+  "data": {
+   "sectionOrder": [
+    "included",
+    "why",
+    "when",
+    "process",
+    "work",
+    "pricing",
+    "faq",
+    "cta"
+   ],
+   "whyLeft": "Why",
+   "whyRight": "The point",
+   "whenLabel": "When you need it",
+   "processLeft": "Development",
+   "processRight": "Project stages",
+   "pricingLeft": "Price",
+   "pricingRight": "Ways to work together",
+   "heroAction": "Get a quote",
+   "includedLabel": "What’s included",
+   "pricing": [
+    {
+     "badge": "Quoted separately",
+     "title": [
+      "Redesign",
+      "or improvements"
+     ],
+     "text": "An update to your clinic’s existing site: from single pages and features to a full rebuild.",
+     "features": [
+      "Audit of the current state",
+      "New design and structure",
+      "New features and integrations",
+      "Search rankings protected"
+     ],
+     "foot": "Depends on scope. We send an estimate after the audit."
+    },
+    {
+     "badge": "From €300",
+     "title": [
+      "Clinic",
+      "website"
+     ],
+     "text": "From a page with treatments and booking to a full site with a treatment catalogue and dentist profiles.",
+     "features": [
+      "Treatment catalogue",
+      "Dentist profiles",
+      "Prices and treatment stages",
+      "Online booking requests",
+      "Technical SEO groundwork",
+      "CRM integration"
+     ],
+     "foot": "Depends on the number of treatments and dentist profiles.",
+     "featured": true
+    }
+   ],
+   "pricingCta": "Send a request",
+   "ctaQ": "Have a project?",
+   "ctaTag": "Contact us",
+   "ctaAction": "Discuss your project",
+   "hero": "We build dental websites that help patients find the right treatment and request an appointment,",
+   "heroRest": "even if they don’t know what the procedure is called. That is how we built the Softh CTO clinic site.",
+   "form": "flower",
+   "includedLead": "From treatment catalogue\nto appointment.",
+   "included": [
+    {
+     "t": "Treatment catalogue",
+     "d": "Pages for each area and procedure with a description, treatment stages and cost."
+    },
+    {
+     "t": "Navigation by need",
+     "d": "Patients start with the problem (“toothache”, “straighten my teeth”) and land on the right treatment."
+    },
+    {
+     "t": "Dentist profiles",
+     "d": "Experience, specialism and areas of work, so it’s clear who to book with."
+    },
+    {
+     "t": "Prices and treatment plan",
+     "d": "We explain how the cost is worked out and how the treatment plan is agreed."
+    },
+    {
+     "t": "Online booking requests",
+     "d": "A booking form, call and messenger buttons, and enquiries sent to the clinic’s CRM."
+    },
+    {
+     "t": "Local SEO",
+     "d": "Address, opening hours, map and medical organisation markup, so the clinic can be found in search and on maps."
+    }
+   ],
+   "whyTitle": [
+    "Patients know",
+    "where to turn",
+    "before they call."
+   ],
+   "why": [
+    {
+     "a": "Treatments",
+     "b": "clearly organised",
+     "text": "General dentistry, surgery, orthodontics, prosthodontics, children’s dentistry: each area has its own page."
+    },
+    {
+     "a": "Trust",
+     "b": "in the clinic",
+     "text": "Dentists with their experience and specialism, patient reviews and an open approach to treatment costs."
+    },
+    {
+     "a": "Booking",
+     "b": "within reach",
+     "text": "Every route leads to an appointment: the form, phone and messengers are available from any page."
+    }
+   ],
+   "whenTitle": [
+    "When a clinic site",
+    "should bring in",
+    "patients."
+   ],
+   "when": [
+    {
+     "t": "A new clinic",
+     "d": "You need a site that explains your treatments and brings patients in for a consultation from day one."
+    },
+    {
+     "t": "A site that gets no bookings",
+     "d": "Patients call with the same questions because the site has no prices, dentists or clear next steps."
+    },
+    {
+     "t": "New treatment areas",
+     "d": "Implants, orthodontics or children’s dentistry need their own pages to be found in search."
+    },
+    {
+     "t": "Several branches",
+     "d": "Patients should see the address, hours and dentists of the right branch straight away."
+    }
+   ],
+   "whenText": "After the Softh CTO site launched, the clinic began to receive online enquiries and patient calls more often. Choosing a dentist comes down to trust, so the site has to show more than treatments: the dentists, the prices and an honest account of what to expect at the appointment.",
+   "processTitle": [
+    "From patient needs",
+    "to a site that",
+    "fills appointments."
+   ],
+   "process": [
+    {
+     "letter": "A",
+     "n": "01",
+     "title": "Structure",
+     "text": "We group treatments by area and build navigation around what the patient needs.",
+     "result": "a sitemap and content priorities."
+    },
+    {
+     "letter": "B",
+     "n": "02",
+     "title": "Journeys and copy",
+     "text": "We plan treatment search, choosing a dentist, prices and booking, and explain procedures in plain words.",
+     "result": "prototypes and copy for the key pages."
+    },
+    {
+     "letter": "C",
+     "n": "03",
+     "title": "Design and development",
+     "text": "We create a calm, modern interface and a responsive site with booking forms.",
+     "result": "a working site on a test server."
+    },
+    {
+     "letter": "D",
+     "n": "04",
+     "title": "Checks and launch",
+     "text": "We test navigation, forms and phone layouts, and set up the map and analytics.",
+     "result": "a site that takes appointment requests."
+    }
+   ],
+   "workTitle": [
+    "A clinic website",
+    "we built"
+   ],
+   "workSlugs": [
+    "softh-cto"
+   ],
+   "faqTitle": [
+    "Before you commission",
+    "a clinic website"
+   ],
+   "faqText": "Questions from owners and managers of dental clinics. If yours isn’t here, write to us.",
+   "faq": [
+    {
+     "q": "Have you built dental websites before?",
+     "a": "Yes. For Softh CTO, a dental clinic near Kyiv, we designed and built a site with a treatment catalogue, dentist profiles, clear prices and consultation booking. After launch the clinic began to receive online enquiries and calls more often."
+    },
+    {
+     "q": "How much does a dental website cost?",
+     "a": "From €300. The final price depends on the number of treatments and branches, dentist profiles, CRM or booking system integrations and the amount of copy. After a brief we send an estimate broken down by stage."
+    },
+    {
+     "q": "Can you help with the treatment descriptions?",
+     "a": "Yes. We write clear descriptions of procedures together with your dentists, so patients know what to expect and the medical facts stay accurate."
+    },
+    {
+     "q": "Can you connect online booking?",
+     "a": "Yes. From a simple form that sends requests to Telegram or a CRM, to integration with the booking system your clinic already uses."
+    },
+    {
+     "q": "Can appointment requests go to our CRM?",
+     "a": "Yes. We can connect the site’s forms to the clinic’s CRM, so reception sees every patient who got in touch in one place."
+    },
+    {
+     "q": "Will patients find the clinic on Google?",
+     "a": "We lay the groundwork: a separate page for each treatment, fast loading, medical organisation markup, address and map. Local search also needs a complete Google Business Profile, and we’ll help with that."
+    }
+   ],
+   "ctaText": "Tell us about the clinic, your treatment areas and how patients book today. We’ll come back with questions and an estimate.",
+   "ctaLines": [
+    "More",
+    "patients",
+    "in the chair."
+   ]
+  }
+ }
+]

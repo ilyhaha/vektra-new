@@ -8,7 +8,7 @@ const rateLimitWindow = 15 * 60 * 1000;
 const rateLimitMax = 5;
 const requestsByIp = new Map<string, { count: number; resetAt: number }>();
 
-type RequestPayload = { name: string; contact: string; services: string[]; budget?: string; message: string };
+type RequestPayload = { name: string; contact: string; services: string[]; budget?: string; message: string; english: boolean };
 
 function isRecord(value: unknown): value is Record<string, unknown> {
   return Boolean(value && typeof value === "object" && !Array.isArray(value));
@@ -41,7 +41,7 @@ function parsePayload(value: unknown): RequestPayload | null {
   if (value.services !== undefined && !Array.isArray(value.services)) return null;
   if (services.length > 10 || services.some((item) => typeof item !== "string" || !item.trim() || item.length > 60)) return null;
   if (budget.length > 120) return null;
-  return { name, contact, message, services, ...(budget ? { budget } : {}) };
+  return { name, contact, message, services, english: value.locale === "en", ...(budget ? { budget } : {}) };
 }
 
 export async function POST(request: NextRequest) {
@@ -71,6 +71,7 @@ export async function POST(request: NextRequest) {
 
   const lines = [
     "Нова заявка з сайту Vektra",
+    ...(payload.english ? ["Мова: англійська (EN)"] : []),
     "",
     `Ім’я: ${payload.name}`,
     `Контакт: ${payload.contact}`,

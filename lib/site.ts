@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { counterpart, localeOf, type Locale } from "./i18n";
 
 /**
  * Публічна адреса сайту для canonical, sitemap.xml, robots.txt і Open Graph.
@@ -19,6 +20,13 @@ export const HOME_TITLE = "Розробка сайтів та інтернет-�
 export const SITE_DESCRIPTION =
   "Digital-агенція Vektra: розробка сайтів та інтернет-магазинів під ключ. Стратегія, брендинг, UX/UI дизайн, розробка й автоматизація в одній команді.";
 
+export const EN_HOME_TITLE = "Web Design & Development Agency for Europe & UK - Vektra";
+export const EN_SITE_DESCRIPTION =
+  "Vektra is a remote digital agency for businesses in Europe and the UK. We design and build websites and online stores: strategy, branding, UX/UI and development.";
+
+export const homeTitle = (locale: Locale) => (locale === "en" ? EN_HOME_TITLE : HOME_TITLE);
+export const siteDescription = (locale: Locale) => (locale === "en" ? EN_SITE_DESCRIPTION : SITE_DESCRIPTION);
+
 /** Шляхи, які пошуковики не мають сканувати чи індексувати. */
 export const PRIVATE_PATHS = ["/admin", "/api"];
 
@@ -33,22 +41,36 @@ type PageMetaInput = {
   image?: string;
   imageAlt?: string;
   type?: "website" | "article";
+  /**
+   * Адреса цієї ж сторінки іншою мовою. Без поля береться стандартна пара.
+   * null — пари немає (стаття чи кейс лише однією мовою), hreflang не ставимо.
+   */
+  pair?: string | null;
 };
+
+/** Взаємні hreflang для пари сторінок. x-default веде на англійську. */
+export function languageAlternates(path: string, pair: string): Record<string, string> {
+  const [uk, en] = localeOf(path) === "en" ? [pair, path] : [path, pair];
+  return { uk, en, "x-default": en };
+}
 
 /**
  * Метадані сторінки: canonical, Open Graph і Twitter.
  * Next.js не зливає openGraph батьківського layout з дочірнім, тому кожна сторінка отримує повний набір.
  */
-export function pageMeta({ title, description, path, image, imageAlt, type = "website" }: PageMetaInput): Metadata {
-  const fullTitle = path === "/" ? title : `${title} - ${SITE_NAME}`;
+export function pageMeta({ title, description, path, image, imageAlt, type = "website", pair = counterpart(path) }: PageMetaInput): Metadata {
+  const locale = localeOf(path);
+  const isHome = path === "/" || path === "/en";
+  const fullTitle = isHome ? title : `${title} - ${SITE_NAME}`;
   const images = image ? [{ url: image, alt: imageAlt ?? title }] : [DEFAULT_OG_IMAGE];
   return {
-    title: path === "/" ? { absolute: title } : title,
+    title: isHome ? { absolute: title } : title,
     description,
-    alternates: { canonical: path },
+    alternates: { canonical: path, ...(pair ? { languages: languageAlternates(path, pair) } : {}) },
     openGraph: {
       type,
-      locale: "uk_UA",
+      locale: locale === "en" ? "en_GB" : "uk_UA",
+      ...(pair ? { alternateLocale: locale === "en" ? "uk_UA" : "en_GB" } : {}),
       siteName: SITE_NAME,
       url: path,
       title: fullTitle,

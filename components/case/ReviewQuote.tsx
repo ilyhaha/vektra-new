@@ -3,6 +3,8 @@
 import { useState } from "react";
 import { Arrow } from "@/components/ui";
 import type { Rich } from "@/lib/cases";
+import { pick } from "@/lib/i18n";
+import { useLocale } from "@/lib/use-locale";
 
 type Part = { t: string; dim?: boolean };
 
@@ -40,6 +42,7 @@ function Text({ p }: { p: Part[] }) {
  * перемикає hidden, тож анімація слів (data-words) не ламається.
  */
 export function ReviewQuote({ quote, limit }: { quote: Rich; limit: number }) {
+  const t = pick(useLocale());
   const [open, setOpen] = useState(false);
   const all = parts(quote);
   if (length(all) <= limit) {
@@ -50,7 +53,7 @@ export function ReviewQuote({ quote, limit }: { quote: Rich; limit: number }) {
       <p className="cs-q__t" data-words hidden={open}><Text p={cut(all, limit)} /></p>
       <p className="cs-q__t" id="review-full" hidden={!open}><Text p={all} /></p>
       <button type="button" className="lnk cs-q__more" aria-expanded={open} aria-controls="review-full" onClick={() => setOpen((v) => !v)}>
-        {open ? "Згорнути відгук" : "Читати повний відгук"} <Arrow />
+        {open ? t("Згорнути відгук", "Collapse review") : t("Читати повний відгук", "Read the full review")} <Arrow />
       </button>
     </>
   );

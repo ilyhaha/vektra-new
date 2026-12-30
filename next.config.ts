@@ -2,6 +2,8 @@ import type { NextConfig } from "next";
 
 const config: NextConfig = {
   reactStrictMode: true,
+  // Дві мови мають окремі кореневі layout, тож загальну 404 задає app/global-not-found.tsx
+  experimental: { globalNotFound: true },
   images: {
     formats: ["image/webp"],
     qualities: [75, 85],

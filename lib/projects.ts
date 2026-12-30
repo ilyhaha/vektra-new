@@ -5,6 +5,8 @@
  * Якщо база недоступна, сайт показує ті самі статичні дані, тож сторінки не падають.
  */
 import { cache } from "react";
+import en from "./en/projects.json";
+import type { Locale } from "./i18n";
 import { getPrisma } from "./prisma";
 import { CASE_TEMPLATE, type CaseView } from "./cases";
 import type { Project } from "./content";
@@ -37,22 +39,56 @@ export const loadProjectRecords = cache(async (): Promise<{ rows: ProjectRecord[
   }
 });
 
-const published = async () => (await loadProjectRecords()).rows.filter((r) => r.published);
+const staticRecordsEn = () => en as unknown as ProjectRecord[];
 
-/** Опубліковані проєкти в порядку з адмінки. */
-export async function getProjects(): Promise<Project[]> {
-  return (await published()).map((r) => projectFromDoc(r.slug, r.doc));
+/** Англійські тексти проєктів (таблиця ProjectEntryEn). Slug той самий, що в українського проєкту. */
+export const loadProjectRecordsEn = cache(async (): Promise<{ rows: ProjectRecord[]; fromDb: boolean }> => {
+  try {
+    const prisma = getPrisma();
+    if ((await prisma.projectEntryEn.count()) === 0) {
+      await prisma.projectEntryEn.createMany({
+        data: staticRecordsEn().map((r) => ({ slug: r.slug, published: r.published, content: r.doc as never })),
+        skipDuplicates: true,
+      });
+    }
+    const rows = await prisma.projectEntryEn.findMany();
+    return { rows: rows.map((r) => ({ slug: r.slug, published: r.published, doc: r.content as unknown as ProjectDoc })), fromDb: true };
+  } catch (error) {
+    console.error("English projects could not load from database:", safeMessage(error));
+    return { rows: staticRecordsEn(), fromDb: false };
+  }
+});
+
+/**
+ * Опубліковані проєкти. Порядок і видимість задає українська версія:
+ * англійською показуємо лише ті, що опубліковані обома мовами.
+ */
+async function published(locale: Locale = "uk"): Promise<ProjectRecord[]> {
+  const uk = (await loadProjectRecords()).rows.filter((r) => r.published);
+  if (locale === "uk") return uk;
+  const bySlug = new Map((await loadProjectRecordsEn()).rows.filter((r) => r.published).map((r) => [r.slug, r]));
+  return uk.flatMap((r) => bySlug.get(r.slug) ?? []);
 }
 
-export async function projectSlugs(): Promise<string[]> {
-  return [...(await published()).map((r) => r.slug), ...(isDev ? [CASE_TEMPLATE.slug] : [])];
+/** Чи є в цього проєкту опублікована сторінка іншою мовою: для hreflang і sitemap. */
+export async function hasProjectPair(slug: string): Promise<boolean> {
+  return (await published("en")).some((r) => r.slug === slug);
+}
+
+/** Опубліковані проєкти в порядку з адмінки. */
+export async function getProjects(locale: Locale = "uk"): Promise<Project[]> {
+  return (await published(locale)).map((r) => projectFromDoc(r.slug, r.doc));
+}
+
+export async function projectSlugs(locale: Locale = "uk"): Promise<string[]> {
+  return [...(await published(locale)).map((r) => r.slug), ...(isDev && locale === "uk" ? [CASE_TEMPLATE.slug] : [])];
 }
 
 /** Дані сторінки кейсу: сам кейс, номер [ PROJECT / 01 ] і наступний проєкт. */
-export async function getCasePage(slug: string): Promise<{ c: CaseView; index: string; next: Project | null } | null> {
-  const list = await published();
+export async function getCasePage(slug: string, locale: Locale = "uk"): Promise<{ c: CaseView; index: string; next: Project | null } | null> {
+  const list = await published(locale);
   const projects = list.map((r) => projectFromDoc(r.slug, r.doc));
-  if (slug === CASE_TEMPLATE.slug) {
+  if (slug === CASE_TEMPLATE.slug && locale === "uk") {
     return isDev ? { c: CASE_TEMPLATE, index: CASE_TEMPLATE.index ?? "00", next: projects[0] ?? null } : null;
   }
   const i = list.findIndex((r) => r.slug === slug);

@@ -1,0 +1,410 @@
+{
+ "NAV": [
+  {
+   "href": "/services",
+   "label": "Services"
+  },
+  {
+   "href": "/projects",
+   "label": "Projects",
+   "count": true
+  },
+  {
+   "href": "/about",
+   "label": "About"
+  },
+  {
+   "href": "/blog",
+   "label": "Blog"
+  },
+  {
+   "href": "/contacts",
+   "label": "Contact"
+  }
+ ],
+ "SERVICES": [
+  {
+   "slug": "branding",
+   "index": "01",
+   "letter": "A",
+   "name": "Strategy & Branding",
+   "short": "Strategy & Branding",
+   "cap": "Brand core",
+   "form": "flower",
+   "accordion": "We build the foundation a brand communicates from: positioning and naming through to identity and a full brand system.",
+   "accordionTags": [
+    "Brand strategy",
+    "Naming",
+    "Logo",
+    "Identity"
+   ],
+   "lead": "We build the foundation of your brand, so the business is clearly positioned,",
+   "rest": "stands apart from competitors and speaks consistently to its audience at every point of contact.",
+   "tags": [
+    "Business, audience and competitor analysis",
+    "Positioning",
+    "Naming and tone of voice",
+    "Logo and visual identity",
+    "Brand guidelines",
+    "Colour, typography and graphic system"
+   ],
+   "seoTitle": "Brand Strategy & Identity Design Services",
+   "seoDescription": "Brand strategy and visual identity: positioning, logo, colours, type and rules that keep your company recognisable on the website, on social media and in print."
+  },
+  {
+   "slug": "ux-ui",
+   "index": "02",
+   "letter": "B",
+   "name": "UX/UI Design",
+   "short": "UX/UI design & Redesign",
+   "cap": "Digital experience",
+   "form": "lattice",
+   "accordion": "We research, structure and design the UX logic and visual system that take a user from first contact to the right action sooner.",
+   "accordionTags": [
+    "UX Research",
+    "UI Design",
+    "Design Systems",
+    "Redesign"
+   ],
+   "lead": "We design digital products people understand,",
+   "rest": "with a shorter path to the action that matters, so the business earns more enquiries, sales and trust.",
+   "tags": [
+    "UX research",
+    "UI design for key pages",
+    "Responsive layouts",
+    "Design system and developer handoff",
+    "UX/UI audits and redesigns"
+   ],
+   "seoTitle": "UX/UI Design & Website Redesign Services",
+   "seoDescription": "UX/UI design for websites, online stores and web products: research, structure, prototypes, a design system and redesign of existing sites.."
+  },
+  {
+   "slug": "web-development",
+   "index": "03",
+   "letter": "C",
+   "name": "Website \n Development",
+   "short": "Website development",
+   "cap": "Web development",
+   "form": "knot",
+   "accordion": "We build complete websites: landing pages, company sites, online stores and web platforms with an admin panel, integrations and solid technical SEO.",
+   "accordionTags": [
+    "Company websites",
+    "Landing pages",
+    "Online stores",
+    "Web platforms"
+   ],
+   "lead": "We build complete websites, from structure and design to code, admin panel and launch,",
+   "rest": "so the site brings in enquiries, copes with traffic and grows with the business.",
+   "tags": [
+    "Company websites and landing pages",
+    "Online stores",
+    "Web platforms and customer accounts",
+    "Admin panel for managing content",
+    "Payments, delivery, CRM and other integrations",
+    "Speed and technical SEO"
+   ],
+   "seoTitle": "Website Design & Development Services",
+   "seoDescription": "Websites designed and built by one team, from €300: landing pages in as little as a week, company sites, online stores and web platforms with an admin panel.",
+   "priceFrom": 300
+  },
+  {
+   "slug": "digital-social",
+   "index": "04",
+   "letter": "D",
+   "name": "Digital & Social",
+   "short": "Digital & Social",
+   "cap": "Growth",
+   "form": "wave",
+   "accordion": "We plan the content strategy, visual direction and digital communication that keep a brand recognisable and people engaged.",
+   "accordionTags": [
+    "Content Strategy",
+    "SMM",
+    "Visual Content",
+    "Paid Social"
+   ],
+   "lead": "We build consistent digital communication that keeps your brand recognisable,",
+   "rest": "reaches the right audience and turns content into a tool for growth.",
+   "tags": [
+    "Digital and content strategy",
+    "Social media management",
+    "Visual style",
+    "Creatives for ad campaigns",
+    "Performance analysis and optimisation"
+   ],
+   "seoTitle": "Social Media Design & Content Services",
+   "seoDescription": "Social media design and content that keep your brand consistent: strategy, formats, templates and visuals your team can use from one post to the next."
+  },
+  {
+   "slug": "qa-launch",
+   "index": "05",
+   "letter": "E",
+   "name": "QA & Launch",
+   "short": "QA & Launch",
+   "cap": "Quality",
+   "form": "sphere",
+   "accordion": "We test responsiveness, functionality, speed, the main user journeys and stability across devices.",
+   "accordionTags": [
+    "Functional QA",
+    "Responsive testing",
+    "Performance checks"
+   ],
+   "lead": "We check the product before launch,",
+   "rest": "so users get a stable experience without critical errors and the business gets a tool that is ready to work.",
+   "tags": [
+    "Functional QA",
+    "Responsive testing",
+    "Performance and basic technical checks",
+    "Pre-launch checklist",
+    "Launch preparation and support"
+   ],
+   "seoTitle": "Website Testing & Launch Services",
+   "seoDescription": "Website testing before launch: forms, payments, mobile and desktop browsers, speed and basic SEO. We find the critical errors before your customers do."
+  },
+  {
+   "slug": "automation",
+   "index": "06",
+   "letter": "F",
+   "name": "Automation",
+   "short": "Automation & Integrations",
+   "cap": "Systems",
+   "form": "infinity",
+   "accordion": "We set up CRM, API and automated workflows that simplify work with enquiries, customers and internal processes.",
+   "accordionTags": [
+    "CRM",
+    "n8n",
+    "API integrations",
+    "Business process automation"
+   ],
+   "lead": "We automate repetitive processes and join your services into one system,",
+   "rest": "so there is less manual work, operations move faster and the business is easier to scale.",
+   "tags": [
+    "CRM integrations",
+    "API integrations",
+    "Enquiry and order automation",
+    "Email and Telegram notifications",
+    "Data sync between services"
+   ],
+   "seoTitle": "Business Process Automation & CRM Integration",
+   "seoDescription": "We connect your website, CRM, payments and delivery into one system, so enquiries and orders move by themselves and your team does less manual work."
+  }
+ ],
+ "REQUEST_TYPES": [
+  "Strategy",
+  "Branding",
+  "UI/UX design",
+  "Web development",
+  "Online store",
+  "Social media",
+  "Testing",
+  "Automation"
+ ],
+ "STATS": [
+  {
+   "index": "A",
+   "value": 30,
+   "suffix": "+",
+   "title": "projects delivered",
+   "text": "Experience across different industries helps us find solutions faster and avoid the usual mistakes."
+  },
+  {
+   "index": "B",
+   "value": 5,
+   "suffix": "",
+   "title": "years in design and development",
+   "text": "We know the whole route a product takes, from structure and UX to launch and what comes after."
+  },
+  {
+   "index": "C",
+   "value": 6,
+   "suffix": "",
+   "title": "areas of expertise in one team",
+   "text": "Strategy, branding, UX/UI, development, QA and automation with no gaps between stages."
+  },
+  {
+   "index": "D",
+   "value": 1,
+   "suffix": "",
+   "title": "team across every key stage",
+   "text": "Fewer handovers between contractors, better alignment, quicker communication and a more consistent result."
+  }
+ ],
+ "APPROACH": [
+  {
+   "a": "We dig into",
+   "b": "the problem",
+   "text": "We don’t start with a ready-made answer.",
+   "pattern": "ripple"
+  },
+  {
+   "a": "We think",
+   "b": "in systems",
+   "text": "Structure, design, development and content have to work together.",
+   "pattern": "lattice"
+  },
+  {
+   "a": "We explain",
+   "b": "our decisions",
+   "text": "We don’t hide the process behind jargon.",
+   "pattern": "sweep"
+  },
+  {
+   "a": "We design",
+   "b": "for what’s next",
+   "text": "We lay the groundwork for the product to grow.",
+   "pattern": "rise"
+  }
+ ],
+ "PROCESS": [
+  {
+   "letter": "A",
+   "n": "01",
+   "title": "Discover",
+   "text": "We gather requirements, study the product, audience and competitors, and agree on the key goals.",
+   "result": "a clear view of the problem and direction."
+  },
+  {
+   "letter": "B",
+   "n": "02",
+   "title": "Define",
+   "text": "We define the product structure, user journeys, functional requirements and priorities.",
+   "result": "the logical foundation of the product."
+  },
+  {
+   "letter": "C",
+   "n": "03",
+   "title": "Design",
+   "text": "We create the UX/UI, design system and responsive layouts for the devices that matter.",
+   "result": "a design ready to build."
+  },
+  {
+   "letter": "D",
+   "n": "04",
+   "title": "Develop",
+   "text": "We turn the design into a stable product: frontend, backend, integrations and business logic.",
+   "result": "a product ready for testing."
+  }
+ ],
+ "REVIEWS": [
+  {
+   "category": "E-commerce / Ukraine",
+   "paragraphs": [
+    "We’re very grateful for how quickly you responded and that you understood straight away what we needed. You always took our comments and requests politely and made the changes very quickly.",
+    "We’re completely happy with the work, thank you! We especially liked how patient you were with all our requests: you understood us almost before we finished the sentence, and did or redid whatever was needed without a problem."
+   ],
+   "name": "Viktoriia",
+   "company": "Sports nutrition",
+   "logo": "/images/client-pumplab.png"
+  },
+  {
+   "category": "E-commerce / Branding / Canada",
+   "paragraphs": [
+    "The process ran very smoothly, even though it was my first time having a website built for my business. Illia and Aryna helped me understand how each stage of development would go, so everything happened without unnecessary worry or wasted time.",
+    "I’m more than happy with the result. A huge amount of work went into the site, and they also helped build in features that will make it much easier to automate our processes later."
+   ],
+   "name": "Denys Boiko",
+   "company": "Spare parts",
+   "logo": "/images/client-clave.png"
+  }
+ ],
+ "FAQ": [
+  {
+   "q": "How much does a website cost?",
+   "a": "A landing page starts at €300, a company website at €900 and an online store at €1,800. The exact price depends on the number of pages, features and integrations. After our first conversation we send an estimate broken down by stage."
+  },
+  {
+   "q": "How long does it take to build a website?",
+   "a": "A landing page takes from 1 week, a company website from 2 weeks and an online store from 4 weeks. We agree the stages and dates before we start, so you always know what is happening and what comes next."
+  },
+  {
+   "q": "Can we order just one service?",
+   "a": "Yes. We can take on a single stage: strategy, design, development, testing or automation. We’ll check the context first, so the result fits what you already have."
+  },
+  {
+   "q": "What technologies does Vektra use?",
+   "a": "We build most sites with Next.js: they load quickly and search engines index them well. For online payments we connect Stripe, and we choose the rest of the tools to suit the project."
+  },
+  {
+   "q": "Will the site be ready for SEO?",
+   "a": "We build in the technical groundwork during development: page structure, speed, responsiveness and correct markup. Ongoing SEO can be added separately after launch."
+  },
+  {
+   "q": "Can enquiries go straight to our CRM?",
+   "a": "Yes. We can connect the site’s forms and orders to the CRM you already use, so contacts don’t have to be copied across by hand. If you don’t have a CRM yet, we’ll help you decide whether you need one."
+  },
+  {
+   "q": "Do you offer support after launch?",
+   "a": "Yes. We can stay on after launch to fix bugs, make changes and develop the product along with your business. We agree the format separately."
+  }
+ ],
+ "PRICING": [
+  {
+   "badge": "Single service",
+   "title": [
+    "One",
+    "stage"
+   ],
+   "text": "A good fit if you need one specific area: design, development, testing or automation.",
+   "features": [
+    "Clarifying the business goal",
+    "Context research",
+    "Defining the scope",
+    "Working with your existing product",
+    "Transparent stages",
+    "Handover of the result"
+   ],
+   "foot": "Scope and timing depend on the project."
+  },
+  {
+   "badge": "Full cycle",
+   "title": [
+    "Product,",
+    "end to end"
+   ],
+   "text": "One team takes the product from strategy and structure to design, development and launch.",
+   "features": [
+    "Strategy and structure",
+    "UX/UI design",
+    "Frontend and backend",
+    "Integrations",
+    "Testing",
+    "Launch support"
+   ],
+   "foot": "Scope and timing depend on the project.",
+   "featured": true
+  }
+ ],
+ "TEAM": [
+  {
+   "id": "illia",
+   "name": "Illia",
+   "area": "BUILD",
+   "role": "Full-Stack Developer",
+   "description": "Turns design into stable web products, bringing frontend, backend, business logic and integrations into one system.",
+   "photo": "/team/1.webp"
+  },
+  {
+   "id": "aryna",
+   "name": "Aryna",
+   "area": "EXPERIENCE",
+   "role": "UX/UI Designer",
+   "description": "Designs digital products around user logic and business goals, from UX to complete interfaces and design systems.",
+   "photo": "/team/2.webp"
+  },
+  {
+   "id": "yeva",
+   "name": "Yeva",
+   "area": "IDENTITY",
+   "role": "Graphic Designer",
+   "description": "Creates the identity, graphics and digital visuals that make a brand recognisable and its communication consistent.",
+   "photo": "/team/4.webp"
+  },
+  {
+   "id": "tymofii",
+   "name": "Tymofii",
+   "area": "CONNECT",
+   "role": "Communication Manager",
+   "description": "Coordinates communication between client and team, so tasks, decisions and the process stay clear at every stage.",
+   "photo": "/team/3.webp"
+  }
+ ]
+}

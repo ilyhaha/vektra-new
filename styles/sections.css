@@ -1752,3 +1752,28 @@ a:hover > .roll::after {
   font-size: 0.9em;
   color: #fff;
 }
+
+/* Перемикач мов у шапці */
+.hd__lang {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0 2rem 0 1.6rem;
+  font-size: 1.4rem;
+  line-height: 1.6rem;
+  letter-spacing: -0.02em;
+  flex: none;
+}
+.hd__lang i {
+  color: var(--w40);
+  font-style: normal;
+}
+.hd__lang a {
+  color: var(--w50);
+  padding: 1rem 0.4rem;
+  margin: -1rem -0.4rem;
+  transition: color 0.3s;
+}
+.hd__lang a:hover {
+  color: #fff;
+}

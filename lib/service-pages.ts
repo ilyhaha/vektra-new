@@ -1,6 +1,8 @@
 import { cache } from "react";
 import { BRANDING, BRANDING_PRICING, FAQ, PRICING, PROJECTS, SERVICES, type Service } from "@/lib/content";
 import type { IllustrationName } from "@/lib/illustrations";
+import en from "@/lib/en/services.json";
+import type { Locale } from "@/lib/i18n";
 import { getPrisma } from "@/lib/prisma";
 
 export type ServicePageData = {
@@ -357,7 +359,24 @@ export function mergeServiceContent(service: Service, saved: Partial<ServicePage
   return merged;
 }
 
-export async function getServicePageData(service: Service): Promise<ServicePageData> {
+/** Англійський текст сторінки послуги з коду: основа, поверх якої лягають правки з адмінки. */
+export const defaultServicePageEn = (slug: string) => (en as unknown as Record<string, ServicePageData>)[slug];
+
+/** Англійська сторінка послуги: текст із коду + збережене в адмінці. Під час читання в базу нічого не пишемо. */
+export const loadServicePageEn = cache(async (slug: string): Promise<{ data: ServicePageData; fromDb: boolean }> => {
+  const fallback = defaultServicePageEn(slug);
+  try {
+    const row = await getPrisma().servicePageContentEn.findUnique({ where: { slug } });
+    return { data: { ...fallback, ...(row?.content as Partial<ServicePageData> | undefined) }, fromDb: true };
+  } catch (error) {
+    const message = error instanceof Error ? error.message.replace(/postgres(?:ql)?:\/\/\S+/gi, "[database URL]") : "Unknown database error";
+    console.error("English service content could not load from database:", message);
+    return { data: fallback, fromDb: false };
+  }
+});
+
+export async function getServicePageData(service: Service, locale: Locale = "uk"): Promise<ServicePageData> {
+  if (locale === "en") return (await loadServicePageEn(service.slug)).data;
   const fallback = defaultServicePage(service);
   try {
     const rows = await ensureServicePageTemplates();

@@ -1,4 +1,7 @@
-import { PRICING, SERVICES } from "@/lib/content";
+import { PRICING } from "@/lib/content";
+import en from "@/lib/en/landings.json";
+import { localePath, type Locale } from "@/lib/i18n";
+import { siteContent } from "@/lib/site-content";
 import type { ServicePageData } from "@/lib/service-pages";
 
 /**
@@ -18,7 +21,7 @@ export type Landing = {
   cap: string;
   seoTitle: string;
   seoDescription: string;
-  /** Мінімальна ціна в доларах: для розмітки Offer. */
+  /** Мінімальна ціна (долари українською, євро англійською): для розмітки Offer. */
   priceFrom: number;
   data: ServicePageData;
 };
@@ -423,25 +426,29 @@ export const LANDINGS: Landing[] = [
   },
 ];
 
-export const findLanding = (slug: string) => LANDINGS.find((l) => l.slug === slug);
+const LANDINGS_EN = en as unknown as Landing[];
+
+export const landings = (locale: Locale = "uk") => (locale === "en" ? LANDINGS_EN : LANDINGS);
+
+export const findLanding = (slug: string, locale: Locale = "uk") => landings(locale).find((l) => l.slug === slug);
 
 /** Ланцюжок від послуги до сторінки: для хлібних крихт і розмітки BreadcrumbList. */
-export function landingTrail(landing: Landing): { label: string; href: string }[] {
+export function landingTrail(landing: Landing, locale: Locale = "uk"): { label: string; href: string }[] {
   const trail: { label: string; href: string }[] = [];
   let parent: string | undefined = landing.parent;
   while (parent) {
-    const service = SERVICES.find((s) => s.slug === parent);
+    const service = siteContent(locale).SERVICES.find((s) => s.slug === parent);
     if (service) {
-      trail.unshift({ label: service.short, href: `/services/${service.slug}` });
+      trail.unshift({ label: service.short, href: localePath(locale, `/services/${service.slug}`) });
       break;
     }
-    const up = findLanding(parent);
+    const up = findLanding(parent, locale);
     if (!up) break;
-    trail.unshift({ label: up.crumb, href: `/services/${up.slug}` });
+    trail.unshift({ label: up.crumb, href: localePath(locale, `/services/${up.slug}`) });
     parent = up.parent;
   }
   return trail;
 }
 
 /** Дочірні посадкові сторінки для блоку «Також розробляємо». */
-export const childLandings = (slug: string) => LANDINGS.filter((l) => l.parent === slug);
+export const childLandings = (slug: string, locale: Locale = "uk") => landings(locale).filter((l) => l.parent === slug);

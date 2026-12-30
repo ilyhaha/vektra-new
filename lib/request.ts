@@ -1,3 +1,5 @@
+import type { Locale } from "./i18n";
+
 /** Кнопки відкривають попап заявки цією подією, незалежно від того, де стоять. */
 export const OPEN_REQUEST = "vektra:request";
 
@@ -11,6 +13,8 @@ export type RequestData = {
   services: string[];
   budget?: string;
   message: string;
+  /** Мова сторінки, з якої надіслано заявку. */
+  locale?: Locale;
 };
 
 /**

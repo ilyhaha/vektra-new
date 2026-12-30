@@ -8,6 +8,7 @@ import {
   makeVisitorKey,
   pruneOldVisits,
 } from "@/lib/analytics";
+import { localeOf } from "@/lib/i18n";
 import { getPrisma } from "@/lib/prisma";
 
 export const runtime = "nodejs";
@@ -60,7 +61,8 @@ export async function POST(request: NextRequest) {
     await pruneOldVisits();
     await getPrisma().visit.create({
       data: {
-        ipAddress,
+        // Відвідувачі /en здебільшого з ЄС і Британії: IP не зберігаємо, лишаємо тільки хеш
+        ipAddress: localeOf(path) === "en" ? null : ipAddress,
         visitorKey: makeVisitorKey(visitorSeed, userAgent),
         country: getCountry(request),
         device: getDevice(userAgent),

@@ -1,0 +1,2784 @@
+[
+ {
+  "slug": "pumplab",
+  "published": true,
+  "doc": {
+   "card": {
+    "alt": "PumpLab UA website on a laptop and phone",
+    "cats": [
+     "ecommerce",
+     "uxui",
+     "development"
+    ],
+    "home": "Pump Lab",
+    "lead": "A catalogue with product variants, checkout, customer accounts,",
+    "name": "PumpLab UA",
+    "rest": "a custom admin panel and automation of the key ecommerce processes.",
+    "tags": [
+     "E-commerce",
+     "UX/UI",
+     "Development"
+    ],
+    "year": "2026",
+    "image": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1794748435/vektra/projects/kyfubmybe66juz1ik4mv.webp",
+    "category": "E-commerce / Sports nutrition",
+    "services": "UX/UI, Development, Automation"
+   },
+   "case": {
+    "hero": {
+     "media": {
+      "alt": "PumpLab UA website on a laptop and phone",
+      "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1794748377/vektra/projects/oc4zc6zi9khb3kte9q32.png",
+      "type": "image",
+      "ratio": "2600/1992"
+     },
+     "illustration": "wave"
+    },
+    "meta": {
+     "year": "2026",
+     "market": "Ukraine",
+     "industry": "E-commerce",
+     "platform": "Web",
+     "services": [
+      "UX/UI",
+      "Development",
+      "Automation"
+     ]
+    },
+    "hidden": [],
+    "result": {
+     "items": [
+      {
+       "text": "Shoppers go from catalogue to checkout without unnecessary steps.",
+       "title": "A simpler path to purchase"
+      },
+      {
+       "text": "The team manages products, prices, content and orders itself.",
+       "title": "Independent store management"
+      },
+      {
+       "text": "Key ecommerce processes no longer need constant manual work.",
+       "title": "Automated processes"
+      },
+      {
+       "text": "The full product range the store ran on Instagram now lives in a catalogue with variants.",
+       "title": "From Instagram to a real catalogue"
+      }
+     ],
+     "headline": [
+      {
+       "t": "Not just"
+      },
+      {
+       "t": "an online store.",
+       "dim": true,
+       "indent": 1
+      },
+      {
+       "t": "One system.",
+       "indent": 3
+      }
+     ]
+    },
+    "approach": {
+     "steps": [
+      {
+       "text": "We study the product, the audience and how the store runs day to day, from both the shopper’s and the team’s side.",
+       "title": "Research"
+      },
+      {
+       "text": "We work out the logic of the catalogue, categories and journeys before drawing any interface.",
+       "title": "Structure"
+      },
+      {
+       "text": "We design the path from search to purchase and check where it could break.",
+       "title": "UX"
+      },
+      {
+       "text": "We organise components and states into a system, so new pages don’t need new design.",
+       "title": "UI System"
+      },
+      {
+       "text": "We build the frontend, backend, integrations and a custom admin panel.",
+       "title": "Development"
+      },
+      {
+       "text": "We test key journeys on different devices and prepare the product for launch.",
+       "title": "Launch"
+      }
+     ],
+     "headline": [
+      {
+       "t": "From a problem"
+      },
+      {
+       "t": "to a systematic",
+       "dim": true
+      },
+      {
+       "t": "solution."
+      }
+     ],
+     "illustration": "lattice"
+    },
+    "overview": {
+     "body": [
+      "The client came to us to create their own ecommerce platform for a sports nutrition store.",
+      [
+       {
+        "t": "The main challenge was to combine a large catalogue with product variants, a clear path to purchase and daily store management without a developer.",
+        "dim": true
+       }
+      ],
+      [
+       {
+        "t": "The goal was to make buying simpler for customers and daily management simpler for the business.",
+        "dim": true
+       }
+      ]
+     ],
+     "tags": [
+      "E-commerce",
+      "UX/UI",
+      "Development"
+     ],
+     "headline": [
+      {
+       "t": "More than a store."
+      },
+      {
+       "t": "A working tool",
+       "dim": true,
+       "indent": 2
+      },
+      {
+       "t": "for the business.",
+       "indent": 2
+      }
+     ]
+    },
+    "solution": {
+     "note": "[ Solution ]",
+     "modules": [
+      {
+       "text": "Filters, categories and product variants are designed to take shoppers from search to purchase quickly.",
+       "media": [
+        {
+         "alt": "",
+         "src": "https://res.cloudinary.com/dbdmol7cr/image/upload/v1794748919/02_%D0%9A%D0%B0%D1%82%D0%B0%D0%BB%D0%BE%D0%B3_ddmgj5.png",
+         "type": "image",
+         "ratio": "132/66"
+        },
+        {
+         "type": "placeholder",
+         "label": "Screen B",
+         "ratio": "16/10"
+        }
+       ],
+       "title": "Smart catalog",
+       "layout": "wide"
+      },
+      {
+       "text": "A step-by-step purchase with no extra stages or unnecessary fields.",
+       "media": [
+        {
+         "alt": "",
+         "src": "https://res.cloudinary.com/dbdmol7cr/image/upload/v1794749085/05_%D0%9E%D1%84%D0%BE%D1%80%D0%BC%D0%BB%D0%B5%D0%BD%D0%BD%D1%8F_xefebf.png",
+         "type": "image",
+         "ratio": "1320/1120"
+        }
+       ],
+       "title": "Custom checkout",
+       "layout": "split",
+       "reverse": true
+      },
+      {
+       "text": "Easy access to the catalogue from any smartphone: products, prices and up-to-date information in a mobile format.",
+       "media": [
+        {
+         "src": "https://player.cloudinary.com/embed/?cloud_name=dbdmol7cr&public_id=06_%D0%9C%D0%BE%D0%B1%D1%96%D0%BB%D1%8C%D0%BD%D0%B0_%D0%B2%D0%B5%D1%80%D1%81%D1%96%D1%8F_vouvzv",
+         "type": "video",
+         "ratio": "99/56"
+        }
+       ],
+       "title": "Mobile catalog",
+       "layout": "closeup"
+      },
+      {
+       "text": "Shoppers see and choose flavour, size and stock right on the product page, so the variant they need is the one that goes in the basket.",
+       "media": [
+        {
+         "alt": "",
+         "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1794750619/vektra/projects/icakl1yhyrwz9oxwdcfz.png",
+         "type": "image",
+         "ratio": "16/10"
+        }
+       ],
+       "title": "Product Page",
+       "layout": "wide"
+      }
+     ],
+     "headline": [
+      {
+       "t": "One system"
+      },
+      {
+       "t": "for the shopper",
+       "dim": true,
+       "indent": 2
+      },
+      {
+       "t": "and the team.",
+       "indent": 2
+      }
+     ]
+    },
+    "challenge": {
+     "items": [
+      {
+       "text": "Shoppers should reach the right product quickly, even if they don’t know its exact name.",
+       "title": "A large catalogue"
+      },
+      {
+       "text": "Flavour, size and stock should be clear before anything goes in the basket.",
+       "title": "Product variants"
+      },
+      {
+       "text": "Every extra field or step at checkout is one more reason not to finish the purchase.",
+       "title": "A complicated checkout"
+      },
+      {
+       "text": "The team has to change products, prices, content and orders on its own.",
+       "title": "Management without a developer"
+      }
+     ],
+     "headline": [
+      {
+       "t": "A complex system."
+      },
+      {
+       "t": "A simple experience.",
+       "dim": true,
+       "indent": 2
+      }
+     ]
+    },
+    "statement": [
+     {
+      "t": "A custom ecommerce"
+     },
+     {
+      "t": "system for shoppers",
+      "dim": true,
+      "indent": 1
+     },
+     {
+      "t": "and the business."
+     }
+    ],
+    "technology": {
+     "items": [
+      {
+       "text": "[Payment through WayForPay changes the order status immediately, so nobody checks incoming payments by hand.]",
+       "title": "[Payments]"
+      },
+      {
+       "text": "[Shoppers choose their city and Nova Poshta branch from a list, and the delivery details go into the order automatically.]",
+       "title": "[Delivery]"
+      },
+      {
+       "text": "[Products, variants, prices and orders are stored in the CRM, and the team manages them through its own admin panel.]",
+       "title": "[CRM]"
+      },
+      {
+       "text": "[Shoppers and the team get emails about new orders and status changes automatically, with nothing sent by hand.]",
+       "title": "[Notifications]"
+      }
+     ],
+     "label": "Technology",
+     "stack": [
+      "[Next Js]",
+      "[TypeScript]",
+      "[PostgreSQL]",
+      "[Wayforpay API]",
+      "[Novaposhta API]",
+      "[SMTP]"
+     ],
+     "headline": [
+      {
+       "t": "The part you don’t see."
+      },
+      {
+       "t": "But everything",
+       "dim": true,
+       "indent": 2
+      },
+      {
+       "t": "runs on it.",
+       "dim": true,
+       "indent": 2
+      }
+     ]
+    },
+    "description": "A catalogue with product variants, checkout, customer accounts, a custom admin panel and automation of the key ecommerce processes.",
+    "testimonial": {
+     "logo": "/images/client-pumplab.png",
+     "name": "Viktoriia",
+     "role": "Sports nutrition",
+     "quote": [
+      {
+       "t": "We’re very grateful for the quick response and that you understood straight away "
+      },
+      {
+       "t": "exactly what we needed.",
+       "dim": true
+      },
+      {
+       "t": " You always took our comments and requests politely and quickly did everything necessary. We liked how patient you were with every request and how you "
+      },
+      {
+       "t": "understood what to do or redo almost before we finished the sentence.",
+       "dim": true
+      },
+      {
+       "t": " You can feel these are professionals: "
+      },
+      {
+       "t": "everything was clear, in stages and on time, with no chaos or unnecessary questions on our side.",
+       "dim": true
+      },
+      {
+       "t": " It was a pleasure to work together, with no stress on either side, and you were always in touch. "
+      },
+      {
+       "t": "We’re completely happy and gladly recommend you to others ",
+       "dim": true
+      }
+     ],
+     "country": "Ukraine"
+    }
+   }
+  }
+ },
+ {
+  "slug": "clave-shop",
+  "published": true,
+  "doc": {
+   "card": {
+    "alt": "Clave Shop online store on a laptop and phone",
+    "cats": [
+     "ecommerce",
+     "branding",
+     "uxui",
+     "development"
+    ],
+    "home": "Clave Shop",
+    "lead": "A spare parts store built for the Canadian market:",
+    "name": "Clave Shop",
+    "rest": "a new identity, a catalogue organised by specification, Stripe payments and calculated delivery rates.",
+    "tags": [
+     "E-commerce",
+     "Branding",
+     "UX/UI",
+     "Development"
+    ],
+    "year": "2025",
+    "image": "/images/clave.webp",
+    "category": "E-commerce / Spare parts",
+    "services": "Branding, UX/UI, Development"
+   },
+   "case": {
+    "hero": {
+     "media": {
+      "alt": "Clave Shop online store on a laptop and phone",
+      "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1794751279/vektra/projects/ef57qgu6gem6vspe7mym.png",
+      "type": "image",
+      "ratio": "2600/1992"
+     }
+    },
+    "meta": {
+     "year": "2025",
+     "market": "Canada",
+     "industry": "E-commerce / Spare parts",
+     "platform": "Web",
+     "services": [
+      "Branding",
+      "UX/UI",
+      "Development"
+     ]
+    },
+    "result": {
+     "items": [
+      {
+       "text": "Addresses, currency, delivery and payment match what local shoppers expect.",
+       "title": "A local experience for Canada"
+      },
+      {
+       "text": "Real rates instead of flat ones: fewer baskets abandoned over expensive delivery and fewer losses from undercharging.",
+       "title": "Accurate delivery"
+      },
+      {
+       "text": "Every payment scenario updates the status in the database correctly.",
+       "title": "No orders stuck in limbo"
+      },
+      {
+       "text": "Flexible specifications and variants suit any technical product, not only fasteners.",
+       "title": "A catalogue that grows"
+      }
+     ],
+     "headline": [
+      {
+       "t": "READY"
+      },
+      {
+       "t": "TO ENTER",
+       "indent": 1
+      },
+      {
+       "t": "A NEW MARKET.",
+       "indent": 2
+      }
+     ]
+    },
+    "approach": {
+     "steps": [
+      {
+       "text": "We study the range and what Canadian shoppers expect: addresses, currency, delivery, payment.",
+       "title": "Research"
+      },
+      {
+       "text": "We create the Clave identity: the name in use, logo, colours and typefaces for the store.",
+       "title": "Branding"
+      },
+      {
+       "text": "We build the catalogue around specifications and design the path from filter to payment.",
+       "title": "Structure & UX"
+      },
+      {
+       "text": "We bring product cards, specification tables and forms into one system.",
+       "title": "UI System"
+      },
+      {
+       "text": "We build the store, catalogue, customer accounts, admin panel and the Stripe and Easyship integrations.",
+       "title": "Development"
+      },
+      {
+       "text": "We test payment and delivery calculation on real scenarios before launch.",
+       "title": "Launch"
+      }
+     ],
+     "headline": [
+      {
+       "t": "FROM THE MARKET"
+      },
+      {
+       "t": "TO A SALES",
+       "dim": true,
+       "indent": 1
+      },
+      {
+       "t": "SYSTEM"
+      }
+     ],
+     "illustration": "knot"
+    },
+    "overview": {
+     "body": [
+      "The client asked us to create a spare parts store for the Canadian market together with a new brand, Clave.",
+      [
+       {
+        "t": "The main challenge was that people choose a part by exact parameters, not by photo or description: size, length, material. A wrong choice means a return and a lost customer.",
+        "dim": true
+       }
+      ],
+      [
+       {
+        "t": "The goal was for shoppers to find the right part quickly, feel sure about it and order without calling a manager.",
+        "dim": true
+       }
+      ]
+     ],
+     "tags": [
+      "E-commerce",
+      "Branding",
+      "UX/UI",
+      "Development"
+     ],
+     "headline": [
+      {
+       "t": "A parts store"
+      },
+      {
+       "t": "where you find a part",
+       "dim": true,
+       "indent": 2
+      },
+      {
+       "t": "by its specification.",
+       "indent": 2
+      }
+     ]
+    },
+    "solution": {
+     "note": "[ Solution ]",
+     "modules": [
+      {
+       "text": "The home page leads straight to the main categories and current offers, and the new identity gives the store a recognisable character.",
+       "media": [
+        {
+         "alt": "",
+         "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1794753123/vektra/projects/kln7x806sp5aziuns0pm.png",
+         "type": "image",
+         "ratio": "1920/1080"
+        }
+       ],
+       "title": "Home",
+       "layout": "wide"
+      },
+      {
+       "text": "Filters, categories and detailed specifications help shoppers find the exact part and make sure it fits before they order.",
+       "media": [
+        {
+         "alt": "",
+         "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1794753209/vektra/projects/zhejn14petbtd8kdc6nr.png",
+         "type": "image",
+         "ratio": "2640/1320"
+        }
+       ],
+       "title": "Smart catalog",
+       "layout": "wide"
+      },
+      {
+       "text": "Every combination has its own price, discount and unit of measure, so shoppers see the exact cost before adding to the basket.",
+       "media": [
+        {
+         "alt": "",
+         "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1794753257/vektra/projects/h73ojappin75xoqcnpi3.png",
+         "type": "image",
+         "ratio": "1920/1080"
+        }
+       ],
+       "title": "Product page",
+       "layout": "split",
+       "reverse": true
+      },
+      {
+       "text": "The delivery rate is calculated for the specific parcel and address, and payment updates the order status immediately.",
+       "media": [
+        {
+         "alt": "",
+         "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1794753833/vektra/projects/zikbt7fsasmiinquurbu.png",
+         "type": "image",
+         "ratio": "1920/1080"
+        },
+        {
+         "alt": "",
+         "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1794753561/vektra/projects/ar4npd31c9oc15u1v3is.png",
+         "type": "image",
+         "ratio": "1920/1080"
+        },
+        {
+         "alt": "",
+         "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1794753660/vektra/projects/syeq7td3vblr6uxcyof1.png",
+         "type": "image",
+         "ratio": "1920/1080"
+        },
+        {
+         "alt": "",
+         "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1794753718/vektra/projects/goqeyyauwt0ohkw2zahi.png",
+         "type": "image",
+         "ratio": "1920/1080"
+        }
+       ],
+       "title": "Checkout flow",
+       "layout": "gallery"
+      },
+      {
+       "text": "The catalogue, specifications and checkout are just as convenient on a phone.",
+       "media": [
+        {
+         "src": "https://res.cloudinary.com/l0nmaxqs/video/upload/v1794753932/vektra/projects/x6rgk3zww89muzeor5ho.mp4",
+         "type": "video",
+         "ratio": "1920/1080"
+        }
+       ],
+       "title": "Mobile",
+       "layout": "closeup"
+      },
+      {
+       "text": "A custom admin panel with its own secure sign-in: the team manages products, variants and orders without a developer.",
+       "media": [
+        {
+         "alt": "",
+         "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1794754129/vektra/projects/wewwoxox1ryahjhfuhfh.png",
+         "type": "image",
+         "ratio": "1920/1080"
+        }
+       ],
+       "title": "Admin system",
+       "layout": "wide"
+      }
+     ],
+     "headline": [
+      {
+       "t": "CATALOGUE, DELIVERY"
+      },
+      {
+       "t": "AND PAYMENT",
+       "indent": 2
+      },
+      {
+       "t": "BY THE MARKET’S RULES.",
+       "dim": true,
+       "indent": 1
+      }
+     ]
+    },
+    "challenge": {
+     "items": [
+      {
+       "text": "With spare parts, specifications matter more than descriptions. They have to be shown so people can choose by them.",
+       "title": "[Technical catalogue]"
+      },
+      {
+       "text": "One product has many combinations, each with its own price, discount and unit of measure.",
+       "title": "[Dozens of variants]"
+      },
+      {
+       "text": "The rate depends on weight, dimensions, address and customs data. A flat guess either scares people off or loses money.",
+       "title": "[Fair delivery]"
+      },
+      {
+       "text": "Paid, expired or declined: no order should be left in an unclear status.",
+       "title": "[Reliable payment]"
+      }
+     ],
+     "headline": [
+      {
+       "t": "TECHNICAL PRODUCT."
+      },
+      {
+       "t": "CLEAR PURCHASE.",
+       "dim": true,
+       "indent": 2
+      }
+     ]
+    },
+    "statement": [
+     {
+      "t": "Spare parts for Canada"
+     },
+     {
+      "t": "with a new brand ",
+      "dim": true,
+      "indent": 1
+     },
+     {
+      "t": "and a clear catalogue."
+     }
+    ],
+    "technology": {
+     "items": [
+      {
+       "text": "Stripe Checkout with server-side webhook signature verification: a successful payment, expired session or decline updates the order at once.",
+       "title": "[Payments]"
+      },
+      {
+       "text": "The Easyship API calculates the rate for the specific parcel and address, including customs data (declared value, HS code).",
+       "title": "[Delivery]"
+      },
+      {
+       "text": "Sign-up with email confirmation, password recovery and an account with addresses, favourites and order history.",
+       "title": "[Accounts]"
+      },
+      {
+       "text": "A custom admin panel built on the proven PumpLab architecture: products, variants and orders behind a separate secure sign-in.",
+       "title": "[Admin]"
+      }
+     ],
+     "label": "Technology",
+     "stack": [
+      "[Next.js]",
+      "[TypeScript]",
+      "[MongoDB]",
+      "[Prisma]",
+      "[Stripe]",
+      "[Easyship]"
+     ],
+     "headline": [
+      {
+       "t": "The part you don’t see."
+      },
+      {
+       "t": "But everything",
+       "dim": true,
+       "indent": 2
+      },
+      {
+       "t": "runs on it.",
+       "dim": true,
+       "indent": 3
+      }
+     ]
+    },
+    "description": "A spare parts online store for the Canadian market with a new identity, a catalogue organised by specification, Stripe payments and Easyship delivery rates.",
+    "testimonial": {
+     "logo": "/images/client-clave.png",
+     "name": "Denys Boiko",
+     "role": "Spare parts",
+     "quote": [
+      {
+       "t": "The process ran very smoothly, even though it was my first time having a website built for my business. "
+      },
+      {
+       "t": "Illia and Aryna helped me understand how each stage of development would go, so everything happened without unnecessary worry or wasted time.",
+       "dim": true
+      },
+      {
+       "t": " I’m more than happy with the result. A huge amount of work went into the site, and they also helped build in features "
+      },
+      {
+       "t": "that will make it much easier to automate our processes later.",
+       "dim": true
+      }
+     ],
+     "country": "Canada"
+    },
+    "hidden": []
+   }
+  }
+ },
+ {
+  "slug": "softh-cto",
+  "published": true,
+  "doc": {
+   "card": {
+    "alt": "Softh CTO dental clinic website on a laptop",
+    "cats": [
+     "uxui",
+     "development"
+    ],
+    "home": "Softh CTO",
+    "lead": "A dental clinic website with a clear treatment structure,",
+    "name": "Softh CTO",
+    "rest": "an open presentation of treatment and easy ways to book.",
+    "tags": [
+     "Corporate website",
+     "UX/UI",
+     "Development"
+    ],
+    "year": "2026",
+    "image": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798042764/vektra/projects/lnnshvl5ja2nlkrjm4qf.png",
+    "category": "Corporate website / Dentistry",
+    "services": "UX/UI, Development"
+   },
+   "case": {
+    "hero": {
+     "media": {
+      "alt": "Softh CTO dental clinic website on a laptop",
+      "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798042773/vektra/projects/hxv1nwab7bluyantg5kw.png",
+      "type": "image",
+      "ratio": "3072/1728"
+     },
+     "illustration": "flower"
+    },
+    "meta": {
+     "year": "2026",
+     "market": "Ukraine",
+     "industry": "Healthcare / Dentistry",
+     "location": "Petropavlivska Borshchahivka, Kyiv Region",
+     "platform": "Web",
+     "services": [
+      "UX/UI Design",
+      "Web Development"
+     ]
+    },
+    "result": {
+     "items": [
+      {
+       "text": "After launch the clinic began to receive website enquiries and patient calls more often.",
+       "title": "More online enquiries"
+      },
+      {
+       "text": "A structured catalogue helps people find the right treatment without decoding medical terms.",
+       "title": "Treatments presented clearly"
+      },
+      {
+       "text": "Prices and treatment stages set realistic expectations before the first visit.",
+       "title": "More transparency"
+      },
+      {
+       "text": "Navigation, visible booking buttons and several contact channels make it easy to go from browsing to contacting the clinic.",
+       "title": "An easy path to a consultation"
+      }
+     ],
+     "headline": [
+      {
+       "t": "From first impression"
+      },
+      {
+       "t": "to the decision",
+       "dim": true,
+       "indent": 1
+      },
+      {
+       "t": "to book.",
+       "indent": 3
+      }
+     ]
+    },
+    "approach": {
+     "steps": [
+      {
+       "text": "We shape the information architecture: group treatments by area, set content priorities and build logical navigation.",
+       "title": "Structure"
+      },
+      {
+       "text": "We plan the main journeys: finding a treatment, choosing a specialist, checking prices and booking a consultation.",
+       "title": "User Experience"
+      },
+      {
+       "text": "We make complex procedures clear to everyone: treatment sections, appointment stages, costs and answers to common questions.",
+       "title": "Content Strategy"
+      },
+      {
+       "text": "We develop a visual system that conveys professionalism, calm and a modern approach: clear typography, hierarchy and consistent components.",
+       "title": "UI Design"
+      },
+      {
+       "text": "We turn the design into a complete responsive website with navigation and working interactive elements.",
+       "title": "Development"
+      },
+      {
+       "text": "We check display on different devices, navigation logic, contact journeys and interactive elements.",
+       "title": "Launch"
+      }
+     ],
+     "headline": [
+      {
+       "t": "From patient needs"
+      },
+      {
+       "t": "to a considered",
+       "dim": true
+      },
+      {
+       "t": "site structure."
+      }
+     ],
+     "illustration": "lattice"
+    },
+    "overview": {
+     "body": [
+      "Softh CTO is a dental clinic in Petropavlivska Borshchahivka, near Kyiv, offering complete dental care for adults and children.",
+      [
+       {
+        "t": "The task was to create a modern website that does more than list treatments: it helps a potential patient see what the clinic offers, understand its approach and take the first step towards a consultation.",
+        "dim": true
+       }
+      ],
+      [
+       {
+        "t": "Going to the dentist often comes with doubts: how much it costs, whether it will be comfortable, how to choose a specialist. Medical information had to be simple, and every next step logical and predictable.",
+        "dim": true
+       }
+      ],
+      [
+       {
+        "t": "The key goal was to combine the treatments, the clinic’s expertise and easy booking in one system.",
+        "dim": true
+       }
+      ]
+     ],
+     "tags": [
+      "Corporate website",
+      "UX/UI",
+      "Development"
+     ],
+     "headline": [
+      {
+       "t": "More than a clinic site."
+      },
+      {
+       "t": "A clear path",
+       "dim": true,
+       "indent": 2
+      },
+      {
+       "t": "to a healthy smile.",
+       "indent": 2
+      }
+     ]
+    },
+    "solution": {
+     "note": "[ Solution ]",
+     "modules": [
+      {
+       "text": "The first screen introduces the clinic, then the page leads the patient step by step to booking.",
+       "media": [
+        {
+         "alt": "First screen of the Softh CTO site with a photo of reception and a consultation button",
+         "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798042076/vektra/projects/empfk75zm8ynbwft0mqe.png",
+         "type": "image",
+         "ratio": "16/9"
+        },
+        {
+         "alt": "Full Softh CTO home page, from the first screen to contacts",
+         "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798042096/vektra/projects/pf9wmzfhqvpzw4jliv0c.png",
+         "type": "image",
+         "ratio": "16/9"
+        }
+       ],
+       "title": "Home",
+       "layout": "gallery"
+      },
+      {
+       "text": "Six areas in one grid, from diagnostics and general dentistry to implants and orthodontics, each explained in plain words.",
+       "media": [
+        {
+         "alt": "Softh CTO treatments section on a computer and phone: six treatment areas",
+         "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798041956/vektra/projects/vb4xoc1a4ggegulcwa7f.png",
+         "type": "image",
+         "ratio": "16/9"
+        }
+       ],
+       "title": "Service Navigation",
+       "layout": "wide"
+      },
+      {
+       "text": "A section of typical requests lets people start with their need, not the name of a procedure: toothache, a check-up, straightening teeth or replacing missing ones.",
+       "media": [
+        {
+         "alt": "Choosing by need on the Softh CTO site: a list of typical patient requests",
+         "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798041980/vektra/projects/grv6zaanidifvwnhonsr.png",
+         "type": "image",
+         "ratio": "16/9"
+        }
+       ],
+       "title": "Patient-Oriented Navigation",
+       "layout": "split",
+       "reverse": true
+      },
+      {
+       "text": "The clinic section shows the real entrance and explains the approach: accurate diagnostics, a clear plan and treatment for adults and children.",
+       "media": [
+        {
+         "alt": "Softh CTO clinic section with a photo of the entrance",
+         "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798041989/vektra/projects/nybv9rij20u3ss4m0jl8.png",
+         "type": "image",
+         "ratio": "16/9"
+        }
+       ],
+       "title": "Clinic & Approach",
+       "layout": "closeup"
+      },
+      {
+       "text": "Treatment costs and how the budget is formed have their own section, so patients know in advance how the plan and its price are agreed.",
+       "media": [
+        {
+         "alt": "Softh CTO treatment prices on a computer and phone",
+         "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798041999/vektra/projects/wifivlwewnljpfscm6vg.png",
+         "type": "image",
+         "ratio": "16/9"
+        }
+       ],
+       "title": "Transparent Pricing",
+       "layout": "split"
+      },
+      {
+       "text": "Five stages, from first consultation to checking the result, explain what to expect at each step.",
+       "media": [
+        {
+         "alt": "Five treatment stages on the Softh CTO site, from consultation to follow-up",
+         "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798042008/vektra/projects/o2xkakdekgzelgadht5m.png",
+         "type": "image",
+         "ratio": "16/9"
+        }
+       ],
+       "title": "Treatment Process",
+       "layout": "wide"
+      },
+      {
+       "text": "Reviews and a section on patient comfort help ease nerves before the first visit.",
+       "media": [
+        {
+         "alt": "Patient reviews on the Softh CTO site",
+         "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798042033/vektra/projects/ew9j2r9fd0wb84cqnvk8.png",
+         "type": "image",
+         "ratio": "16/9"
+        },
+        {
+         "alt": "Patient comfort section on the Softh CTO site",
+         "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798042043/vektra/projects/nf1mmtfgptek1ewow9gk.png",
+         "type": "image",
+         "ratio": "16/9"
+        }
+       ],
+       "title": "Reviews & Comfort",
+       "layout": "pair"
+      },
+      {
+       "text": "Patients leave a request and choose how to be contacted: a call, Telegram, Viber or WhatsApp.",
+       "media": [
+        {
+         "alt": "Softh CTO clinic contacts and appointment form",
+         "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798042052/vektra/projects/rd3soz8gthoocfgqhj8o.png",
+         "type": "image",
+         "ratio": "16/9"
+        },
+        {
+         "alt": "Mobile version of the Softh CTO site: home, choosing by need and booking",
+         "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798042062/vektra/projects/qktxveglp7evozehcci9.png",
+         "type": "image",
+         "ratio": "16/9"
+        }
+       ],
+       "title": "Booking & Contact",
+       "layout": "gallery"
+      }
+     ],
+     "headline": [
+      {
+       "t": "One site."
+      },
+      {
+       "t": "Every answer",
+       "dim": true,
+       "indent": 2
+      },
+      {
+       "t": "before booking.",
+       "indent": 2
+      }
+     ]
+    },
+    "challenge": {
+     "items": [
+      {
+       "text": "General dentistry, surgery, orthodontics, prosthodontics and children’s dentistry. Treatments had to be organised so people find the right area quickly.",
+       "title": "A long list of treatments"
+      },
+      {
+       "text": "Not every visitor knows which procedure they need. The interface had to help them put it into words, not make them study medical terms.",
+       "title": "Patient uncertainty"
+      },
+      {
+       "text": "Choosing a dentist depends on more than a list of procedures: the dentists’ experience, clear costs and real patient reviews all matter.",
+       "title": "Trust in the clinic"
+      },
+      {
+       "text": "Contacts and the booking form have to be within reach, and every main journey should lead naturally to the clinic.",
+       "title": "The path to booking"
+      }
+     ],
+     "headline": [
+      {
+       "t": "Medical expertise."
+      },
+      {
+       "t": "Without a difficult",
+       "dim": true,
+       "indent": 2
+      },
+      {
+       "t": "path to booking.",
+       "dim": true,
+       "indent": 2
+      }
+     ]
+    },
+    "statement": [
+     {
+      "t": "A site that brings"
+     },
+     {
+      "t": "a healthy smile",
+      "dim": true,
+      "indent": 1
+     },
+     {
+      "t": "closer."
+     }
+    ],
+    "description": "The digital space of the Softh CTO dental clinic, where trust is part of the experience: treatments, dentists, prices and booking in one system.",
+    "hidden": []
+   }
+  }
+ },
+ {
+  "slug": "korpus",
+  "published": true,
+  "doc": {
+   "card": {
+    "alt": "A disassembled kitchen cabinet in front of a large Korpus logo",
+    "cats": [
+     "branding",
+     "uxui",
+     "development",
+     "ecommerce"
+    ],
+    "home": "Korpus",
+    "lead": "A concept for a turnkey kitchen brand",
+    "name": "Korpus",
+    "rest": "that shows what’s inside first and builds the price as you choose.",
+    "tags": [
+     "E-commerce",
+     "UX/UI",
+     "Development"
+    ],
+    "year": "2026",
+    "image": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798547865/vektra/projects/n28181lrfbhn14c4sjuk.jpg",
+    "category": "E-commerce / Turnkey kitchens",
+    "services": "Branding, UX/UI, Development"
+   },
+   "case": {
+    "hero": {
+     "media": {
+      "alt": "A disassembled kitchen cabinet in front of a large Korpus logo",
+      "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798547865/vektra/projects/n28181lrfbhn14c4sjuk.jpg",
+      "type": "image",
+      "ratio": "16/9"
+     }
+    },
+    "meta": {
+     "year": "2026",
+     "market": "Ukraine",
+     "industry": "E-commerce / Turnkey kitchens",
+     "platform": "Web",
+     "services": [
+      "Branding",
+      "UX/UI",
+      "Development"
+     ],
+     "technology": "Next.js"
+    },
+    "hidden": [],
+    "result": {
+     "items": [
+      {
+       "text": "Shoppers put a kitchen together and see an approximate cost before anyone measures up.",
+       "title": "A price before the call"
+      },
+      {
+       "text": "Frames, drawers and hardware are shown in as much detail as the fronts.",
+       "title": "The inside is visible"
+      },
+      {
+       "text": "Up to five samples can be ordered straight from the materials page.",
+       "title": "Materials in your hands"
+      },
+      {
+       "text": "Three routes, choice, price and samples, lead to one measuring appointment.",
+       "title": "A clear path"
+      }
+     ],
+     "headline": [
+      {
+       "t": "Not just"
+      },
+      {
+       "t": "a kitchen catalogue.",
+       "dim": true,
+       "indent": 1
+      },
+      {
+       "t": "A clear choice.",
+       "indent": 2
+      }
+     ]
+    },
+    "system": {
+     "text": "Black, warm white and grey leave room for wood and stone. Blue marks only what the shopper has chosen.",
+     "cells": [
+      {
+       "key": "Typography",
+       "size": "lg",
+       "text": "One grotesque for the logo, headings and interface.",
+       "title": "Host Grotesk",
+       "specimen": "Aa"
+      },
+      {
+       "key": "Colors",
+       "swatches": [
+        "#161616",
+        "#f0f0ed",
+        "#cbcbc6",
+        "#2340d9"
+       ]
+      },
+      {
+       "key": "Components",
+       "text": "Photo, name, material and price always appear in the same order.",
+       "title": "Kitchen card"
+      },
+      {
+       "key": "States",
+       "size": "wide",
+       "text": "The chosen sample gets a blue outline, and the photo and price update with it.",
+       "title": "Choosing a material"
+      },
+      {
+       "key": "Responsive",
+       "size": "wide",
+       "text": "The same sections stay on the phone, with kitchens scrolling sideways.",
+       "title": "Phone and desktop"
+      },
+      {
+       "key": "Forms",
+       "size": "wide",
+       "text": "A short form: contacts, kitchen shape, size, budget and a convenient time.",
+       "title": "Booking a measurement"
+      }
+     ],
+     "headline": [
+      {
+       "t": "One frame."
+      },
+      {
+       "t": "Different fronts.",
+       "dim": true,
+       "indent": 2
+      }
+     ]
+    },
+    "approach": {
+     "steps": [
+      {
+       "text": "We study how people choose a kitchen and which questions stay unanswered before measuring.",
+       "title": "Research"
+      },
+      {
+       "text": "We start from the frame: first what’s inside, then how it looks.",
+       "title": "Concept"
+      },
+      {
+       "text": "We put together a wordmark, one typeface and a palette where the materials provide the main colour.",
+       "title": "Branding"
+      },
+      {
+       "text": "We build ten pages and three routes that lead to a measuring appointment.",
+       "title": "Structure & UX"
+      },
+      {
+       "text": "We design cards, material samples, filters and fields as one set of components.",
+       "title": "UI System"
+      },
+      {
+       "text": "We build the site on Next.js with a configurator, animations and a mobile version.",
+       "title": "Development"
+      }
+     ],
+     "headline": [
+      {
+       "t": "From the frame"
+      },
+      {
+       "t": "to the front,",
+       "dim": true
+      },
+      {
+       "t": "not the other way round."
+      }
+     ],
+     "illustration": "lattice"
+    },
+    "overview": {
+     "body": [
+      "Korpus is a concept for a turnkey kitchen brand. The name means the carcass: the box hidden behind every front.",
+      [
+       {
+        "t": "People usually choose a kitchen by its front, but quality depends on what’s behind it: the board, the runners, the joints. Photos don’t show that.",
+        "dim": true
+       }
+      ],
+      [
+       {
+        "t": "The goal was to start from the inside: show how a cabinet is built, let people change the front and worktop, and see the price at once.",
+        "dim": true
+       }
+      ]
+     ],
+     "tags": [
+      "E-commerce",
+      "UX/UI",
+      "Development"
+     ],
+     "headline": [
+      {
+       "t": "A site that"
+      },
+      {
+       "t": "opens",
+       "dim": true,
+       "indent": 2
+      },
+      {
+       "t": "like a drawer.",
+       "indent": 2
+      }
+     ]
+    },
+    "solution": {
+     "note": "[ Solution ]",
+     "modules": [
+      {
+       "text": "The home page takes a cabinet apart, shows nine kitchens and leads to the configurator.",
+       "media": [
+        {
+         "alt": "Korpus home page: the main sections",
+         "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798547896/vektra/projects/y9bbgg6m0a82dmv6zffa.jpg",
+         "type": "image",
+         "ratio": "16/9"
+        }
+       ],
+       "title": "Home",
+       "layout": "wide"
+      },
+      {
+       "text": "The catalogue filters by front, price and room width, with chips for the kitchen shape.",
+       "media": [
+        {
+         "alt": "Korpus kitchen catalogue with a filter on the left",
+         "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798547904/vektra/projects/gdi5kgqos75rwljjhryk.jpg",
+         "type": "image",
+         "ratio": "16/9"
+        }
+       ],
+       "title": "Kitchens",
+       "layout": "closeup"
+      },
+      {
+       "text": "Width, front and worktop sit next to the photo, and the price changes with each choice.",
+       "media": [
+        {
+         "alt": "Dub kitchen page with a choice of width, front and worktop",
+         "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798547911/vektra/projects/autr0dhjpklisq5hip74.jpg",
+         "type": "image",
+         "ratio": "16/9"
+        }
+       ],
+       "title": "Kitchen page",
+       "layout": "split",
+       "reverse": true
+      },
+      {
+       "text": "Shape, front, worktop and appliances change the photo, drawing and price on one screen.",
+       "media": [
+        {
+         "alt": "Korpus configurator: changing the front, worktop and shape updates the price",
+         "src": "https://res.cloudinary.com/l0nmaxqs/video/upload/v1798547918/vektra/projects/fed2ryaipvzwwznusdp8.mp4",
+         "type": "video",
+         "ratio": "16/9"
+        }
+       ],
+       "title": "Configurator",
+       "layout": "wide"
+      },
+      {
+       "text": "Twelve surfaces can be viewed up close, and up to five samples ordered to your home.",
+       "media": [
+        {
+         "alt": "Korpus materials page with wood samples",
+         "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798547927/vektra/projects/xrtdbyymil5wo4ka9jaz.jpg",
+         "type": "image",
+         "ratio": "16/9"
+        },
+        {
+         "alt": "Korpus business cards and sample box",
+         "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798547935/vektra/projects/mww7i03u8ldsbgzyvasc.jpg",
+         "type": "image",
+         "ratio": "16/9"
+        }
+       ],
+       "title": "Materials & samples",
+       "layout": "gallery"
+      },
+      {
+       "text": "A finished kitchen is shown with its solutions and materials, and five stages explain the route to installation.",
+       "media": [
+        {
+         "alt": "Korpus project page: a house overlooking a garden",
+         "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798547960/vektra/projects/kqy5wqtcpp3powz0ztuo.jpg",
+         "type": "image",
+         "ratio": "16/9"
+        },
+        {
+         "alt": "Turnkey page about complete kitchens",
+         "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798547967/vektra/projects/qkauj9lmiozyu3mlv6vh.jpg",
+         "type": "image",
+         "ratio": "16/9"
+        }
+       ],
+       "title": "Projects & turnkey",
+       "layout": "gallery"
+      }
+     ],
+     "headline": [
+      {
+       "t": "From the first drawer"
+      },
+      {
+       "t": "to measuring up.",
+       "dim": true,
+       "indent": 2
+      }
+     ]
+    },
+    "challenge": {
+     "items": [
+      {
+       "text": "In photos, kitchens from different makers look almost the same. The site has to explain how they differ inside.",
+       "title": "Similar kitchens"
+      },
+      {
+       "text": "The cost is often given only after measuring. People need a rough figure before the first call.",
+       "title": "An unknown price"
+      },
+      {
+       "text": "Shape, width, front, worktop, appliances. The choice has to be broken into clear steps.",
+       "title": "Too many decisions"
+      },
+      {
+       "text": "Weeks pass between measuring and installation, so shoppers need to know what happens and when.",
+       "title": "A long process"
+      }
+     ],
+     "headline": [
+      {
+       "t": "You see the front."
+      },
+      {
+       "t": "Not the quality.",
+       "dim": true,
+       "indent": 2
+      }
+     ]
+    },
+    "statement": [
+     {
+      "t": "A kitchen"
+     },
+     {
+      "t": "you can see",
+      "dim": true,
+      "indent": 1
+     },
+     {
+      "t": "from the inside."
+     }
+    ],
+    "experience": {
+     "text": "A brand mark on a drawer, a van and a sample box continue the idea of the site: the brand shows on the object itself.",
+     "items": [
+      {
+       "label": "Inside the cabinet",
+       "media": {
+        "alt": "A kitchen cabinet separates into front, drawers, frame and worktop",
+        "src": "https://res.cloudinary.com/l0nmaxqs/video/upload/v1798547975/vektra/projects/mfbkverfqsl9rpfxqksz.mp4",
+        "type": "video",
+        "ratio": "16/9"
+       }
+      },
+      {
+       "label": "Brand mark on a drawer",
+       "media": {
+        "alt": "Korpus logo burned into an oak drawer",
+        "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798547984/vektra/projects/rv2holkd50mjboohthlk.jpg",
+        "type": "image",
+        "ratio": "9/16"
+       }
+      },
+      {
+       "label": "Mobile version",
+       "media": {
+        "alt": "Screens of the Korpus mobile version",
+        "src": "https://res.cloudinary.com/l0nmaxqs/video/upload/v1798547991/vektra/projects/iejd6mrnvzznsd6pyxqv.mp4",
+        "type": "video",
+        "ratio": "16/9"
+       }
+      },
+      {
+       "label": "The van",
+       "media": {
+        "alt": "White van with the Korpus logo",
+        "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798548001/vektra/projects/idxwqyiz5etd1a2mdn4r.jpg",
+        "type": "image",
+        "ratio": "16/9"
+       }
+      }
+     ],
+     "label": "Brand in use",
+     "headline": [
+      {
+       "t": "The logo sits"
+      },
+      {
+       "t": "where the maker",
+       "dim": true,
+       "indent": 1
+      },
+      {
+       "t": "works.",
+       "indent": 1
+      }
+     ]
+    },
+    "description": "Korpus case study: a concept for a turnkey kitchen brand. Identity, UX/UI and a website with a catalogue, configurator, materials and mobile version."
+   }
+  }
+ },
+ {
+  "slug": "tare",
+  "published": true,
+  "doc": {
+   "card": {
+    "alt": "Tare tableware online store on a laptop",
+    "cats": [
+     "branding",
+     "uxui",
+     "development",
+     "ecommerce"
+    ],
+    "home": "Tare",
+    "lead": "An online store for clay, iron and glass tableware,",
+    "name": "Tare",
+    "rest": "where the weight of each piece sits next to its price and helps you choose.",
+    "tags": [
+     "E-commerce",
+     "UX/UI",
+     "Development"
+    ],
+    "year": "2026",
+    "image": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798041088/vektra/projects/idapkujcyzcahdj9wjrp.png",
+    "category": "E-commerce / Tableware",
+    "services": "Branding, UX/UI, Development"
+   },
+   "case": {
+    "hero": {
+     "media": {
+      "alt": "Tare tableware online store on a laptop",
+      "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798041133/vektra/projects/xggdwq0txrqlsk7wucsk.png",
+      "type": "image",
+      "ratio": "16/9"
+     }
+    },
+    "meta": {
+     "year": "2026",
+     "market": "Europe",
+     "industry": "E-commerce / Tableware",
+     "platform": "Web",
+     "services": [
+      "Branding",
+      "UX/UI",
+      "Development"
+     ],
+     "technology": "Next.js"
+    },
+    "hidden": [],
+    "result": {
+     "items": [
+      {
+       "text": "Pieces can be filtered, sorted and compared by it.",
+       "title": "Weight as a criterion"
+      },
+      {
+       "text": "Shoppers choose the number of guests and see the contents, price and total weight.",
+       "title": "A set in a few steps"
+      },
+      {
+       "text": "Parcel weight and delivery cost are known in the basket.",
+       "title": "Transparent delivery"
+      },
+      {
+       "text": "From home page to checkout, the interface keeps one logic and one look.",
+       "title": "A consistent purchase path"
+      }
+     ],
+     "headline": [
+      {
+       "t": "Not just"
+      },
+      {
+       "t": "a tableware catalogue.",
+       "dim": true,
+       "indent": 1
+      },
+      {
+       "t": "A choice with weight.",
+       "indent": 2
+      }
+     ]
+    },
+    "system": {
+     "text": "A narrow grotesque, black, rust and plaster tones hold the catalogue, cards and basket together. Weight looks the same everywhere.",
+     "cells": [
+      {
+       "key": "Typography",
+       "size": "lg",
+       "text": "One narrow typeface for headings, weight and interface.",
+       "title": "Sofia Sans Condensed",
+       "specimen": "Aa"
+      },
+      {
+       "key": "Colors",
+       "swatches": [
+        "#151515",
+        "#8a3f1d",
+        "#a9adb1",
+        "#dfe0e1"
+       ]
+      },
+      {
+       "key": "Components",
+       "text": "Name, price and weight always sit together.",
+       "title": "Product page"
+      },
+      {
+       "key": "States",
+       "size": "wide",
+       "text": "The chosen option is underlined, and the photo and weight update with it.",
+       "title": "Choosing glaze and diameter"
+      },
+      {
+       "key": "Responsive",
+       "size": "wide",
+       "text": "On a phone, weight stays the largest element of the product page.",
+       "title": "Phone and desktop"
+      },
+      {
+       "key": "Forms",
+       "size": "wide",
+       "text": "Fine-line fields are the same in every form.",
+       "title": "Sign-in and checkout"
+      }
+     ],
+     "label": "Brand system",
+     "headline": [
+      {
+       "t": "One system."
+      },
+      {
+       "t": "One number.",
+       "dim": true,
+       "indent": 2
+      }
+     ]
+    },
+    "approach": {
+     "steps": [
+      {
+       "text": "We study how people choose tableware in person and what gets lost on screen.",
+       "title": "Research"
+      },
+      {
+       "text": "We start from tare, the weight of an empty vessel, and make it the main number.",
+       "title": "Concept"
+      },
+      {
+       "text": "We put together a narrow typeface, the colours of clay and iron, and the line “Made to be filled”.",
+       "title": "Branding"
+      },
+      {
+       "text": "We carry weight through the whole path: catalogue, product, set, basket, delivery.",
+       "title": "Structure & UX"
+      },
+      {
+       "text": "We design cards, filters, forms and the basket as one set of components.",
+       "title": "UI System"
+      },
+      {
+       "text": "We build the store on Next.js, from catalogue to sign-in and checkout, with a mobile version.",
+       "title": "Development"
+      }
+     ],
+     "headline": [
+      {
+       "t": "From an empty"
+      },
+      {
+       "t": "bowl",
+       "dim": true
+      },
+      {
+       "t": "to a store."
+      }
+     ],
+     "illustration": "lattice"
+    },
+    "overview": {
+     "body": [
+      "Tare is a concept for a store selling clay, iron and glass tableware. Tare means the weight of an empty vessel, and that number sits next to the price of each of the 13 pieces.",
+      [
+       {
+        "t": "In a shop you can pick up a bowl and know at once if it’s the one. Online that feeling is gone, and sizes in centimetres say little.",
+        "dim": true
+       }
+      ],
+      [
+       {
+        "t": "The goal was to make weight part of the choice: in the catalogue, on the product page, in the table set and in the basket, where it determines delivery.",
+        "dim": true
+       }
+      ]
+     ],
+     "tags": [
+      "E-commerce",
+      "UX/UI",
+      "Development"
+     ],
+     "headline": [
+      {
+       "t": "A store where"
+      },
+      {
+       "t": "weight sits",
+       "dim": true,
+       "indent": 2
+      },
+      {
+       "t": "next to the price.",
+       "indent": 2
+      }
+     ]
+    },
+    "solution": {
+     "note": "[ Solution ]",
+     "modules": [
+      {
+       "text": "The home page introduces the idea of tare, shows the weight of every piece and leads to the categories.",
+       "media": [
+        {
+         "alt": "Full Tare home page",
+         "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798041141/vektra/projects/boftqpjmr8mn8c5fqpvx.png",
+         "type": "image",
+         "ratio": "16/9"
+        }
+       ],
+       "title": "Home",
+       "layout": "wide"
+      },
+      {
+       "text": "The catalogue filters by weight from 110 g to 4.2 kg, and the lightest pieces can be put first.",
+       "media": [
+        {
+         "alt": "Tare catalogue with a weight filter",
+         "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798041151/vektra/projects/ijgfzrzkgrezq9eyzsp6.png",
+         "type": "image",
+         "ratio": "16/9"
+        }
+       ],
+       "title": "Weight filter",
+       "layout": "closeup"
+      },
+      {
+       "text": "Diameter, glaze and quantity sit together, and the total weight changes with the choice.",
+       "media": [
+        {
+         "alt": "Low bowl product page on a monitor",
+         "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798041159/vektra/projects/hwpechqcasx63tepy1f0.png",
+         "type": "image",
+         "ratio": "16/9"
+        }
+       ],
+       "title": "Product page",
+       "layout": "split",
+       "reverse": true
+      },
+      {
+       "text": "Browsing, choosing a glaze, basket, sign-up and checkout in one flow.",
+       "media": [
+        {
+         "alt": "The shopper’s path in Tare: home, choosing a bowl, basket, sign-up and checkout",
+         "src": "https://res.cloudinary.com/l0nmaxqs/video/upload/v1798041094/vektra/projects/hsqnjoayokg8vvefdjsn.mp4",
+         "type": "video",
+         "ratio": "16/9"
+        }
+       ],
+       "title": "Shopping flow",
+       "layout": "wide"
+      },
+      {
+       "text": "A bowl weighs as much as three cups, and a set for four is 10.48 kg. Comparisons and totals make the numbers clear.",
+       "media": [
+        {
+         "alt": "The weight of a Tare bowl compared with cups, and a drawing of the bowl",
+         "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798041169/vektra/projects/tgg0pg0s4fyfceyqr082.png",
+         "type": "image",
+         "ratio": "16/9"
+        },
+        {
+         "alt": "A Tare tableware set for four with total weight and price",
+         "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798041178/vektra/projects/xl1rfknov2wvvv381cpx.png",
+         "type": "image",
+         "ratio": "16/9"
+        }
+       ],
+       "title": "Weight in context",
+       "layout": "gallery"
+      },
+      {
+       "text": "The basket adds up the parcel weight and shows the delivery cost before checkout.",
+       "media": [
+        {
+         "alt": "Tare basket with parcel weight and delivery cost",
+         "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798041187/vektra/projects/xmcxiontda7wbpkl5iaq.png",
+         "type": "image",
+         "ratio": "16/9"
+        },
+        {
+         "type": "placeholder",
+         "label": "Screen B",
+         "ratio": "66/48"
+        }
+       ],
+       "title": "Cart & delivery",
+       "layout": "wide"
+      }
+     ],
+     "headline": [
+      {
+       "t": "From the first bowl"
+      },
+      {
+       "t": "to the parcel.",
+       "dim": true,
+       "indent": 2
+      }
+     ]
+    },
+    "challenge": {
+     "items": [
+      {
+       "text": "Shoppers can’t pick up the bowl, so the page has to convey its weight and size.",
+       "title": "An object you can’t touch"
+      },
+      {
+       "text": "640 grams means nothing by itself. It has to be compared with familiar things.",
+       "title": "A number without context"
+      },
+      {
+       "text": "People often buy tableware for a whole table, so it’s easier to count quantity, price and weight together.",
+       "title": "A set, not a single piece"
+      },
+      {
+       "text": "Delivery cost depends on the parcel’s weight. It has to be shown before checkout.",
+       "title": "Delivering heavy things"
+      }
+     ],
+     "headline": [
+      {
+       "t": "Hands know."
+      },
+      {
+       "t": "A screen doesn’t.",
+       "dim": true,
+       "indent": 2
+      }
+     ]
+    },
+    "statement": [
+     {
+      "t": "Tableware"
+     },
+     {
+      "t": "chosen",
+      "dim": true,
+      "indent": 1
+     },
+     {
+      "t": "by weight."
+     }
+    ],
+    "experience": {
+     "text": "The number appears in the workshop, when the bowl is weighed, and reaches the shopper’s screen unchanged.",
+     "items": [
+      {
+       "label": "How a bowl gets its number",
+       "media": {
+        "alt": "Four steps in making a bowl: forming, turning, firing and weighing",
+        "src": "https://res.cloudinary.com/l0nmaxqs/video/upload/v1798041197/vektra/projects/o4og2acbovblkbhccad0.mp4",
+        "type": "video",
+        "ratio": "16/9"
+       }
+      },
+      {
+       "label": "Brand illustration",
+       "media": {
+        "alt": "Tare illustration: a woman raises a bowl to her face",
+        "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798041500/vektra/projects/ugozqgude53opozxdnwo.png",
+        "type": "image",
+        "ratio": "9/16"
+       }
+      },
+      {
+       "label": "Mobile version",
+       "media": {
+        "alt": "Tare mobile version on two phones",
+        "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798041215/vektra/projects/lvflr2qxkf6clolj88mz.png",
+        "type": "image",
+        "ratio": "16/9"
+       }
+      },
+      {
+       "label": "Tagline, typeface and colours",
+       "media": {
+        "alt": "The line “Made to be filled”, Tare typeface and palette",
+        "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798041225/vektra/projects/bukezvsp4cj941ytmnr1.png",
+        "type": "image",
+        "ratio": "16/9"
+       }
+      }
+     ],
+     "label": "Brand in use",
+     "headline": [
+      {
+       "t": "Weight"
+      },
+      {
+       "t": "you can see",
+       "dim": true,
+       "indent": 1
+      },
+      {
+       "t": "at every step.",
+       "indent": 1
+      }
+     ]
+    },
+    "description": "Tare case study: a concept store for clay, iron and glass tableware. Identity, UX/UI and a catalogue with a weight filter, product page, basket and checkout."
+   }
+  }
+ },
+ {
+  "slug": "lentra",
+  "published": true,
+  "doc": {
+   "card": {
+    "alt": "Lentra CRM for enquiries on a laptop",
+    "cats": [
+     "branding",
+     "uxui",
+     "development"
+    ],
+    "home": "Lentra",
+    "lead": "A CRM for small businesses",
+    "name": "Lentra",
+    "rest": "where website enquiries land in one workspace and a manager takes them from form to calendar booking.",
+    "tags": [
+     "SaaS",
+     "UX/UI",
+     "Development"
+    ],
+    "year": "2026",
+    "image": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798044491/vektra/projects/oq3kfbwtiudrjgprd9eu.png",
+    "category": "SaaS / CRM",
+    "services": "Branding, UX/UI, Development"
+   },
+   "case": {
+    "hero": {
+     "media": {
+      "alt": "Lentra CRM for enquiries on a laptop",
+      "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798044491/vektra/projects/oq3kfbwtiudrjgprd9eu.png",
+      "type": "image",
+      "ratio": "16/9"
+     }
+    },
+    "meta": {
+     "year": "2026",
+     "market": "Ukraine",
+     "industry": "SaaS / CRM",
+     "platform": "Web",
+     "services": [
+      "Branding",
+      "UX/UI",
+      "Development"
+     ],
+     "technology": "Next.js"
+    },
+    "hidden": [],
+    "result": {
+     "items": [
+      {
+       "text": "Enquiries from every connected site come together in one workspace.",
+       "title": "One place for enquiries"
+      },
+      {
+       "text": "Teams set up statuses and their colours to suit their own process.",
+       "title": "A clear status"
+      },
+      {
+       "text": "Notes and status changes are saved on the card with date and time.",
+       "title": "A history without gaps"
+      },
+      {
+       "text": "Add a site, copy the ready-made request and start receiving enquiries.",
+       "title": "Connected in three steps"
+      }
+     ],
+     "headline": [
+      {
+       "t": "Not just"
+      },
+      {
+       "t": "a list of enquiries.",
+       "dim": true,
+       "indent": 1
+      },
+      {
+       "t": "Their whole journey.",
+       "indent": 2
+      }
+     ]
+    },
+    "system": {
+     "text": "Indigo, navy and lavender link the website and the workspace. Headings are expressive, working screens are calm.",
+     "cells": [
+      {
+       "key": "Typography",
+       "size": "lg",
+       "text": "A wide typeface for headings and a neutral one for the interface.",
+       "title": "Unbounded + Onest",
+       "specimen": "Aa"
+      },
+      {
+       "key": "Colors",
+       "swatches": [
+        "#5b55f7",
+        "#0f1730",
+        "#e4e2fc",
+        "#171717"
+       ]
+      },
+      {
+       "key": "Components",
+       "text": "Status, name, phone and time in one row.",
+       "title": "Enquiry row"
+      },
+      {
+       "key": "States",
+       "size": "wide",
+       "text": "A status has the same colour in the table, card and calendar.",
+       "title": "Enquiry statuses"
+      },
+      {
+       "key": "Responsive",
+       "size": "wide",
+       "text": "On a phone the blocks form one column with the same logic.",
+       "title": "Phone and desktop"
+      },
+      {
+       "key": "Forms",
+       "size": "wide",
+       "text": "The set of fields is configured separately for each site.",
+       "title": "Enquiry fields"
+      }
+     ],
+     "label": "Brand system",
+     "headline": [
+      {
+       "t": "One system."
+      },
+      {
+       "t": "Site and CRM.",
+       "dim": true,
+       "indent": 2
+      }
+     ]
+    },
+    "approach": {
+     "steps": [
+      {
+       "text": "We study how small businesses take enquiries and where they get lost.",
+       "title": "Research"
+      },
+      {
+       "text": "We map the enquiry’s path: form, table, card, status, calendar.",
+       "title": "Structure"
+      },
+      {
+       "text": "We start from one idea: every enquiry should be in one place.",
+       "title": "Concept"
+      },
+      {
+       "text": "We put together the identity and interface: indigo, Unbounded, Onest and coloured statuses.",
+       "title": "Design"
+      },
+      {
+       "text": "We build the workspace, enquiry intake through an API and Telegram notifications.",
+       "title": "Development"
+      },
+      {
+       "text": "We prepare the website in Ukrainian and English, and a three-step connection.",
+       "title": "Launch"
+      }
+     ],
+     "headline": [
+      {
+       "t": "From a form"
+      },
+      {
+       "t": "on a website",
+       "dim": true
+      },
+      {
+       "t": "to a workspace."
+      }
+     ],
+     "illustration": "lattice"
+    },
+    "overview": {
+     "body": [
+      "Lentra is a CRM for website enquiries. A customer fills in a form, and the manager sees the enquiry in a table at once and gets a Telegram notification.",
+      [
+       {
+        "t": "It’s designed for businesses that receive enquiries online: studios, shops, agencies and owners of several websites.",
+        "dim": true
+       }
+      ],
+      [
+       {
+        "t": "The goal was to bring the enquiry’s whole journey into one workspace: status, notes, customer details, activity history and calendar booking.",
+        "dim": true
+       }
+      ]
+     ],
+     "tags": [
+      "SaaS",
+      "UX/UI",
+      "Development"
+     ],
+     "headline": [
+      {
+       "t": "A CRM where"
+      },
+      {
+       "t": "website enquiries",
+       "dim": true,
+       "indent": 2
+      },
+      {
+       "t": "don’t get lost.",
+       "indent": 2
+      }
+     ]
+    },
+    "solution": {
+     "note": "[ Solution ]",
+     "modules": [
+      {
+       "text": "The home page explains the product with a live demo and leads to features, the API and a consultation.",
+       "media": [
+        {
+         "alt": "Lentra home page: the main sections",
+         "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798044517/vektra/projects/uoqilyldyy5ehu5qaztr.jpg",
+         "type": "image",
+         "ratio": "16/9"
+        }
+       ],
+       "title": "Home",
+       "layout": "wide"
+      },
+      {
+       "text": "A customer submits the form, and the enquiry becomes the first row of the table with the status “New”.",
+       "media": [
+        {
+         "alt": "A website form and a new enquiry in the Lentra table",
+         "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798044526/vektra/projects/ob2mwu0lem5uunprcgyc.jpg",
+         "type": "image",
+         "ratio": "16/9"
+        }
+       ],
+       "title": "Leads table",
+       "layout": "closeup"
+      },
+      {
+       "text": "The status changes on the card in one click, and every action stays in the history.",
+       "media": [
+        {
+         "alt": "A Lentra enquiry card with a status selector",
+         "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798044536/vektra/projects/k4uzvs0itsw16kdvpbcc.jpg",
+         "type": "image",
+         "ratio": "16/9"
+        }
+       ],
+       "title": "Lead & status",
+       "layout": "split",
+       "reverse": true
+      },
+      {
+       "text": "Form, enquiry, status, note and calendar booking in one flow.",
+       "media": [
+        {
+         "src": "https://res.cloudinary.com/l0nmaxqs/video/upload/v1798044545/vektra/projects/nrkmgt9vkhohuhntagpl.mp4",
+         "type": "video",
+         "ratio": "16/9"
+        }
+       ],
+       "title": "Lead flow",
+       "layout": "wide"
+      },
+      {
+       "text": "The date from the form puts the enquiry in the calendar, alongside customer cards, custom statuses and search.",
+       "media": [
+        {
+         "alt": "Booking calendar in Lentra",
+         "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798044555/vektra/projects/maorxizwuz4fheu8tzfw.jpg",
+         "type": "image",
+         "ratio": "16/9"
+        },
+        {
+         "alt": "Lentra features: customers, statuses, Telegram, search and multiple sites",
+         "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798044565/vektra/projects/miavlkhdqwhcmshvgup7.jpg",
+         "type": "image",
+         "ratio": "16/9"
+        }
+       ],
+       "title": "Calendar & tools",
+       "layout": "gallery"
+      },
+      {
+       "text": "A site connects with a single request, and every new enquiry reaches the manager in Telegram.",
+       "media": [
+        {
+         "alt": "New enquiry notification from Lentra in Telegram",
+         "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798044590/vektra/projects/xrlbleoxqte1cksojvet.jpg",
+         "type": "image",
+         "ratio": "16/9"
+        },
+        {
+         "alt": "Connecting a site to Lentra through the API",
+         "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798044599/vektra/projects/vphchugoi1rkhddxwgqa.jpg",
+         "type": "image",
+         "ratio": "16/9"
+        }
+       ],
+       "title": "Telegram & API",
+       "layout": "gallery"
+      }
+     ],
+     "headline": [
+      {
+       "t": "From enquiry"
+      },
+      {
+       "t": "to booking.",
+       "dim": true,
+       "indent": 2
+      }
+     ]
+    },
+    "challenge": {
+     "items": [
+      {
+       "text": "Enquiries from several sites have to come into one table without losing their source.",
+       "title": "Enquiries in different places"
+      },
+      {
+       "text": "A manager should see at a glance which enquiry is new and which is in progress.",
+       "title": "An unclear status"
+      },
+      {
+       "text": "Agreements and status changes have to stay on the card, even when someone else takes over the enquiry.",
+       "title": "Lost context"
+      },
+      {
+       "text": "The site already works, so the CRM has to connect to the existing form without a rebuild.",
+       "title": "A simple connection"
+      }
+     ],
+     "headline": [
+      {
+       "t": "There’s a form."
+      },
+      {
+       "t": "But no order.",
+       "dim": true,
+       "indent": 2
+      }
+     ]
+    },
+    "statement": [
+     {
+      "t": "All enquiries"
+     },
+     {
+      "t": "in one",
+      "dim": true,
+      "indent": 1
+     },
+     {
+      "t": "place."
+     }
+    ],
+    "experience": {
+     "text": "An enquiry starts on the client’s site, passes through the API and appears in the manager’s workspace.",
+     "items": [
+      {
+       "label": "One API request",
+       "media": {
+        "src": "https://res.cloudinary.com/l0nmaxqs/video/upload/v1798044608/vektra/projects/ofpopkpvzqbkrdx3jirn.mp4",
+        "type": "video",
+        "ratio": "16/9"
+       }
+      },
+      {
+       "label": "Form on the site",
+       "media": {
+        "alt": "A booking form on a client’s website connected to Lentra",
+        "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798044618/vektra/projects/dgyl7tgiggzfy6tgsspv.jpg",
+        "type": "image",
+        "ratio": "9/16"
+       }
+      },
+      {
+       "label": "Mobile version",
+       "media": {
+        "alt": "Lentra mobile version on three phones",
+        "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798044627/vektra/projects/vdypyzkzav8kj1ijvaqi.jpg",
+        "type": "image",
+        "ratio": "16/9"
+       }
+      },
+      {
+       "label": "Logo, typefaces and colours",
+       "media": {
+        "alt": "Lentra brand system: logo, typefaces, colours and statuses",
+        "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798044636/vektra/projects/yixoletijp48rtkiglav.jpg",
+        "type": "image",
+        "ratio": "16/9"
+       }
+      }
+     ],
+     "label": "Brand in use",
+     "headline": [
+      {
+       "t": "An enquiry"
+      },
+      {
+       "t": "you can see",
+       "dim": true,
+       "indent": 1
+      },
+      {
+       "t": "at every step.",
+       "indent": 1
+      }
+     ]
+    },
+    "description": "Lentra case study: a CRM for website enquiries. Identity, UX/UI and development of an enquiry table, statuses, notes, calendar, Telegram alerts and API connection."
+   }
+  }
+ },
+ {
+  "slug": "ferne",
+  "published": true,
+  "doc": {
+   "card": {
+    "alt": "Ferne botanical skincare online store on a laptop",
+    "cats": [
+     "branding",
+     "uxui",
+     "ecommerce"
+    ],
+    "home": "Ferne",
+    "lead": "An online store for botanical skincare with a complete identity,",
+    "name": "Ferne",
+    "rest": "a considered path from choosing a product to checkout and a visual language for Instagram.",
+    "tags": [
+     "E-commerce",
+     "Branding",
+     "UX/UI"
+    ],
+    "year": "2026",
+    "image": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798033587/vektra/projects/xnyuydncqizjuhddvfbo.png",
+    "category": "E-commerce / Cosmetics",
+    "services": "Branding, UX/UI, Social Media"
+   },
+   "case": {
+    "hero": {
+     "media": {
+      "alt": "Ferne botanical skincare online store on a laptop",
+      "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798033595/vektra/projects/hpmvzfsv9ej2zhkvozxu.png",
+      "type": "image",
+      "ratio": "16/9"
+     }
+    },
+    "meta": {
+     "year": "2026",
+     "market": "Europe",
+     "industry": "E-commerce / Cosmetics",
+     "platform": "Web, Instagram",
+     "services": [
+      "Branding",
+      "UX/UI",
+      "Social Media"
+     ]
+    },
+    "hidden": [],
+    "result": {
+     "items": [
+      {
+       "text": "Shoppers start from what they need, not from a product name.",
+       "title": "Choosing by skin need"
+      },
+      {
+       "text": "Price by volume, refill savings and delivery are visible before payment.",
+       "title": "Transparent cost"
+      },
+      {
+       "text": "From catalogue to checkout, the interface keeps one logic and one look.",
+       "title": "A consistent purchase path"
+      },
+      {
+       "text": "New posts, stories and highlights can be made by the same rules.",
+       "title": "A ready language for social media"
+      }
+     ],
+     "headline": [
+      {
+       "t": "Not just"
+      },
+      {
+       "t": "a pretty shop window.",
+       "dim": true,
+       "indent": 1
+      },
+      {
+       "t": "A complete brand.",
+       "indent": 2
+      }
+     ]
+    },
+    "system": {
+     "text": "A serif with italics, fern green and cool glacier tones hold the store, pop-ups and social media together.",
+     "cells": [
+      {
+       "key": "Typography",
+       "size": "lg",
+       "text": "A serif with italics for headings, a grotesque for the interface.",
+       "title": "Serif + grotesque",
+       "specimen": "Aa"
+      },
+      {
+       "key": "Colors",
+       "swatches": [
+        "#17291f",
+        "#cfe1ea",
+        "#e3ece0",
+        "#eef2f0"
+       ]
+      },
+      {
+       "key": "Components",
+       "text": "Badge, price and rating work the same way in grid and list.",
+       "title": "Product page"
+      },
+      {
+       "key": "States",
+       "size": "wide",
+       "text": "Selected filters, the open menu and the view switch have their own states.",
+       "title": "Filters and sorting"
+      },
+      {
+       "key": "Icons",
+       "size": "wide",
+       "text": "A fine line in the interface and on highlight covers.",
+       "title": "Line icons"
+      },
+      {
+       "key": "Forms",
+       "size": "wide",
+       "text": "An active field and a validated one are easy to tell apart.",
+       "title": "Checkout fields"
+      }
+     ],
+     "label": "Brand system",
+     "headline": [
+      {
+       "t": "One system."
+      },
+      {
+       "t": "From the site",
+       "dim": true,
+       "indent": 2
+      },
+      {
+       "t": "to the feed.",
+       "dim": true,
+       "indent": 2
+      }
+     ]
+    },
+    "approach": {
+     "steps": [
+      {
+       "text": "We study the skincare category and what shoppers look at when they choose a product online.",
+       "title": "Research"
+      },
+      {
+       "text": "We start from slow care and faraway places: forest, glacier, coast.",
+       "title": "Concept"
+      },
+      {
+       "text": "We bring the logo, palette, typography and the image of a fern into one visual language.",
+       "title": "Branding"
+      },
+      {
+       "text": "We build the path from skin need to product page, basket and checkout.",
+       "title": "Structure & UX"
+      },
+      {
+       "text": "We design cards, filters, forms and windows as one set of components.",
+       "title": "UI System"
+      },
+      {
+       "text": "We carry the identity over to Instagram: profile, posts, stories and highlight covers.",
+       "title": "Social Media"
+      }
+     ],
+     "headline": [
+      {
+       "t": "From nature"
+      },
+      {
+       "t": "to a complete",
+       "dim": true
+      },
+      {
+       "t": "system."
+      }
+     ],
+     "illustration": "lattice"
+    },
+    "overview": {
+     "body": [
+      "Ferne is a botanical skincare brand built around 24 products with fern extract, alpine water and cold-pressed oils, in three collections: Forest, Glacier and Coast.",
+      [
+       {
+        "t": "Cosmetics are hard to choose online: you can’t try them, and the ingredients say little to most people. So the catalogue had to start from skin need, not product name.",
+        "dim": true
+       }
+      ],
+      [
+       {
+        "t": "The goal was to join the store, identity and Instagram in one visual language, so the brand stays recognisable from the first post to checkout.",
+        "dim": true
+       }
+      ]
+     ],
+     "tags": [
+      "E-commerce",
+      "Branding",
+      "UX/UI"
+     ],
+     "headline": [
+      {
+       "t": "A store where"
+      },
+      {
+       "t": "skincare is chosen",
+       "dim": true,
+       "indent": 2
+      },
+      {
+       "t": "without rushing.",
+       "indent": 2
+      }
+     ]
+    },
+    "solution": {
+     "note": "[ Solution ]",
+     "modules": [
+      {
+       "text": "The home page introduces the brand, ingredients and bestsellers, then leads to three collections and the journal.",
+       "media": [
+        {
+         "alt": "Full Ferne home page",
+         "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798033152/vektra/projects/aitqyqfh6spzbqjcke6b.png",
+         "type": "image",
+         "ratio": "16/9"
+        }
+       ],
+       "title": "Home",
+       "layout": "wide"
+      },
+      {
+       "text": "Filters by skin need, product type and price narrow the choice, and products can be viewed as a grid or a list.",
+       "media": [
+        {
+         "alt": "Ferne catalogue with filters, list view and sorting",
+         "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798033161/vektra/projects/itkjg8hdjkabp1dj9qdc.png",
+         "type": "image",
+         "ratio": "16/9"
+        }
+       ],
+       "title": "Smart catalog",
+       "layout": "closeup"
+      },
+      {
+       "text": "Price, volume, skin type and refill subscription sit together, so shoppers compare options on one page.",
+       "media": [
+        {
+         "alt": "Frond Hydra Serum product page on a monitor",
+         "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798033171/vektra/projects/kqyxn7kawcbomm8kjmjp.png",
+         "type": "image",
+         "ratio": "16/9"
+        }
+       ],
+       "title": "Product page",
+       "layout": "split",
+       "reverse": true
+      },
+      {
+       "text": "The mini basket, basket and checkout keep the order, delivery and total in view at every step.",
+       "media": [
+        {
+         "alt": "Ferne mini basket, basket and checkout",
+         "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798033180/vektra/projects/fiepgs4di6fp1ftdcxhc.png",
+         "type": "image",
+         "ratio": "16/9"
+        },
+        {
+         "alt": "Ferne checkout: address, delivery method, payment and total",
+         "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798033264/vektra/projects/mwuddb1dhlbydlyvvbsc.png",
+         "type": "image",
+         "ratio": "16/9"
+        }
+       ],
+       "title": "Checkout flow",
+       "layout": "gallery"
+      },
+      {
+       "text": "10% off the first order in three steps: email, confirmation, promo code.",
+       "media": [
+        {
+         "alt": "Three steps of the Ferne email offer: offer, confirmation, discount code",
+         "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798033189/vektra/projects/ske4a1zrlp3eggzmggkd.png",
+         "type": "image",
+         "ratio": "16/9"
+        },
+        {
+         "type": "placeholder",
+         "label": "Mobile",
+         "ratio": "9/19"
+        }
+       ],
+       "title": "Email offer",
+       "layout": "wide"
+      }
+     ],
+     "headline": [
+      {
+       "t": "From first impression"
+      },
+      {
+       "t": "to checkout.",
+       "dim": true,
+       "indent": 2
+      }
+     ]
+    },
+    "challenge": {
+     "items": [
+      {
+       "text": "Shoppers can’t test a product, so its benefits, ingredients and purpose have to be clear from the page.",
+       "title": "Choosing without trying"
+      },
+      {
+       "text": "People know their skin is dry or sensitive, but not which product they need.",
+       "title": "A need, not a name"
+      },
+      {
+       "text": "Volume, refill and subscription have different prices. The difference has to be clear before the basket.",
+       "title": "One-off purchase and subscription"
+      },
+      {
+       "text": "The website, pop-ups and Instagram should look like parts of one whole.",
+       "title": "One brand across channels"
+      }
+     ],
+     "headline": [
+      {
+       "t": "A hard choice."
+      },
+      {
+       "t": "A calm experience.",
+       "dim": true,
+       "indent": 2
+      }
+     ]
+    },
+    "statement": [
+     {
+      "t": "Botanical skincare"
+     },
+     {
+      "t": "in a calm",
+      "dim": true,
+      "indent": 1
+     },
+     {
+      "t": "digital space."
+     }
+    ],
+    "experience": {
+     "text": "Instagram continues the site’s language: the same colours, typography and fern image in the profile, posts and stories.",
+     "items": [
+      {
+       "label": "Feed, 9 posts",
+       "media": {
+        "alt": "Nine posts for the Ferne feed",
+        "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798033199/vektra/projects/anl8drjma1nu287sotes.png",
+        "type": "image",
+        "ratio": "16/9"
+       }
+      },
+      {
+       "label": "Instagram profile",
+       "media": {
+        "alt": "Ferne Instagram profile on a phone held in a hand",
+        "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798033208/vektra/projects/e5khvjexjheh7wnthpbs.png",
+        "type": "image",
+        "ratio": "9/16"
+       }
+      },
+      {
+       "label": "Stories",
+       "media": {
+        "alt": "Ferne stories on two phones",
+        "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798033218/vektra/projects/g8zqpygxoblck2edwiya.png",
+        "type": "image",
+        "ratio": "16/9"
+       }
+      },
+      {
+       "label": "Highlights and typographic posts",
+       "media": {
+        "alt": "Ferne highlight covers and typographic posts",
+        "src": "https://res.cloudinary.com/l0nmaxqs/image/upload/v1798033227/vektra/projects/o7ugrygwydv5bxj0ngqc.png",
+        "type": "image",
+        "ratio": "16/9"
+       }
+      }
+     ],
+     "label": "Brand in use",
+     "headline": [
+      {
+       "t": "A brand"
+      },
+      {
+       "t": "people recognise",
+       "dim": true,
+       "indent": 1
+      },
+      {
+       "t": "in the feed.",
+       "indent": 1
+      }
+     ]
+    },
+    "description": "Ferne case study: a botanical skincare online store. Identity, UX/UI for the catalogue, product page and checkout, and a visual language for Instagram."
+   }
+  }
+ }
+]

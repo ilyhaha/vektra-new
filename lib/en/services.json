@@ -1,0 +1,1339 @@
+{
+ "branding": {
+  "sectionOrder": [
+   "why",
+   "when",
+   "included",
+   "process",
+   "work",
+   "pricing",
+   "faq",
+   "cta"
+  ],
+  "whyLeft": "Why",
+  "whyRight": "The point",
+  "whenLabel": "When you need branding",
+  "processLeft": "How we work",
+  "processRight": "Process",
+  "pricingLeft": "Price",
+  "pricingRight": "Ways to work together",
+  "hero": "We help businesses define who they are for their audience,",
+  "heroRest": "how they should sound and look, and turn that into a complete brand system.",
+  "heroAction": "Get a quote",
+  "form": "flower",
+  "whyTitle": [
+   "Not just",
+   "recognisable.",
+   "Clear about who you are."
+  ],
+  "why": [
+   {
+    "a": "Clear",
+    "b": "positioning",
+    "text": "We define your place in the market, your value and the reason a customer should choose you."
+   },
+   {
+    "a": "Recognisable",
+    "b": "image",
+    "text": "We create a visual system that sets the brand apart and stays in people’s memory."
+   },
+   {
+    "a": "Consistent",
+    "b": "communication",
+    "text": "We define the character, tone and rules, so the brand speaks to its audience in one voice."
+   }
+  ],
+  "whenTitle": [
+   "When there’s a brand",
+   "but no direction",
+   "yet."
+  ],
+  "when": [
+   {
+    "d": "You need positioning, a character and a visual foundation built from scratch.",
+    "t": "A new business"
+   },
+   {
+    "d": "The old identity no longer matches the company’s scale, product or audience.",
+    "t": "The brand has grown"
+   },
+   {
+    "d": "The website, social media, presentations and ads look like separate brands.",
+    "t": "No single style"
+   },
+   {
+    "d": "Customers see the product but don’t always understand how the business differs from its competitors.",
+    "t": "Your value is hard to explain"
+   }
+  ],
+  "whenText": "Branding isn’t only for new businesses. It often starts when a company has grown, changed or stopped recognising itself in its own communication.",
+  "includedLabel": "What’s included",
+  "includedLead": "Strategy sets the direction,\nidentity makes it visible.",
+  "included": [
+   {
+    "d": "We study the business, product, audience and competitors, so decisions rest on context, not assumptions.",
+    "t": "Research and analysis"
+   },
+   {
+    "d": "We define the brand’s value, its place in the market and the ideas behind all its communication.",
+    "t": "Positioning"
+   },
+   {
+    "d": "If you need it, we create a name and define how the brand speaks, so it sounds recognisable and consistent.",
+    "t": "Naming & Tone of voice"
+   },
+   {
+    "d": "We design the logo, colours, typography, graphic elements and the rules that hold the visual language together.",
+    "t": "Visual identity"
+   },
+   {
+    "d": "We set out the mission, values, brand character and principles for how it develops.",
+    "t": "Brand platform"
+   },
+   {
+    "d": "We bring everything together in a clear document, so your team can use the brand correctly from then on.",
+    "t": "Brand guidelines"
+   }
+  ],
+  "processTitle": [
+   "From research",
+   "to a brand",
+   "you can launch."
+  ],
+  "process": [
+   {
+    "n": "01",
+    "text": "We go through the business, product, audience and the problem you came with.",
+    "title": "Introduction",
+    "letter": "A"
+   },
+   {
+    "n": "02",
+    "text": "We define the positioning and ideas the brand will stand on.",
+    "title": "Strategy",
+    "letter": "B"
+   },
+   {
+    "n": "03",
+    "text": "We propose a visual direction and explain the thinking behind it.",
+    "title": "Concept",
+    "letter": "C"
+   },
+   {
+    "n": "04",
+    "text": "We develop the concept into a finished brand system and hand it over to your team.",
+    "title": "System",
+    "letter": "D"
+   }
+  ],
+  "workTitle": [
+   "Strategy",
+   "you can see"
+  ],
+  "workSlugs": [
+   "clave-shop",
+   "softh-cto"
+  ],
+  "pricing": [
+   {
+    "foot": "Scope and timing depend on the project.",
+    "text": "A good fit if you need one specific stage: positioning, naming, a logo or a refreshed visual system.",
+    "badge": "Single service",
+    "title": [
+     "Strategy /",
+     "identity"
+    ],
+    "features": [
+     "Clarifying the business goal",
+     "Audience and competitor research",
+     "Defining the concept",
+     "Developing the chosen strategy or identity",
+     "Presenting the solution",
+     "Preparing the files"
+    ]
+   },
+   {
+    "foot": "Scope and timing depend on what’s included.",
+    "text": "The full cycle for a new brand or a complete rebrand, from research to a system that’s ready to use.",
+    "badge": "Strategy + Identity + Guidelines",
+    "title": [
+     "Brand,",
+     "end to end"
+    ],
+    "featured": true,
+    "features": [
+     "Analysis and audit",
+     "Positioning and brand platform",
+     "Logo and visual identity",
+     "Tone of voice",
+     "Brand guidelines",
+     "Key brand materials"
+    ]
+   }
+  ],
+  "pricingCta": "Send a request",
+  "faqTitle": [
+   "Before you start",
+   "with branding"
+  ],
+  "faqText": "The questions that come up most often before a branding project. If yours isn’t here, just ask.",
+  "faq": [
+   {
+    "a": "Yes. We’ll still clarify the context, audience and positioning before designing, so the logo fits the business as well as looking good.",
+    "q": "Can we order just a logo?"
+   },
+   {
+    "a": "A logo is only one element. Branding defines what a company says, how it looks and how it behaves at every point of contact.",
+    "q": "What’s the difference between branding and a logo?"
+   },
+   {
+    "a": "Yes. First we look at what already works and is worth keeping, then update only what really needs it.",
+    "q": "Can you refresh an existing brand?"
+   },
+   {
+    "a": "It depends on the scope: a standalone logo and a full brand system take different amounts of time. We agree the stages before we start.",
+    "q": "How long does branding take?"
+   },
+   {
+    "a": "Logo source files, colours and typography, usage rules and the templates we agreed at the start.",
+    "q": "What will we receive at the end?"
+   },
+   {
+    "a": "Yes. UX/UI and development sit in the same team, so the website continues the brand system without a handover between contractors.",
+    "q": "Can you build the website after the branding?"
+   }
+  ],
+  "ctaQ": "Your brand",
+  "ctaText": "Tell us what’s happening with the brand now and where you want to take it.",
+  "ctaTag": "Contact us",
+  "ctaLines": [
+   "can",
+   "speak",
+   "more clearly"
+  ],
+  "ctaAction": "Discuss your project"
+ },
+ "ux-ui": {
+  "sectionOrder": [
+   "why",
+   "included",
+   "process",
+   "work",
+   "when",
+   "pricing",
+   "faq",
+   "cta"
+  ],
+  "whyLeft": "Why",
+  "whyRight": "The point",
+  "whenLabel": "When you need UI/UX or a redesign",
+  "processLeft": "How we work",
+  "processRight": "Process",
+  "pricingLeft": "Price",
+  "pricingRight": "Ways to work together",
+  "hero": "We design digital products where logic, visuals and interface behaviour",
+  "heroRest": "help people understand the product sooner and get to the action they need.",
+  "heroAction": "Get a quote",
+  "form": "lattice",
+  "whyTitle": [
+   "Experience that",
+   "starts with",
+   "the user."
+  ],
+  "why": [
+   {
+    "a": "Clear",
+    "b": "logic",
+    "text": "We structure pages and journeys so people find what they need without extra steps."
+   },
+   {
+    "a": "Recognisable",
+    "b": "interface",
+    "text": "We create a visual system that supports the brand’s character and holds the product together."
+   },
+   {
+    "a": "More",
+    "b": "completed actions",
+    "text": "We remove friction and strengthen the journeys that lead to an enquiry, a purchase or another goal."
+   }
+  ],
+  "whenTitle": [
+   "When a product",
+   "needs a better",
+   "experience."
+  ],
+  "when": [
+   {
+    "d": "The structure, journeys and design need to be worked out before development begins.",
+    "t": "LAUNCHING FROM SCRATCH"
+   },
+   {
+    "d": "People struggle to find what they need, understand the product or complete a key journey.",
+    "t": "USERS GET LOST"
+   },
+   {
+    "d": "New pages and features are added without a system and gradually pull the product apart.",
+    "t": "THE DESIGN DOESN’T SCALE"
+   },
+   {
+    "d": "The old interface no longer matches the features, the audience or the level of the business.",
+    "t": "THE PRODUCT HAS GROWN"
+   }
+  ],
+  "whenText": "You don’t need a redesign because you “want something fresher”.\nYou need one when the interface starts to limit users, the team or the product itself.",
+  "includedLabel": "What’s included",
+  "includedLead": "UX sets the path.\nUI makes it clear.",
+  "included": [
+   {
+    "d": "We study the product, users, competitors and current journeys to find where it can really improve.",
+    "t": "Research and audit"
+   },
+   {
+    "d": "We build the information architecture and navigation around user needs and business goals.",
+    "t": "Structure and user flow"
+   },
+   {
+    "d": "We test the structure and key journeys before moving on to final visual design.",
+    "t": "Wireframes & Prototype"
+   },
+   {
+    "d": "We set the product’s visual direction: typography, colour, components and interaction principles.",
+    "t": "UI concept"
+   },
+   {
+    "d": "We work through desktop, tablet and mobile, so the experience holds together on every device.",
+    "t": "Responsive versions"
+   },
+   {
+    "d": "We organise components, states and rules, and prepare the design for the development team.",
+    "t": "Design system & Handoff"
+   }
+  ],
+  "processTitle": [
+   "From research",
+   "to prototype",
+   "and finished design."
+  ],
+  "process": [
+   {
+    "n": "01",
+    "text": "We study the product, business goals, audience, competitors and key journeys to find problems and opportunities.",
+    "title": "Research",
+    "letter": "A",
+    "result": "A clear view of the audience, goals and what to improve."
+   },
+   {
+    "n": "02",
+    "text": "We work out the information architecture, user flow and logic of the key journeys to keep the path simple and consistent.",
+    "title": "Structure",
+    "letter": "B",
+    "result": "A finished product structure and thought-through journeys."
+   },
+   {
+    "n": "03",
+    "text": "We create the visual concept, key screens, components and responsive versions, keeping one logic and style throughout.",
+    "title": "Design",
+    "letter": "C",
+    "result": "A complete UX/UI design ready for approval."
+   },
+   {
+    "n": "04",
+    "text": "We finalise the layouts, organise the components and prepare everything the developers need to build it accurately.",
+    "title": "Handover",
+    "letter": "D",
+    "result": "Finished layouts, a design system and developer handoff."
+   }
+  ],
+  "workTitle": [
+   "Interfaces that",
+   "lead to action"
+  ],
+  "workSlugs": [
+   "clave-shop",
+   "softh-cto"
+  ],
+  "pricing": [
+   {
+    "foot": "Timing and price depend on the scale of the product.",
+    "text": "A good fit if you need a new product designed, a UX audit or an updated interface without the full development cycle.",
+    "badge": "Single service",
+    "title": [
+     "UI/UX design",
+     "& Redesign"
+    ],
+    "features": [
+     "Product and goal analysis",
+     "UX audit or research",
+     "Structure and user flow",
+     "Wireframes and prototype",
+     "UI design and responsive layouts",
+     "Handoff preparation"
+    ]
+   },
+   {
+    "foot": "We set the price and timing after a brief and a look at the features.",
+    "text": "A combined format where design and development run as one process and nothing is lost between stages.",
+    "badge": "UX/UI + Development",
+    "title": [
+     "From interface",
+     "to product"
+    ],
+    "featured": true,
+    "features": [
+     "UX research and structure",
+     "UX/UI design",
+     "Design system",
+     "Responsive versions",
+     "Web Development",
+     "QA and launch"
+    ]
+   }
+  ],
+  "pricingCta": "Send a request",
+  "faqTitle": [
+   "Before you start",
+   "on design"
+  ],
+  "faqText": "The process, redesigns, deliverables and developer handoff in brief. If your question isn’t here, just ask.",
+  "faq": [
+   {
+    "a": "The cost depends on the type of product, the number of pages and journeys, whether research is needed, responsive versions and the design system. After a short brief we estimate the scope and agree a clear price before the project starts.",
+    "q": "How much does UX/UI design for a website cost?"
+   },
+   {
+    "a": "Depending on the project, it can include product and competitor analysis, information architecture, user flow, wireframes, prototyping, UI design, responsive versions, a design system and files prepared for development.",
+    "q": "What does the UX/UI design service include?"
+   },
+   {
+    "a": "Consider a redesign if people struggle to find information, conversion is falling, the interface works badly on phones or the current design no longer suits the brand and features. We run an audit first to see which changes are really needed.",
+    "q": "When does a website or digital product need a redesign?"
+   },
+   {
+    "a": "New UX/UI design is created from scratch around a future product and its journeys. A redesign starts with the existing site: we keep what works, fix the weak points and rebuild the structure and interface where that genuinely helps the business.",
+    "q": "How is a redesign different from new UX/UI design?"
+   },
+   {
+    "a": "It depends on the scale. A small landing page design may take a few weeks, while a company website, online store or complex digital product needs more time for research, structure, prototyping and interface work.",
+    "q": "How long does UX/UI design take?"
+   },
+   {
+    "a": "Yes. We design responsive versions for the screen sizes you need, so the site or web product stays convenient on desktop, tablet and mobile.",
+    "q": "Is responsive design for mobile included?"
+   }
+  ],
+  "ctaQ": "Your product",
+  "ctaText": "Tell us what needs creating or improving, and we’ll work out whether you need new UX/UI, targeted changes or a full redesign.",
+  "ctaTag": "Contact us",
+  "ctaLines": [
+   "can",
+   "work",
+   "more clearly"
+  ],
+  "ctaAction": "Discuss your project"
+ },
+ "web-development": {
+  "sectionOrder": [
+   "why",
+   "included",
+   "process",
+   "work",
+   "when",
+   "pricing",
+   "faq",
+   "cta"
+  ],
+  "whyLeft": "Why",
+  "whyRight": "The point",
+  "whenLabel": "When you need development",
+  "processLeft": "How we work",
+  "processRight": "Process",
+  "pricingLeft": "Price",
+  "pricingRight": "Ways to work together",
+  "hero": "We turn design and business logic into fast, stable and scalable websites and web products,",
+  "heroRest": "ready for real work, integrations and further growth.",
+  "heroAction": "Get a quote",
+  "form": "knot",
+  "whyTitle": [
+   "NOT JUST",
+   "WORKING.",
+   "READY TO GROW."
+  ],
+  "why": [
+   {
+    "a": "Stable",
+    "b": "foundation",
+    "text": "We build the product so key journeys behave predictably and stand up to real traffic."
+   },
+   {
+    "a": "Fast",
+    "b": "experience",
+    "text": "We optimise speed and the technical build, so nobody waits when they should be acting."
+   },
+   {
+    "a": "Ready",
+    "b": "to grow",
+    "text": "We plan a structure that takes new features, integrations and directions without a full rebuild."
+   }
+  ],
+  "whenTitle": [
+   "WHEN THE DESIGN",
+   "IS READY.",
+   "TIME TO LAUNCH."
+  ],
+  "when": [
+   {
+    "d": "You have an idea, a structure or a finished design to turn into a complete web product.",
+    "t": "YOU NEED A PRODUCT FROM SCRATCH"
+   },
+   {
+    "d": "Website builders limit your features, integrations or the next stage of the business.",
+    "t": "TEMPLATES ARE NO LONGER ENOUGH"
+   },
+   {
+    "d": "The product has to work with a CRM, payments, delivery, APIs or other business systems.",
+    "t": "YOU NEED INTEGRATIONS"
+   },
+   {
+    "d": "Adding features, maintaining code or scaling the product means constant compromises.",
+    "t": "THE CURRENT SITE HOLDS YOU BACK"
+   }
+  ],
+  "whenText": "Development does more than bring a layout to life.\nIt should give the product a technical base that works reliably today and can grow tomorrow.",
+  "includedLabel": "What’s included",
+  "includedLead": "Design defines the experience.\nDevelopment makes it real.",
+  "included": [
+   {
+    "d": "We define the architecture, functional requirements, technologies and integrations before the build begins.",
+    "t": "TECHNICAL PLANNING"
+   },
+   {
+    "d": "We turn the design into a responsive, fast and precise interface with considered behaviour and states.",
+    "t": "FRONTEND DEVELOPMENT"
+   },
+   {
+    "d": "We build the server logic, data handling, sign-in and the features your business processes need.",
+    "t": "BACKEND DEVELOPMENT"
+   },
+   {
+    "d": "We make it easy to manage content, products, orders or other data without constant help from a developer.",
+    "t": "CMS & ADMIN SYSTEMS"
+   },
+   {
+    "d": "We connect CRM, payments, delivery, email, analytics and third-party services into one linked system.",
+    "t": "API & INTEGRATIONS"
+   },
+   {
+    "d": "We check performance, stability and the environment, then launch the product.",
+    "t": "OPTIMIZATION & DEPLOYMENT"
+   }
+  ],
+  "processTitle": [
+   "FROM ARCHITECTURE",
+   "TO A PRODUCT",
+   "READY TO LAUNCH."
+  ],
+  "process": [
+   {
+    "n": "01",
+    "text": "We go through features, integrations and technical requirements to give the product a stable, scalable base from the start.",
+    "title": "PLANNING",
+    "letter": "A",
+    "result": "A technical plan, architecture and a clear scope."
+   },
+   {
+    "n": "02",
+    "text": "We build the frontend, backend and key business logic in stages, showing progress and interim results regularly.",
+    "title": "DEVELOPMENT",
+    "letter": "B",
+    "result": "Working features and a finished technical base."
+   },
+   {
+    "n": "03",
+    "text": "We connect APIs, CRM, payments, delivery and other services, so every part works as one system.",
+    "title": "INTEGRATION",
+    "letter": "C",
+    "result": "Linked services and automated key processes."
+   },
+   {
+    "n": "04",
+    "text": "We test the main journeys, optimise performance and prepare the product for real users.",
+    "title": "LAUNCH",
+    "letter": "D",
+    "result": "A tested web product, ready to go live."
+   }
+  ],
+  "workTitle": [
+   "DEVELOPMENT",
+   "YOU CAN SEE",
+   "AT WORK."
+  ],
+  "workSlugs": [
+   "clave-shop",
+   "softh-cto"
+  ],
+  "pricing": [
+   {
+    "foot": "From 1 week.",
+    "text": "A single page for a product, service or ad campaign.",
+    "badge": "From €300",
+    "title": [
+     "Landing page"
+    ],
+    "features": [
+     "Page structure and copy",
+     "Responsive design",
+     "Enquiry form to Telegram or email",
+     "Basic SEO and analytics",
+     "CRM integration"
+    ]
+   },
+   {
+    "foot": "From 2 weeks.",
+    "text": "A company site with services, case studies, team and enquiry forms.",
+    "badge": "From €900",
+    "title": [
+     "Company",
+     "website"
+    ],
+    "featured": true,
+    "features": [
+     "Structure and UX",
+     "UI design for each page",
+     "Admin panel",
+     "Forms and integrations",
+     "Technical SEO groundwork",
+     "CRM integration"
+    ]
+   },
+   {
+    "foot": "From 4 weeks.",
+    "text": "Catalogue, basket, payments, delivery and order management.",
+    "badge": "From €1,800",
+    "title": [
+     "Online",
+     "store"
+    ],
+    "features": [
+     "Catalogue and filters",
+     "Checkout and customer account",
+     "Stripe payments",
+     "Admin panel",
+     "CRM integration"
+    ]
+   },
+   {
+    "foot": "Depends on scope. We send an estimate after the audit.",
+    "text": "An update to your existing site: from single pages to a full rebuild.",
+    "badge": "Quoted separately",
+    "title": [
+     "Redesign"
+    ],
+    "features": [
+     "Audit of the current site",
+     "New design and structure",
+     "Content transfer",
+     "Search rankings protected"
+    ]
+   }
+  ],
+  "pricingCta": "Send a request",
+  "faqTitle": [
+   "BEFORE YOU START,",
+   "IT HELPS TO HAVE",
+   "ALL THE ANSWERS."
+  ],
+  "faqText": "Cost, technology, timing and launch in brief.",
+  "faq": [
+   {
+    "a": "A landing page starts at €300, a company website at €900 and an online store at €1,800. Redesigns are quoted separately. The final cost depends on the number of pages, how complex the features and backend logic are, and the integrations. After a brief we estimate the work and fix the price before development starts.",
+    "q": "How much does a website cost?"
+   },
+   {
+    "a": "A landing page takes from 1 week, a company website from 2 weeks and an online store from 4 weeks. Customer accounts or web services with custom features take longer. We agree the stages and a realistic launch date before we start.",
+    "q": "How long does website design and development take?"
+   },
+   {
+    "a": "We build landing pages, company websites, online stores, ecommerce platforms, customer accounts, admin panels and custom web products. We choose the format around your business goals and the features you need.",
+    "q": "What kinds of websites and web products do you build?"
+   },
+   {
+    "a": "Yes. If standard ecommerce platforms or templates aren’t enough, we can build a custom store with its own catalogue logic, product variants, checkout, customer accounts, admin panel and the integrations you need.",
+    "q": "Do you build custom ecommerce websites?"
+   },
+   {
+    "a": "Yes. We connect CRM systems, payment services, delivery, email, Telegram, analytics and other third-party tools through their APIs. The site becomes part of your internal processes and there’s less manual work.",
+    "q": "Can the site connect to our CRM, payments, delivery and other services?"
+   },
+   {
+    "a": "Yes. If you need it, we add a CMS or a custom admin panel where your team manages content, products, prices, orders and other data without going back to a developer.",
+    "q": "Can we manage the site ourselves after launch?"
+   },
+   {
+    "a": "Yes. We can connect the site’s forms and orders to the CRM you already use, so every enquiry lands there automatically and nobody copies contacts by hand.",
+    "q": "Can enquiries from the site go to our CRM?"
+   },
+   {
+    "a": "Mostly Next.js. These sites load quickly, are easy for Google to index and cope with traffic. For online stores we connect Stripe payments, as we did for Clave Shop.",
+    "q": "What do you build websites with?"
+   },
+   {
+    "a": "Yes. We’re a remote team based in Ukraine and work with clients abroad: for example, we built the Clave Shop online store for a client in Canada. We talk online and show stages and results on calls.",
+    "q": "Do you work with international clients?"
+   }
+  ],
+  "ctaQ": "We build",
+  "ctaText": "Tell us what you need to launch, develop or scale. We’ll look at the features, integrations and technical requirements and suggest the best way to build it.",
+  "ctaTag": "Contact us",
+  "ctaLines": [
+   "what works"
+  ],
+  "ctaAction": "Discuss your project"
+ },
+ "digital-social": {
+  "sectionOrder": [
+   "why",
+   "included",
+   "process",
+   "work",
+   "when",
+   "pricing",
+   "faq",
+   "cta"
+  ],
+  "whyLeft": "Why",
+  "whyRight": "The point",
+  "whenLabel": "When you need Digital & Social",
+  "processLeft": "How we work",
+  "processRight": "Process",
+  "pricingLeft": "Price",
+  "pricingRight": "Ways to work together",
+  "hero": "We build consistent digital communication that keeps a brand visible,",
+  "heroRest": "reaches the right audience and turns content into a tool for growth.",
+  "heroAction": "Get a quote",
+  "form": "wave",
+  "whyTitle": [
+   "NOT JUST",
+   "IN THE FEED.",
+   "NOTICED."
+  ],
+  "why": [
+   {
+    "a": "Consistent",
+    "b": "communication",
+    "text": "We set one content direction, so the brand speaks consistently and recognisably across digital channels."
+   },
+   {
+    "a": "Relevant",
+    "b": "audience",
+    "text": "We build communication around the real interests and needs of the people you want to reach."
+   },
+   {
+    "a": "Content",
+    "b": "with a purpose",
+    "text": "Every format has a specific job: recognition, engagement, enquiries or sales."
+   }
+  ],
+  "whenTitle": [
+   "WHEN THERE’S A BRAND",
+   "BUT NO CONSISTENT",
+   "COMMUNICATION."
+  ],
+  "when": [
+   {
+    "d": "Posts go out, but there’s no shared direction, logic or clear role for the business.",
+    "t": "CONTENT WITHOUT A SYSTEM"
+   },
+   {
+    "d": "Visuals and messages change from channel to channel, so no recognisable image forms.",
+    "t": "THE BRAND ISN’T REMEMBERED"
+   },
+   {
+    "d": "Content gets views but doesn’t lead people to an enquiry, a purchase or the next step.",
+    "t": "AN AUDIENCE, BUT LITTLE ACTION"
+   },
+   {
+    "d": "Communication no longer matches the scale of the brand, new products or growth plans.",
+    "t": "THE BUSINESS HAS GROWN"
+   }
+  ],
+  "whenText": "Digital communication isn’t about posting for the sake of posting.\nIt should explain the brand’s value, keep in touch with the audience and lead people to the right action.",
+  "includedLabel": "What’s included",
+  "includedLead": "Strategy sets the direction.\nContent keeps it moving.",
+  "included": [
+   {
+    "d": "We define the role of each digital channel, the key goals, the audience and how the brand communicates.",
+    "t": "DIGITAL STRATEGY"
+   },
+   {
+    "d": "We plan topics, series, formats and content logic, so communication is consistent rather than random.",
+    "t": "CONTENT STRATEGY"
+   },
+   {
+    "d": "We build the brand’s social media presence around its goals, its character and how its audience behaves.",
+    "t": "SOCIAL MEDIA"
+   },
+   {
+    "d": "We create the visual direction for digital communication: graphics, social templates, motion and ad creatives.",
+    "t": "VISUAL CONTENT"
+   },
+   {
+    "d": "We design creatives for ad campaigns, launches, special offers and new products.",
+    "t": "CAMPAIGN CREATIVES"
+   },
+   {
+    "d": "We look at audience response and content results to adjust direction and do more of what works.",
+    "t": "ANALYTICS & OPTIMIZATION"
+   }
+  ],
+  "processTitle": [
+   "FROM DIRECTION",
+   "TO CONTENT THAT",
+   "WORKS AS A SYSTEM."
+  ],
+  "process": [
+   {
+    "n": "01",
+    "text": "We go through the brand, audience, current channels and business goals to see what digital communication should support.",
+    "title": "ANALYSIS",
+    "letter": "A",
+    "result": "A clear view of goals, audience and opportunities."
+   },
+   {
+    "n": "02",
+    "text": "We define direction, topics, formats, tone of voice and content principles for each relevant channel.",
+    "title": "STRATEGY",
+    "letter": "B",
+    "result": "A finished communication system and content direction."
+   },
+   {
+    "n": "03",
+    "text": "We create visuals, copy and creatives and bring them into a consistent system for regular communication.",
+    "title": "CONTENT",
+    "letter": "C",
+    "result": "Finished content and materials for posts and campaigns."
+   },
+   {
+    "n": "04",
+    "text": "We analyse results, audience response and how each format performs, to strengthen what brings results.",
+    "title": "OPTIMISATION",
+    "letter": "D",
+    "result": "An updated direction and decisions based on real data."
+   }
+  ],
+  "workTitle": [
+   "COMMUNICATION",
+   "IN ACTION."
+  ],
+  "workSlugs": [
+   "clave-shop",
+   "softh-cto"
+  ],
+  "pricing": [
+   {
+    "foot": "Timing and price depend on the scope and number of channels.",
+    "text": "A good fit if the brand needs one area sorted out: strategy, a content system, social visuals or campaign creatives.",
+    "badge": "Single service",
+    "title": [
+     "DIGITAL",
+     "/ SOCIAL"
+    ],
+    "features": [
+     "Brand and audience analysis",
+     "Digital or content strategy",
+     "Content direction",
+     "Visual system for social media",
+     "Creatives and formats",
+     "Recommendations for growth"
+    ]
+   },
+   {
+    "foot": "We set the price and timing after a brief and a look at the features.",
+    "text": "An ongoing format where strategy, content and analytics run as one process and develop with the brand.",
+    "badge": "Continuous Growth",
+    "title": [
+     "ONGOING",
+     "DIGITAL SUPPORT"
+    ],
+    "featured": true,
+    "features": [
+     "Digital strategy",
+     "Content plan and series",
+     "Visual content",
+     "Social media creatives",
+     "Campaign support",
+     "Analytics & optimization"
+    ]
+   }
+  ],
+  "pricingCta": "Send a request",
+  "faqTitle": [
+   "Before you start",
+   "with digital"
+  ],
+  "faqText": "Digital strategy, social media, content and ways of working in brief.",
+  "faq": [
+   {
+    "a": "It can include digital strategy, content strategy, social media, visual style, ad creatives, a content plan and analytics. The scope depends on the brand’s channels and goals.",
+    "q": "What does Digital & Social include for a business?"
+   },
+   {
+    "a": "Social media marketing focuses mainly on social networks. Digital strategy is broader: it defines the role of channels, the audience, communication goals, content and how the brand interacts with people.",
+    "q": "How is digital strategy different from social media marketing?"
+   },
+   {
+    "a": "Yes. We can work out the direction, series, formats, tone of voice and recommendations separately, and your team can then run the system on its own.",
+    "q": "Can we order only a content strategy?"
+   },
+   {
+    "a": "Yes. We create social visual systems, templates, graphics, motion and ad creatives that support the brand identity and stay consistent across formats.",
+    "q": "Do you design for social media?"
+   },
+   {
+    "a": "Yes. We create static and motion creatives for paid social and digital campaigns, taking into account the platform format, the audience and the campaign goal.",
+    "q": "Do you make ad creatives for Meta Ads and other digital campaigns?"
+   },
+   {
+    "a": "Yes. It’s one of the strongest formats, because the brand, website and digital communication work as one system with no gap between visuals, message and user experience.",
+    "q": "Can Digital & Social be combined with branding or a website?"
+   }
+  ],
+  "ctaQ": "YOUR BRAND HAS SOMETHING TO SAY.",
+  "ctaText": "Tell us what you need to launch, develop or scale. We’ll look at the features, integrations and technical requirements and suggest the best way to build it.",
+  "ctaTag": "Contact us",
+  "ctaLines": [
+   "LET’S SAY IT",
+   "CONSISTENTLY."
+  ],
+  "ctaAction": "Discuss your project"
+ },
+ "qa-launch": {
+  "sectionOrder": [
+   "why",
+   "included",
+   "process",
+   "work",
+   "when",
+   "pricing",
+   "faq",
+   "cta"
+  ],
+  "whyLeft": "Quality",
+  "whyRight": "Launch",
+  "whenLabel": "When you need QA and launch",
+  "processLeft": "QA process",
+  "processRight": "Pre-launch checks",
+  "pricingLeft": "QA formats",
+  "pricingRight": "Testing formats",
+  "hero": "We check a website or digital product before release, find critical errors",
+  "heroRest": "and prepare the system to work reliably with real users.",
+  "heroAction": "Get a quote",
+  "form": "sphere",
+  "whyTitle": [
+   "NOT JUST",
+   "CHECKED.",
+   "READY TO WORK."
+  ],
+  "why": [
+   {
+    "a": "Fewer",
+    "b": "errors",
+    "text": "We check key journeys before launch, so your users aren’t the first to find the problems."
+   },
+   {
+    "a": "Stable",
+    "b": "experience",
+    "text": "We test features, responsiveness and interface behaviour across devices and browsers."
+   },
+   {
+    "a": "Confident",
+    "b": "launch",
+    "text": "We give you a clear picture of how ready the product is and help you release without unnecessary risk."
+   }
+  ],
+  "whenTitle": [
+   "WHEN A PRODUCT",
+   "IS ALMOST READY.",
+   "“ALMOST” ISN’T ENOUGH."
+  ],
+  "when": [
+   {
+    "d": "The product is ready for release, but the main features, journeys and technical stability still need checking.",
+    "t": "BEFORE THE FIRST LAUNCH"
+   },
+   {
+    "d": "Updates can affect parts of the system that already work, so the whole product needs checking.",
+    "t": "AFTER BUILDING NEW FEATURES"
+   },
+   {
+    "d": "A new interface needs testing in the real environment as well as in the layout, across screens and journeys.",
+    "t": "AFTER A REDESIGN"
+   },
+   {
+    "d": "Recurring bugs and problems with forms, checkout or mobile are a sign that the product needs a systematic check.",
+    "t": "WHEN USERS ALREADY FIND ERRORS"
+   }
+  ],
+  "whenText": "QA isn’t a box to tick.\nIt’s there to find problems before they affect the user experience, conversion or the business.",
+  "includedLabel": "What’s included",
+  "includedLead": "We check the details.\nWe protect the whole experience.",
+  "included": [
+   {
+    "d": "We check forms, buttons, navigation, sign-in, checkout and other key features against real user journeys.",
+    "t": "FUNCTIONAL QA"
+   },
+   {
+    "d": "We test the site at different screen sizes, so content, interface and features stay correct on desktop, tablet and mobile.",
+    "t": "RESPONSIVE TESTING"
+   },
+   {
+    "d": "We check the product in the main browsers, so the experience is stable wherever people open it.",
+    "t": "CROSS-BROWSER TESTING"
+   },
+   {
+    "d": "We walk through the main user journeys from first interaction to goal and find the points where they can break or get harder.",
+    "t": "USER FLOW TESTING"
+   },
+   {
+    "d": "We check speed, loading of key pages, media and basic technical factors that can spoil the experience.",
+    "t": "PERFORMANCE CHECK"
+   }
+  ],
+  "processTitle": [
+   "FROM TESTING",
+   "TO A STABLE",
+   "LAUNCH."
+  ],
+  "process": [
+   {
+    "n": "01",
+    "text": "We study the product, features and critical journeys to set the scope and testing priorities.",
+    "title": "PREPARATION",
+    "letter": "A",
+    "result": "A test plan and a list of key journeys."
+   },
+   {
+    "n": "02",
+    "text": "We check features, responsiveness, browsers and the main user flows, and record the problems we find.",
+    "title": "TESTING",
+    "letter": "B",
+    "result": "A structured list of bugs and improvements."
+   },
+   {
+    "n": "03",
+    "text": "After the fixes we retest critical journeys to make sure the changes work and haven’t caused new problems.",
+    "title": "RETESTING",
+    "letter": "C",
+    "result": "Verified fixes and an up-to-date readiness status."
+   },
+   {
+    "n": "04",
+    "text": "We run a final check of the live version and monitor key features after the product is published.",
+    "title": "LAUNCH",
+    "letter": "D",
+    "result": "A stable product, ready for users."
+   }
+  ],
+  "workTitle": [
+   "QUALITY",
+   "YOU NOTICE",
+   "AFTER LAUNCH."
+  ],
+  "workSlugs": [
+   "clave-shop",
+   "softh-cto",
+   "pumplab"
+  ],
+  "pricing": [
+   {
+    "foot": "Scope and timing depend on the scale of the product and the number of journeys.",
+    "text": "A good fit if the product is already built and needs an independent check before launch or after a major update.",
+    "badge": "Single service",
+    "title": [
+     "QA /",
+     "PRE-LAUNCH CHECK"
+    ],
+    "features": [
+     "Feature analysis",
+     "Functional QA",
+     "Responsive testing",
+     "Cross-browser testing",
+     "Key user flow checks",
+     "Bug report with priorities"
+    ]
+   },
+   {
+    "foot": "We set scope and timing after looking at the product and its features.",
+    "text": "A combined format where testing, retesting and launch run as one process until the live version is stable.",
+    "badge": "QA + Launch",
+    "title": [
+     "FROM TESTING",
+     "TO RELEASE"
+    ],
+    "featured": true,
+    "features": [
+     "Full QA audit",
+     "Functional & responsive testing",
+     "Cross-browser testing",
+     "Retesting after fixes",
+     "Pre-launch checklist",
+     "Post-release check"
+    ]
+   }
+  ],
+  "pricingCta": "Send a request",
+  "faqTitle": [
+   "BEFORE LAUNCH,",
+   "IT HELPS TO HAVE",
+   "ALL THE ANSWERS."
+  ],
+  "faqText": "Website testing, QA, pre-launch checks and technical control in brief.",
+  "faq": [
+   {
+    "a": "Website QA is a systematic check of functionality, responsiveness, browser compatibility and key user journeys. Its job is to find errors before they start affecting users and the business.",
+    "q": "What is website QA testing?"
+   },
+   {
+    "a": "Before launch we check forms, navigation, buttons, sign-in, checkout, responsiveness, behaviour in different browsers, the main user flows and basic performance. The scope depends on the features of the product.",
+    "q": "What does pre-launch website testing include?"
+   },
+   {
+    "a": "Even when development is finished, some errors only appear in real journeys, on certain devices or after the move to the live server. Pre-launch testing helps find them before your customers do.",
+    "q": "Why test a website before publishing it?"
+   },
+   {
+    "a": "Yes. We can test a site or web product built by another team and give you a structured list of the problems found, with priorities for fixing them.",
+    "q": "Can we order QA separately from development?"
+   },
+   {
+    "a": "Yes. We can support the release, run a final pre-launch check and test the live version again after it’s published.",
+    "q": "Do you help launch the site after testing?"
+   },
+   {
+    "a": "Yes. Cross-browser testing shows whether the site works correctly in the main browsers and whether any differences stop people doing what they came to do.",
+    "q": "Do you check the site in different browsers?"
+   }
+  ],
+  "ctaQ": "FEWER SURPRISES.",
+  "ctaText": "Tell us about the product and its stage, and we’ll work out how much QA it needs before launch and which journeys to check first.",
+  "ctaTag": "Contact us",
+  "ctaLines": [
+   "MORE CONFIDENCE",
+   "BEFORE LAUNCH."
+  ],
+  "ctaAction": "Discuss your project"
+ },
+ "automation": {
+  "sectionOrder": [
+   "when",
+   "why",
+   "included",
+   "process",
+   "work",
+   "pricing",
+   "faq",
+   "cta"
+  ],
+  "whyLeft": "Systems",
+  "whyRight": "Automation",
+  "whenLabel": "When you need automation",
+  "processLeft": "Automation process",
+  "processRight": "Automation stages",
+  "pricingLeft": "Automation formats",
+  "pricingRight": "Implementation formats",
+  "hero": "We automate repetitive business processes and connect websites,",
+  "heroRest": "CRM, payments, delivery, notifications and other services into one logical system.",
+  "heroAction": "Get a quote",
+  "form": "infinity",
+  "whyTitle": [
+   "NOT JUST",
+   "AUTOMATED.",
+   "WORKING TOGETHER."
+  ],
+  "why": [
+   {
+    "a": "Less",
+    "b": "routine",
+    "text": "We hand repetitive operations to the system, so your team spends time where a person is really needed."
+   },
+   {
+    "a": "Fewer",
+    "b": "errors",
+    "text": "Automatic data transfer between services reduces the risk of losses, duplicates and mistakes that come with manual work."
+   },
+   {
+    "a": "More",
+    "b": "control",
+    "text": "Processes become consistent, transparent and ready to grow with the business."
+   }
+  ],
+  "whenTitle": [
+   "WHEN A PROCESS",
+   "WORKS",
+   "BUT TAKES TOO LONG."
+  ],
+  "when": [
+   {
+    "d": "Managers copy enquiries, contacts, orders or statuses between spreadsheets, the CRM and other systems.",
+    "t": "DATA IS MOVED BY HAND"
+   },
+   {
+    "d": "The website, CRM, payments, delivery, email or internal tools run separately and need constant manual checking.",
+    "t": "SERVICES AREN’T CONNECTED"
+   },
+   {
+    "d": "Data arrives from different channels, is processed by hand or doesn’t reach the right system in time.",
+    "t": "ENQUIRIES AND ORDERS GET LOST"
+   },
+   {
+    "d": "More customers and operations mean more routine, and the team spends more and more time on the same actions.",
+    "t": "THE BUSINESS OUTGROWS ITS PROCESSES"
+   }
+  ],
+  "whenText": "Automation isn’t there to take people out of the process.\nIt removes the unnecessary manual steps that cause delays and errors and make it hard to scale.",
+  "includedLabel": "What’s included",
+  "includedLead": "We connect processes.\nWe remove extra steps.",
+  "included": [
+   {
+    "d": "We analyse your current processes, tools and manual operations to find where automation will help most.",
+    "t": "PROCESS ANALYSIS"
+   },
+   {
+    "d": "We design the workflow: triggers, conditions, statuses and the order of automatic actions across systems.",
+    "t": "AUTOMATION LOGIC"
+   },
+   {
+    "d": "We connect the site, forms, enquiries and orders to your CRM, so data reaches the right stage automatically.",
+    "t": "CRM INTEGRATIONS"
+   },
+   {
+    "d": "We connect external services through their APIs: payment systems, delivery, email, messengers, analytics and other business tools.",
+    "t": "API & SERVICE INTEGRATIONS"
+   },
+   {
+    "d": "We set up automatic data transfer, status updates, notifications for customers and the team, and sync between services.",
+    "t": "DATA FLOWS & NOTIFICATIONS"
+   }
+  ],
+  "processTitle": [
+   "FROM A MANUAL",
+   "PROCESS",
+   "TO A SYSTEM."
+  ],
+  "process": [
+   {
+    "n": "01",
+    "text": "We go through the current process, services and manual operations to see where time is lost and what to automate first.",
+    "title": "ANALYSIS",
+    "letter": "A",
+    "result": "A process map and priority points for automation."
+   },
+   {
+    "n": "02",
+    "text": "We design the workflow and define the triggers, conditions, statuses and rules for moving data between systems.",
+    "title": "LOGIC",
+    "letter": "B",
+    "result": "The finished logic of the automated process."
+   },
+   {
+    "n": "03",
+    "text": "We connect the services, APIs and CRM and set up the operations to run automatically.",
+    "title": "INTEGRATION",
+    "letter": "C",
+    "result": "A working automation workflow with the services connected."
+   },
+   {
+    "n": "04",
+    "text": "We check the main and unusual scenarios, how the system behaves when something fails and whether data transfer is stable.",
+    "title": "TESTING",
+    "letter": "D",
+    "result": "A tested system, ready for daily work."
+   }
+  ],
+  "workTitle": [
+   "PROCESSES",
+   "THAT RUN",
+   "IN THE BACKGROUND."
+  ],
+  "workSlugs": [
+   "clave-shop",
+   "softh-cto"
+  ],
+  "pricing": [
+   {
+    "foot": "Scope and timing depend on the number of integrations and the complexity of the process.",
+    "text": "A good fit if you need to automate one process or link several services you already use.",
+    "badge": "Single service",
+    "title": [
+     "AUTOMATION /",
+     "INTEGRATION"
+    ],
+    "features": [
+     "Current process analysis",
+     "Automation workflow design",
+     "Integration of the services you need",
+     "Data transfer setup",
+     "Automatic statuses and notifications",
+     "Scenario testing"
+    ]
+   },
+   {
+    "foot": "Set after we analyse your processes and technical setup.",
+    "text": "A combined format for businesses that need to link several processes, channels and services into one manageable system.",
+    "badge": "Complex System",
+    "title": [
+     "AUTOMATION",
+     "SYSTEM"
+    ],
+    "featured": true,
+    "features": [
+     "Business process audit",
+     "Automation system architecture",
+     "CRM & API integrations",
+     "Data synchronization",
+     "Enquiry and order automation",
+     "Notifications & status flows"
+    ]
+   }
+  ],
+  "pricingCta": "Send a request",
+  "faqTitle": [
+   "AUTOMATION",
+   "STARTS WITH",
+   "THE RIGHT PROCESS."
+  ],
+  "faqText": "Answers to common questions about business process automation, CRM and API integrations.",
+  "faq": [
+   {
+    "a": "It means setting up systems that carry out repetitive operations without constant manual work: passing an enquiry to the CRM, creating an order, updating a status, sending a message or syncing data between services.",
+    "q": "What is business process automation?"
+   },
+   {
+    "a": "Most often: enquiry handling, order processing, sending data to the CRM, notifications, payments, delivery, email, reports and other repetitive operations.",
+    "q": "Which business processes can be automated?"
+   },
+   {
+    "a": "The cost depends on the number of services, the complexity of the workflow, whether an API is available and how many processes are automated. Once we’ve analysed the task, we can define the scope and the best way to do it.",
+    "q": "How much does business process automation cost?"
+   },
+   {
+    "a": "Yes. A CRM integration sends enquiries, contacts, orders and other data from the site automatically, so managers don’t copy anything by hand.",
+    "q": "Can you integrate a website with a CRM?"
+   },
+   {
+    "a": "An API integration lets different services exchange data and trigger actions in each other. For example, the site sends an order to the CRM, the CRM updates its status, and the system messages the customer automatically.",
+    "q": "What is an API integration?"
+   },
+   {
+    "a": "It usually makes sense to start with repetitive processes that take the most time, often cause mistakes or directly affect how quickly customers and orders are handled.",
+    "q": "How do we know what to automate first?"
+   }
+  ],
+  "ctaQ": "LESS ROUTINE.",
+  "ctaText": "Tell us which processes take the most time. We’ll work out what can be automated and how to join your services into one logical system.",
+  "ctaTag": "Contact us",
+  "ctaLines": [
+   "MORE SYSTEM."
+  ],
+  "ctaAction": "Discuss your project"
+ }
+}

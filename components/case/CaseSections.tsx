@@ -6,6 +6,7 @@ import { Lines, ProjectImage } from "@/components/sections";
 import { Arrow, Label, Tags } from "@/components/ui";
 import { REVIEW_PREVIEW_CHARS, type CaseStudy, type CaseView, type Line, type Media, type Rich, type SolutionModule } from "@/lib/cases";
 import type { Project } from "@/lib/content";
+import { localePath, pick, type Locale } from "@/lib/i18n";
 import { CaseMedia } from "./CaseMedia";
 import { ReviewQuote } from "./ReviewQuote";
 
@@ -29,18 +30,19 @@ function Head({ n, label, aside, top = true }: { n: string; label: string; aside
   );
 }
 
-function Live({ href, className = "lnk" }: { href: string; className?: string }) {
+function Live({ href, locale, className = "lnk" }: { href: string; locale: Locale; className?: string }) {
+  const t = pick(locale);
   const ext = /^https?:/.test(href);
   return (
     <a className={className} href={href} {...(ext ? { target: "_blank", rel: "noopener noreferrer" } : {})}>
-      Відкрити сайт <Arrow />
+      {t("Відкрити сайт", "Visit website")} <Arrow />
     </a>
   );
 }
 
 /* ---------- Hero --------------------------------------------------------- */
 
-export function CaseHero({ c, index }: { c: CaseView; index: string }) {
+export function CaseHero({ c, index, locale = "uk" }: { c: CaseView; index: string; locale?: Locale }) {
   const m = c.meta;
   const fields = ([
     ["Industry", m.industry],
@@ -66,7 +68,7 @@ export function CaseHero({ c, index }: { c: CaseView; index: string }) {
               {fields.map(([k, v]) => (
                 <div key={k}><dt>{k}</dt><dd>{v}</dd></div>
               ))}
-              {m.website && <div><dt>Live</dt><dd><Live href={m.website} /></dd></div>}
+              {m.website && <div><dt>Live</dt><dd><Live href={m.website} locale={locale} /></dd></div>}
             </dl>
           )}
         </div>
@@ -126,7 +128,8 @@ export function CaseChallenge({ n, data }: { n: string; data: CaseStudy["challen
 
 /* ---------- Approach ----------------------------------------------------- */
 
-export function CaseApproach({ n, data }: { n: string; data: CaseStudy["approach"] }) {
+export function CaseApproach({ n, data, locale = "uk" }: { n: string; data: CaseStudy["approach"]; locale?: Locale }) {
+  const t = pick(locale);
   return (
     <section className="sec cs-sec cs-sec--ap">
       <div className="wrap">
@@ -136,7 +139,7 @@ export function CaseApproach({ n, data }: { n: string; data: CaseStudy["approach
             <Illustration name={data.illustration ?? "lattice"} className="fx" density={1.2} />
             {data.headline && <Lines className="h2 cs-ap__h" lines={ln(data.headline)} />}
             <div className="cs-ap__state">
-              <span className="small w40">Зараз:</span>
+              <span className="small w40">{t("Зараз:", "Now:")}</span>
               <span className="label" data-ap-state>{data.steps[0]?.title}</span>
             </div>
           </div>
@@ -401,7 +404,7 @@ export function CaseTestimonial({ data }: { data: NonNullable<CaseStudy["testimo
 
 /* ---------- Project info ------------------------------------------------- */
 
-export function CaseInfo({ n, c }: { n: string; c: CaseView }) {
+export function CaseInfo({ n, c, locale = "uk" }: { n: string; c: CaseView; locale?: Locale }) {
   const m = c.meta;
   const rows = ([
     ["Project", c.name],
@@ -427,7 +430,7 @@ export function CaseInfo({ n, c }: { n: string; c: CaseView }) {
             {rows.map(([k, v]) => (
               <div className="cs-info__r" key={k} data-r><dt>{k}</dt><dd>{v}</dd></div>
             ))}
-            {m.website && <div className="cs-info__r" data-r><dt>Website</dt><dd><Live href={m.website} /></dd></div>}
+            {m.website && <div className="cs-info__r" data-r><dt>Website</dt><dd><Live href={m.website} locale={locale} /></dd></div>}
           </dl>
         </div>
       </div>
@@ -437,13 +440,14 @@ export function CaseInfo({ n, c }: { n: string; c: CaseView }) {
 
 /* ---------- Next project ------------------------------------------------- */
 
-export function CaseNext({ p }: { p: Project }) {
+export function CaseNext({ p, locale = "uk" }: { p: Project; locale?: Locale }) {
+  const t = pick(locale);
   return (
-    <Link className="sec cs-next" href={`/projects/${p.slug}`} aria-label={`Наступний кейс: ${p.name}`}>
+    <Link className="sec cs-next" href={localePath(locale, `/projects/${p.slug}`)} aria-label={`${t("Наступний кейс", "Next case study")}: ${p.name}`}>
       <Label className="cs-next__t">Next project</Label>
       <p className="small w40 cs-next__k">{p.category}</p>
       <ProjectImage p={p} sizes="(max-width: 767px) 100vw, 46vw" />
-      <span className="lnk cs-next__c">Дивитися кейс <Arrow /></span>
+      <span className="lnk cs-next__c">{t("Дивитися кейс", "View case study")} <Arrow /></span>
       <Lines className="d140 cs-next__n" lines={[{ t: p.name }]} />
     </Link>
   );

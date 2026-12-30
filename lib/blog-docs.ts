@@ -51,7 +51,7 @@ export type BlogDoc = {
 };
 
 /** updatedAt — коли статтю востаннє зберегли в базі (ISO); для статичних даних його немає. */
-export type BlogRecord = { slug: string; published: boolean; doc: BlogDoc; updatedAt?: string };
+export type BlogRecord = { slug: string; published: boolean; doc: BlogDoc; updatedAt?: string; /** Лише англійські статті: slug української пари. */ ukSlug?: string | null };
 
 export const BLOG_CATEGORIES = [
   { key: "design", label: "Design" },
@@ -125,7 +125,14 @@ const DEFAULT_CTA = {
   button: "Обговорити проєкт",
 };
 
-export function newBlogDoc(title: string): BlogDoc {
+const DEFAULT_CTA_EN = {
+  headline: [{ t: "Have a similar" }, { t: "project?", dim: true }],
+  text: "Tell us what needs creating, changing or improving, and we’ll suggest where to start.",
+  button: "Discuss your project",
+};
+
+export function newBlogDoc(title: string, locale: "uk" | "en" = "uk"): BlogDoc {
+  const en = locale === "en";
   return {
     headline: [{ t: title }],
     title,
@@ -134,10 +141,10 @@ export function newBlogDoc(title: string): BlogDoc {
     category: "design",
     date: today(),
     cover: { illustration: "lattice" },
-    note: DEFAULT_NOTE,
-    cta: DEFAULT_CTA,
+    note: en ? { label: "In short", text: "" } : DEFAULT_NOTE,
+    cta: en ? DEFAULT_CTA_EN : DEFAULT_CTA,
     blocks: [
-      { type: "section", title: "Перший розділ" },
+      { type: "section", title: en ? "First section" : "Перший розділ" },
       { type: "text", text: "" },
     ],
     hidden: ["note"],

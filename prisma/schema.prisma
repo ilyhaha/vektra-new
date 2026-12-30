@@ -51,3 +51,29 @@ model BlogPost {
   createdAt DateTime @default(now()) @db.Timestamptz(3)
   updatedAt DateTime @updatedAt @db.Timestamptz(3)
 }
+
+/// Англійські тексти сторінок послуг. Slug той самий, що в ServicePageContent.
+model ServicePageContentEn {
+  slug      String   @id @db.VarChar(80)
+  content   Json
+  updatedAt DateTime @updatedAt @db.Timestamptz(3)
+}
+
+/// Англійські тексти проєктів. Slug той самий, що в ProjectEntry; порядок береться звідти.
+model ProjectEntryEn {
+  slug      String   @id @db.VarChar(80)
+  published Boolean  @default(false)
+  content   Json
+  createdAt DateTime @default(now()) @db.Timestamptz(3)
+  updatedAt DateTime @updatedAt @db.Timestamptz(3)
+}
+
+/// Англійський блог. ukSlug — українська стаття на ту саму тему, якщо вона є.
+model BlogPostEn {
+  slug      String   @id @db.VarChar(120)
+  ukSlug    String?  @unique @db.VarChar(120)
+  published Boolean  @default(false)
+  content   Json
+  createdAt DateTime @default(now()) @db.Timestamptz(3)
+  updatedAt DateTime @updatedAt @db.Timestamptz(3)
+}

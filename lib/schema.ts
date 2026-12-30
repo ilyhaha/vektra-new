@@ -1,4 +1,11 @@
+import { SCHEMA_LANG, type Locale } from "@/lib/i18n";
 import { SITE_URL } from "@/lib/site";
+
+/** Де надаємо послуги: українська версія для України, англійська для Європи й Британії. */
+const areaServed = (locale: Locale) =>
+  locale === "en"
+    ? [{ "@type": "Place", name: "Europe" }, { "@type": "Country", name: "United Kingdom" }]
+    : { "@type": "Country", name: "Україна" };
 
 type Crumb = { label: string; href?: string };
 
@@ -10,6 +17,7 @@ export function servicePageJsonLd({
   crumbs,
   faq,
   priceFrom,
+  locale = "uk",
 }: {
   name: string;
   description: string;
@@ -17,6 +25,7 @@ export function servicePageJsonLd({
   crumbs: Crumb[];
   faq: { q: string; a: string }[];
   priceFrom?: number;
+  locale?: Locale;
 }) {
   const url = `${SITE_URL}${path}`;
   return {
@@ -29,11 +38,11 @@ export function servicePageJsonLd({
         description,
         url,
         serviceType: name,
-        inLanguage: "uk-UA",
-        areaServed: { "@type": "Country", name: "Україна" },
+        inLanguage: SCHEMA_LANG[locale],
+        areaServed: areaServed(locale),
         provider: { "@id": `${SITE_URL}/#organization` },
         ...(priceFrom
-          ? { offers: { "@type": "AggregateOffer", lowPrice: priceFrom, priceCurrency: "USD", url } }
+          ? { offers: { "@type": "AggregateOffer", lowPrice: priceFrom, priceCurrency: locale === "en" ? "EUR" : "USD", url } }
           : {}),
       },
       {

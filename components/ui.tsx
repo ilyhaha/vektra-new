@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { CSSProperties, ReactNode } from "react";
+import { pick, type Locale } from "@/lib/i18n";
 
 export function Arrow() {
   return <i className="ar" aria-hidden="true" />;
@@ -72,9 +73,9 @@ export function Dots({ on, total = 4 }: { on: number; total?: number }) {
   );
 }
 
-export function Stars5() {
+export function Stars5({ label = "5 із 5" }: { label?: string }) {
   return (
-    <span className="rev__stars" aria-label="5 із 5">
+    <span className="rev__stars" aria-label={label}>
       {Array.from({ length: 5 }).map((_, i) => (
         <svg key={i} viewBox="0 0 24 24" aria-hidden="true">
           <path d="M12 1l3.2 7.2 7.8.8-5.9 5.2 1.7 7.8L12 18l-6.8 4 1.7-7.8L1 9l7.8-.8z" />
@@ -92,9 +93,9 @@ export function TextLink({ href, children, className = "" }: { href: string; chi
   );
 }
 
-export function Crumbs({ items }: { items: { label: string; href?: string }[] }) {
+export function Crumbs({ items, locale = "uk" }: { items: { label: string; href?: string }[]; locale?: Locale }) {
   return (
-    <nav className="crumbs" aria-label="Хлібні крихти">
+    <nav className="crumbs" aria-label={pick(locale)("Хлібні крихти", "Breadcrumbs")}>
       {items.map((c, i) => (
         <span key={c.label}>
           {i > 0 && <em>/</em>}

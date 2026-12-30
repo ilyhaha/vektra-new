@@ -4,6 +4,8 @@ import { useEffect, useLayoutEffect, useRef, useState, type MouseEvent, type Rea
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { Label } from "@/components/ui";
+import { localePath, pick } from "@/lib/i18n";
+import { useLocale } from "@/lib/use-locale";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -18,14 +20,16 @@ function articlesWord(n: number) {
   return "статей";
 }
 
-const hrefFor = (key: string | null) => (key ? `/blog?category=${key}` : "/blog");
-
 /**
  * Категорії блогу фільтруються в браузері: усі картки вже є на сторінці, тож перемикання
  * миттєве. Старі картки м’яко зникають, нові з’являються по черзі, а під вкладками біжить лінія.
  * Адреса оновлюється через history, тож посилання на категорію й кнопка «Назад» працюють.
  */
 export function BlogFilter({ initial, total, tabs, items }: { initial: string | null; total: number; tabs: Tab[]; items: Item[] }) {
+  const locale = useLocale();
+  const t = pick(locale);
+  const base = localePath(locale, "/blog");
+  const hrefFor = (key: string | null) => (key ? `${base}?category=${key}` : base);
   const [active, setActive] = useState(initial);
   const [shown, setShown] = useState(initial);
   const [busy, setBusy] = useState(false);
@@ -113,7 +117,7 @@ export function BlogFilter({ initial, total, tabs, items }: { initial: string | 
     const onPop = () => {
       const raw = new URLSearchParams(window.location.search).get("category");
       const next = raw && keys.current.has(raw) ? raw : null;
-      if (window.location.pathname === "/blog") switchTo(next, false);
+      if (window.location.pathname === base) switchTo(next, false);
     };
     window.addEventListener("popstate", onPop);
     return () => window.removeEventListener("popstate", onPop);
@@ -129,13 +133,13 @@ export function BlogFilter({ initial, total, tabs, items }: { initial: string | 
         <div className="bl-bar__head">
           <Label>(02) / Articles</Label>
           <span className="bl-bar__count" aria-live="polite">
-            {count} {articlesWord(count)}
+            {count} {t(articlesWord(count), count === 1 ? "article" : "articles")}
           </span>
         </div>
         {tabs.length > 1 && (
-          <nav className="bl-tabs" aria-label="Категорії статей">
-            <a href="/blog" onClick={(e) => onTab(e, null)} className={`bl-tab ${active ? "" : "is-on"}`} aria-current={active ? undefined : "page"}>
-              Усі<sup>{total}</sup>
+          <nav className="bl-tabs" aria-label={t("Категорії статей", "Article categories")}>
+            <a href={base} onClick={(e) => onTab(e, null)} className={`bl-tab ${active ? "" : "is-on"}`} aria-current={active ? undefined : "page"}>
+              {t("Усі", "All")}<sup>{total}</sup>
             </a>
             {tabs.map((c) => (
               <a

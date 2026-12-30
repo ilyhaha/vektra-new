@@ -3,6 +3,7 @@ import { Illustration } from "@/components/Illustration";
 import { Lines } from "@/components/sections";
 import type { BlogBlock, BlogDoc } from "@/lib/blog-docs";
 import { isShown } from "@/lib/blog-docs";
+import { pick, type Locale } from "@/lib/i18n";
 import { Inline, Paragraphs } from "./Inline";
 
 type Section = { id: string; n: string; title: string };
@@ -12,7 +13,8 @@ type Section = { id: string; n: string; title: string };
  * «Розділ» відкриває нумерований <section> і пункт змісту.
  * «Велика цитата» закриває поточну колонку й виходить на всю ширину, після неї колонка продовжується.
  */
-export function ArticleBody({ doc }: { doc: BlogDoc }) {
+export function ArticleBody({ doc, locale = "uk" }: { doc: BlogDoc; locale?: Locale }) {
+  const t = pick(locale);
   const sections: Section[] = [];
   doc.blocks.forEach((b) => {
     if (b.type === "section") {
@@ -44,7 +46,7 @@ export function ArticleBody({ doc }: { doc: BlogDoc }) {
           <Fragment key={ci}>
             {chunk.blocks.length > 0 && (
               <div className={`wrap ar-body ${ci > 0 ? "ar-body--cont" : ""}`}>
-                {toc ? <Toc sections={sections} label={ci === 0 ? "Зміст статті" : "Зміст статті, продовження"} /> : <div />}
+                {toc ? <Toc sections={sections} label={ci === 0 ? t("Зміст статті", "Contents") : t("Зміст статті, продовження", "Contents, continued")} locale={locale} /> : <div />}
                 <div className="ar-col prose">
                   {groups.map((g, gi) => {
                     if (!g.section) return <div key={gi} className="sect sect--intro">{g.blocks.map((b, bi) => <Block key={bi} b={b} />)}</div>;
@@ -92,10 +94,10 @@ function groupSections(blocks: BlogBlock[]) {
   return groups;
 }
 
-function Toc({ sections, label }: { sections: Section[]; label: string }) {
+function Toc({ sections, label, locale }: { sections: Section[]; label: string; locale: Locale }) {
   return (
     <nav className="ar-toc" aria-label={label}>
-      <p className="label">{sections.length} {plural(sections.length)}</p>
+      <p className="label">{sections.length} {pick(locale)(plural(sections.length), sections.length === 1 ? "section" : "sections")}</p>
       {sections.map((s) => (
         <a key={s.id} href={`#${s.id}`}><span>{s.n}</span>{s.title}</a>
       ))}

@@ -4,7 +4,10 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
-import { CONTACT, NAV, SERVICES } from "@/lib/content";
+import { CONTACT } from "@/lib/content";
+import { localeOf, localePath, pick } from "@/lib/i18n";
+import { siteContent } from "@/lib/site-content";
+import { LangSwitch } from "./LangSwitch";
 import { RequestButton } from "./RequestButton";
 
 let cachedCount: number | null = null;
@@ -34,6 +37,9 @@ const fetchCount = async () => {
 
 export function Header() {
   const path = usePathname();
+  const locale = localeOf(path);
+  const t = pick(locale);
+  const { NAV, SERVICES } = siteContent(locale);
   const [open, setOpen] = useState(false);
   const box = useRef<HTMLDivElement>(null);
   const panel = useRef<HTMLDivElement>(null);
@@ -81,10 +87,10 @@ export function Header() {
     <header className={`hd ${open ? "is-open" : ""}`} data-intro="header">
       <div className="hd__box" ref={box}>
         <div className="hd__bar">
-          <Link className="hd__logo" href="/" aria-label="Vektra, на головну">
+          <Link className="hd__logo" href={localePath(locale, "/")} aria-label={t("Vektra, на головну", "Vektra, home page")}>
             Vektra
           </Link>
-          <nav className="hd__nav" aria-label="Основна навігація">
+          <nav className="hd__nav" aria-label={t("Основна навігація", "Main navigation")}>
             {NAV.map((n) => {
               const on = path === n.href || path.startsWith(n.href + "/");
               return (
@@ -100,10 +106,11 @@ export function Header() {
               );
             })}
           </nav>
+          <LangSwitch path={path} />
           <button
             className="hd__burger"
             type="button"
-            aria-label={open ? "Закрити меню" : "Відкрити меню"}
+            aria-label={open ? t("Закрити меню", "Close menu") : t("Відкрити меню", "Open menu")}
             aria-expanded={open}
             onClick={() => setOpen((v) => !v)}
           >
@@ -118,7 +125,7 @@ export function Header() {
           inert={!open}
         >
           <div className="hd__panel-in">
-            <nav className="hd__mnav" aria-label="Меню">
+            <nav className="hd__mnav" aria-label={t("Меню", "Menu")}>
               {NAV.map((n) => (
                 <Link key={n.href} href={n.href} data-m>
                   {n.label}
@@ -128,14 +135,14 @@ export function Header() {
             </nav>
             <div className="hd__services">
               {SERVICES.map((s) => (
-                <Link key={s.slug} href={`/services/${s.slug}`} data-m>
+                <Link key={s.slug} href={localePath(locale, `/services/${s.slug}`)} data-m>
                   {s.name}
                 </Link>
               ))}
             </div>
             <div className="hd__meta">
               <div data-m>
-                <p>[ Ми на зв’язку ]</p>
+                <p>{t("[ Ми на зв’язку ]", "[ Get in touch ]")}</p>
                 <ul>
                   <li>
                     <a href={CONTACT.phone.href}>{CONTACT.phone.label}</a>
@@ -149,7 +156,7 @@ export function Header() {
                 </ul>
               </div>
               <div data-m>
-                <p>[ Соц.мережі ]</p>
+                <p>{t("[ Соц.мережі ]", "[ Social ]")}</p>
                 <ul>
                   {CONTACT.socials.map((s) => (
                     <li key={s.label}>
@@ -160,7 +167,7 @@ export function Header() {
               </div>
             </div>
             <div className="hd__cta" data-m onClick={() => setOpen(false)}>
-              <RequestButton variant="white">Обговорити проєкт</RequestButton>
+              <RequestButton variant="white">{t("Обговорити проєкт", "Discuss your project")}</RequestButton>
             </div>
           </div>
         </div>

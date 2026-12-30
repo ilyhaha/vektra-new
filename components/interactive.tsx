@@ -4,11 +4,17 @@ import Link from "next/link";
 import { useEffect, useRef, useState, type FormEvent, type ReactNode } from "react";
 import { Illustration } from "./Illustration";
 import { Arrow, Stars5 } from "./ui";
-import { CONTACT, REVIEWS, SERVICES } from "@/lib/content";
+import { CONTACT } from "@/lib/content";
+import { localePath, pick, type Locale } from "@/lib/i18n";
+import { siteContent } from "@/lib/site-content";
+import { useLocale } from "@/lib/use-locale";
 import { sendRequest } from "@/lib/request";
 
 /** Акордеон послуг на головній: ілюстрація ліворуч перетікає у форму обраного напряму. */
 export function ServicesPanel() {
+  const locale = useLocale();
+  const t = pick(locale);
+  const { SERVICES } = siteContent(locale);
   const [active, setActive] = useState(0);
   const s = SERVICES[active];
   return (
@@ -21,7 +27,7 @@ export function ServicesPanel() {
           <Illustration name={s.form} density={1.25} brightness={1.1} />
         </div>
         <div className="hs__foot">
-          <Link className="lnk" href={`/services/${s.slug}`}>Дізнатися більше <Arrow /></Link>
+          <Link className="lnk" href={localePath(locale, `/services/${s.slug}`)}>{t("Дізнатися більше", "Learn more")} <Arrow /></Link>
         </div>
       </div>
       <ul className="acc">
@@ -36,7 +42,7 @@ export function ServicesPanel() {
               <div className="acc__in">
                 <p>{it.accordion}</p>
                 <ul className="tagline">
-                  {it.accordionTags.map((t) => <li key={t}>{t}</li>)}
+                  {it.accordionTags.map((tag) => <li key={tag}>{tag}</li>)}
                 </ul>
               </div>
             </div>
@@ -70,6 +76,9 @@ export function FaqList({ items }: { items: { q: string; a: string }[] }) {
 
 /** Карусель відгуків. Реальних відгуків у макеті два, тому каруселі стільки ж сторінок. */
 export function ReviewsCarousel() {
+  const locale = useLocale();
+  const t = pick(locale);
+  const { REVIEWS } = siteContent(locale);
   const [page, setPage] = useState(0);
   const track = useRef<HTMLDivElement>(null);
   const total = REVIEWS.length;
@@ -95,7 +104,7 @@ export function ReviewsCarousel() {
           <article className="rc__c" key={r.name}>
             <div className="rc__top">
               <span>{r.category}</span>
-              <Stars5 />
+              <Stars5 label={t("5 із 5", "5 out of 5")} />
             </div>
             <div className="rc__txt">
               {r.paragraphs.map((p) => <p key={p.slice(0, 20)}>{p}</p>)}
@@ -112,15 +121,15 @@ export function ReviewsCarousel() {
         ))}
       </div>
       <div className={`rc__nav ${total > 2 ? "is-always" : ""}`}>
-        <button type="button" className="lnk" onClick={() => go(-1)}><span className="flip"><Arrow /></span> Назад</button>
+        <button type="button" className="lnk" onClick={() => go(-1)}><span className="flip"><Arrow /></span> {t("Назад", "Back")}</button>
         <span className="rc__pages">
           {REVIEWS.map((_, i) => (
-            <button type="button" key={i} className={i === page ? "is-on" : ""} aria-label={`Відгук ${i + 1}`} aria-current={i === page} onClick={() => setPage(i)}>
+            <button type="button" key={i} className={i === page ? "is-on" : ""} aria-label={`${t("Відгук", "Review")} ${i + 1}`} aria-current={i === page} onClick={() => setPage(i)}>
               {i === page ? `[${String(i + 1).padStart(2, "0")}]` : String(i + 1).padStart(2, "0")}
             </button>
           ))}
         </span>
-        <button type="button" className="lnk" onClick={() => go(1)}>Далі <Arrow /></button>
+        <button type="button" className="lnk" onClick={() => go(1)}>{t("Далі", "Next")} <Arrow /></button>
       </div>
     </>
   );
@@ -241,11 +250,17 @@ export function CatFilter({ scope, options, label, emptyText }: { scope: string;
   );
 }
 
-const SERVICE_OPTIONS = ["Strategy & Branding", "UX/UI Design", "Web Development", "Digital & Social", "QA & Launch", "Automation & Integrations", "Комплексний проєкт"];
-const BUDGETS = ["до $300" , "$1 000", "$1 000–3 000", "$3 000–5 000", "$5 000+", "Ще не визначили"];
+const SERVICE_OPTIONS = ["Strategy & Branding", "UX/UI Design", "Web Development", "Digital & Social", "QA & Launch", "Automation & Integrations"];
+const FULL_PROJECT: Record<Locale, string> = { uk: "Комплексний проєкт", en: "Full project" };
+const BUDGETS: Record<Locale, string[]> = {
+  uk: ["до $300" , "$1 000", "$1 000–3 000", "$3 000–5 000", "$5 000+", "Ще не визначили"],
+  en: ["Under €1,000", "€1,000–3,000", "€3,000–5,000", "€5,000+", "Not sure yet"],
+};
 
 /** Форма на сторінці контактів: той самий обробник, що й у попапі, але з бюджетом. */
 export function ContactForm() {
+  const locale = useLocale();
+  const t = pick(locale);
   const [service, setService] = useState("");
   const [budget, setBudget] = useState("");
   const [openSel, setOpenSel] = useState(false);
@@ -270,7 +285,7 @@ export function ContactForm() {
     if (Object.values(err).some(Boolean)) return;
     setState("busy");
     try {
-      setState(await sendRequest({ name, contact, services: [service], budget, message }));
+      setState(await sendRequest({ name, contact, services: [service], budget, message, locale }));
     } catch {
       setState("error");
     }
@@ -286,8 +301,8 @@ export function ContactForm() {
     return (
       <div className="ct-form ct-form--done" role="status">
         <div className="rq__done">
-          <p className="h36">Запит надіслано.</p>
-          <p className="dim">Ми переглянемо запит і зв’яжемося з вами, щоб уточнити задачу та наступні кроки.</p>
+          <p className="h36">{t("Запит надіслано.", "Request sent.")}</p>
+          <p className="dim">{t("Ми переглянемо запит і зв’яжемося з вами, щоб уточнити задачу та наступні кроки.", "We’ll read your request and get in touch to clarify the details and next steps.")}</p>
         </div>
       </div>
     );
@@ -297,25 +312,25 @@ export function ContactForm() {
     <form className="ct-form" onSubmit={submit} noValidate>
       <div className="ct-form__g">
         <label className={`fld ${errors.name ? "is-err" : ""}`}>
-          <span className="fld__k">Ваше ім’я</span>
+          <span className="fld__k">{t("Ваше ім’я", "Your name")}</span>
           <input type="text" name="name" autoComplete="name" />
-          <span className="fld__e">Вкажіть, як до вас звертатися</span>
+          <span className="fld__e">{t("Вкажіть, як до вас звертатися", "Tell us your name")}</span>
         </label>
         <label className={`fld ${errors.contact ? "is-err" : ""}`}>
-          <span className="fld__k">Email або Telegram</span>
+          <span className="fld__k">{t("Email або Telegram", "Email or Telegram")}</span>
           <input type="text" name="contact" autoComplete="email" />
-          <span className="fld__e">Потрібен контакт для відповіді</span>
+          <span className="fld__e">{t("Потрібен контакт для відповіді", "We need a contact to reply to")}</span>
         </label>
         {Field({
-          id: "service", label: "Послуга", msg: "Оберіть напрям", wide: true,
+          id: "service", label: t("Послуга", "Service"), msg: t("Оберіть напрям", "Choose a service"), wide: true,
           children: (
             <div className={`sel ${openSel ? "is-open" : ""}`} ref={sel}>
               <button type="button" className={`sel__b ${service ? "has" : ""}`} aria-haspopup="listbox" aria-expanded={openSel} onClick={() => setOpenSel((v) => !v)}>
-                <span>{service || "Оберіть напрям"}</span>
+                <span>{service || t("Оберіть напрям", "Choose a service")}</span>
                 <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.500 4l4.500 4.500L10.500 4" strokeWidth="1.200" /></svg>
               </button>
               <ul className="sel__l" role="listbox">
-                {SERVICE_OPTIONS.map((o) => (
+                {[...SERVICE_OPTIONS, FULL_PROJECT[locale]].map((o) => (
                   <li key={o} role="option" aria-selected={o === service} className={o === service ? "is-on" : ""} tabIndex={0}
                     onClick={() => { setService(o); setOpenSel(false); }}
                     onKeyDown={(e) => { if (e.key === "Enter") { setService(o); setOpenSel(false); } }}>
@@ -327,32 +342,33 @@ export function ContactForm() {
           ),
         })}
         {Field({
-          id: "budget", label: "Бюджет", msg: "Оберіть діапазон або «Ще не визначили»", wide: true,
+          id: "budget", label: t("Бюджет", "Budget"), msg: t("Оберіть діапазон або «Ще не визначили»", "Choose a range or “Not sure yet”"), wide: true,
           children: (
-            <div className="ct-budget" role="group" aria-label="Бюджет">
-              {BUDGETS.map((b) => (
+            <div className="ct-budget" role="group" aria-label={t("Бюджет", "Budget")}>
+              {BUDGETS[locale].map((b) => (
                 <button key={b} type="button" className={`pill ${budget === b ? "is-on" : ""}`} aria-pressed={budget === b} onClick={() => setBudget(b)}>{b}</button>
               ))}
             </div>
           ),
         })}
         <label className={`fld fld--w ${errors.message ? "is-err" : ""}`}>
-          <span className="fld__k">Коротко про проєкт</span>
+          <span className="fld__k">{t("Коротко про проєкт", "About the project")}</span>
           <textarea name="message" rows={3} />
-          <span className="fld__e">Опишіть задачу кількома реченнями</span>
+          <span className="fld__e">{t("Опишіть задачу кількома реченнями", "Describe the project in a few sentences")}</span>
         </label>
       </div>
       <button className="btn btn--w ct-form__cta" type="submit" disabled={state === "busy"}>
-        {state === "busy" ? "Надсилаємо…" : "Надіслати запит"} <Arrow />
+        {state === "busy" ? t("Надсилаємо…", "Sending…") : t("Надіслати запит", "Send request")} <Arrow />
       </button>
-      <p className="ct-note">Ми переглянемо запит і зв’яжемося з вами, щоб уточнити задачу та наступні кроки.</p>
-      {state === "error" && <p className="ct-ok is-on" role="alert">Не вдалося надіслати запит. Спробуйте ще раз або напишіть на {CONTACT.email}.</p>}
+      <p className="ct-note">{t("Ми переглянемо запит і зв’яжемося з вами, щоб уточнити задачу та наступні кроки.", "We’ll read your request and get in touch to clarify the details and next steps.")}</p>
+      {state === "error" && <p className="ct-ok is-on" role="alert">{t("Не вдалося надіслати запит. Спробуйте ще раз або напишіть на", "We couldn’t send your request. Try again or write to")} {CONTACT.email}.</p>}
     </form>
   );
 }
 
 /** Експертиза на сторінці «Про нас»: наведення змінює форму й підпис. */
 export function ExpertiseList() {
+  const { SERVICES } = siteContent(useLocale());
   const [active, setActive] = useState(0);
   const s = SERVICES[active];
   return (

@@ -2,7 +2,10 @@
 
 import { useCallback, useEffect, useRef, useState, type FormEvent } from "react";
 import gsap from "gsap";
-import { CONTACT, REQUEST_TYPES } from "@/lib/content";
+import { CONTACT } from "@/lib/content";
+import { pick } from "@/lib/i18n";
+import { siteContent } from "@/lib/site-content";
+import { useLocale } from "@/lib/use-locale";
 import { OPEN_REQUEST, sendRequest } from "@/lib/request";
 import { setScrollLocked } from "@/lib/smooth";
 import { Arrow, Ln } from "./ui";
@@ -10,6 +13,9 @@ import { Arrow, Ln } from "./ui";
 type Errors = Partial<Record<"name" | "contact" | "message", string>>;
 
 export function RequestModal() {
+  const locale = useLocale();
+  const t = pick(locale);
+  const { REQUEST_TYPES } = siteContent(locale);
   const [open, setOpen] = useState(false);
   const [types, setTypes] = useState<string[]>([]);
   const [errors, setErrors] = useState<Errors>({});
@@ -85,14 +91,14 @@ export function RequestModal() {
     const contact = String(f.get("contact") || "").trim();
     const message = String(f.get("message") || "").trim();
     const next: Errors = {};
-    if (!name) next.name = "Вкажіть, як до вас звертатися";
-    if (!contact) next.contact = "Потрібен контакт для відповіді";
-    if (!message) next.message = "Опишіть задачу кількома реченнями";
+    if (!name) next.name = t("Вкажіть, як до вас звертатися", "Tell us your name");
+    if (!contact) next.contact = t("Потрібен контакт для відповіді", "We need a contact to reply to");
+    if (!message) next.message = t("Опишіть задачу кількома реченнями", "Describe the project in a few sentences");
     setErrors(next);
     if (Object.keys(next).length) return;
     setState("busy");
     try {
-      setState(await sendRequest({ name, contact, services: types, message }));
+      setState(await sendRequest({ name, contact, services: types, message, locale }));
     } catch {
       setState("error");
     }
@@ -100,19 +106,19 @@ export function RequestModal() {
 
   if (!open) return null;
 
-  const toggle = (t: string) => setTypes((v) => (v.includes(t) ? v.filter((x) => x !== t) : [...v, t]));
+  const toggle = (type: string) => setTypes((v) => (v.includes(type) ? v.filter((x) => x !== type) : [...v, type]));
 
   return (
     <div className="rq" ref={root} role="dialog" aria-modal="true" aria-labelledby="rq-title" onMouseDown={(e) => e.target === e.currentTarget && close()} data-lenis-prevent>
       <form className="rq__win" ref={win} onSubmit={submit} noValidate>
         <div className="rq__top">
           <h2 className="rq__h" id="rq-title">
-            <Ln>Ваша задача — наш</Ln>
+            <Ln>{t("Ваша задача — наш", "Your problem is our")}</Ln>
             <Ln>
-              наступний <span className="dim">вектор</span>
+              {t("наступний", "next")} <span className="dim">{t("вектор", "vector")}</span>
             </Ln>
           </h2>
-          <button type="button" className="rq__x" aria-label="Закрити" onClick={close}>
+          <button type="button" className="rq__x" aria-label={t("Закрити", "Close")} onClick={close}>
             <span />
             <span />
           </button>
@@ -120,51 +126,54 @@ export function RequestModal() {
 
         {state === "sent" || state === "mail" ? (
           <div className="rq__done" role="status">
-            <p className="h36">{state === "sent" ? "Запит надіслано." : "Лист майже готовий."}</p>
+            <p className="h36">{state === "sent" ? t("Запит надіслано.", "Request sent.") : t("Лист майже готовий.", "Your email is almost ready.")}</p>
             <p className="dim">
               {state === "sent"
-                ? "Ми переглянемо запит і зв’яжемося з вами, щоб уточнити задачу та наступні кроки."
-                : `Ми відкрили поштову програму із заповненим листом: залишилося натиснути «Надіслати». Якщо вона не відкрилася, напишіть на ${CONTACT.email}.`}
+                ? t("Ми переглянемо запит і зв’яжемося з вами, щоб уточнити задачу та наступні кроки.", "We’ll read your request and get in touch to clarify the details and next steps.")
+                : t(
+                  `Ми відкрили поштову програму із заповненим листом: залишилося натиснути «Надіслати». Якщо вона не відкрилася, напишіть на ${CONTACT.email}.`,
+                  `We opened your email app with the message filled in: just press Send. If it didn’t open, write to ${CONTACT.email}.`,
+                )}
             </p>
-            <button type="button" className="btn btn--w" onClick={close}>Закрити</button>
+            <button type="button" className="btn btn--w" onClick={close}>{t("Закрити", "Close")}</button>
           </div>
         ) : (
           <>
             <div className="rq__two" data-m>
               <label className={`fld ${errors.name ? "is-err" : ""}`}>
-                <span className="fld__k">Ваше ім’я</span>
+                <span className="fld__k">{t("Ваше ім’я", "Your name")}</span>
                 <input name="name" type="text" autoComplete="name" />
                 <span className="fld__e">{errors.name}</span>
               </label>
               <label className={`fld ${errors.contact ? "is-err" : ""}`}>
-                <span className="fld__k">Email або Telegram</span>
+                <span className="fld__k">{t("Email або Telegram", "Email or Telegram")}</span>
                 <input name="contact" type="text" autoComplete="email" />
                 <span className="fld__e">{errors.contact}</span>
               </label>
             </div>
             <div className="rq__types" data-m>
               <div className="rq__row">
-                <span>Тип послуги</span>
-                <span className="dim">Обрано: {types.length}</span>
+                <span>{t("Тип послуги", "Type of service")}</span>
+                <span className="dim">{t("Обрано", "Selected")}: {types.length}</span>
               </div>
-              <div className="rq__chips" role="group" aria-label="Тип послуги">
-                {REQUEST_TYPES.map((t) => (
-                  <button type="button" key={t} className={`pill ${types.includes(t) ? "is-on" : ""}`} aria-pressed={types.includes(t)} onClick={() => toggle(t)}>
-                    {t}
+              <div className="rq__chips" role="group" aria-label={t("Тип послуги", "Type of service")}>
+                {REQUEST_TYPES.map((type) => (
+                  <button type="button" key={type} className={`pill ${types.includes(type) ? "is-on" : ""}`} aria-pressed={types.includes(type)} onClick={() => toggle(type)}>
+                    {type}
                   </button>
                 ))}
               </div>
             </div>
             <label className={`fld ${errors.message ? "is-err" : ""}`} data-m>
-              <span className="fld__k">Коротко про проєкт</span>
+              <span className="fld__k">{t("Коротко про проєкт", "About the project")}</span>
               <textarea name="message" rows={3} />
               <span className="fld__e">{errors.message}</span>
             </label>
             <div data-m>
               <button className="btn btn--w rq__send" type="submit" disabled={state === "busy"}>
-                {state === "busy" ? "Надсилаємо…" : "Надіслати запит"} <Arrow />
+                {state === "busy" ? t("Надсилаємо…", "Sending…") : t("Надіслати запит", "Send request")} <Arrow />
               </button>
-              {state === "error" && <p className="rq__err" role="alert">Не вдалося надіслати запит. Спробуйте ще раз або напишіть на {CONTACT.email}.</p>}
+              {state === "error" && <p className="rq__err" role="alert">{t("Не вдалося надіслати запит. Спробуйте ще раз або напишіть на", "We couldn’t send your request. Try again or write to")} {CONTACT.email}.</p>}
             </div>
           </>
         )}
